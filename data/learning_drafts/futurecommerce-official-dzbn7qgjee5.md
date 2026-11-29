@@ -11,8 +11,8 @@ tools:
   - "RAG"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0223
-generated_at: "2026-11-28T08:18:25+00:00"
+zh_ratio: 0.0227
+generated_at: "2026-11-29T07:52:39+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -65,7 +65,7 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/6
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/6
 - Title: 未來商務 (@futurecommerce_official) on Threads
 
 URL Source: http://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
@@ -75,15 +75,15 @@ Final URL: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 Markdown Content:
 [![Image 1: futurecommerce_official
 - Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=G
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=G
 - Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=G
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=G
 
 ## 抓取品質
 
 - content_quality: `strong`
 - keyword_hits: AI、Claude、RAG、MCP、工具
-- zh_ratio: `0.0223`
+- zh_ratio: `0.0227`
 - source_url: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 ## 原始抓取內容
@@ -124,7 +124,7 @@ More
 
 139K views
 
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=HpDAwJwebSsQ7kNvwGZ7Dvr&_nc_oc=AdrmUwwxkIELwfqDK2rDOB2_qfPpjV-yHyvR2gGjyJF2syN6oY8HCTr-0raNP290mvQ&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=Z1711xzEei0Slk3c9GSBVQ&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWOraNIq8Rwqhcq7Orfkolj1vlNUttliz_VDo_Re83oeA&oe=6B107B28)](https://www.threads.com/@futurecommerce_official)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=HpDAwJwebSsQ7kNvwFsBsRf&_nc_oc=AdorVuA5U3vz0_m7YPGKTOhQEpxzUrmXbGMc7dVY7V9NddFYRUyrshCArGcw442lJtA&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=5y7jQ54UnQ9B99Ya5eAL_g&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWD3EqRxpTA3gcQ40akw1dJWUJ61NS4VoewZolumQJOng&oe=6B119468)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -148,7 +148,7 @@ Translate
 
 2.4K
 
-[![Image 2: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=HpDAwJwebSsQ7kNvwGZ7Dvr&_nc_oc=AdrmUwwxkIELwfqDK2rDOB2_qfPpjV-yHyvR2gGjyJF2syN6oY8HCTr-0raNP290mvQ&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=Z1711xzEei0Slk3c9GSBVQ&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWOraNIq8Rwqhcq7Orfkolj1vlNUttliz_VDo_Re83oeA&oe=6B107B28)](https://www.threads.com/@futurecommerce_official)
+[![Image 2: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=HpDAwJwebSsQ7kNvwFsBsRf&_nc_oc=AdorVuA5U3vz0_m7YPGKTOhQEpxzUrmXbGMc7dVY7V9NddFYRUyrshCArGcw442lJtA&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=5y7jQ54UnQ9B99Ya5eAL_g&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWD3EqRxpTA3gcQ40akw1dJWUJ61NS4VoewZolumQJOng&oe=6B119468)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -156,9 +156,9 @@ Translate
 
 ·Author
 
-三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUArkYDyOeqHUs1RGyRzuFK4uCYw4z8JD8NAx6HmIoQaTICUhvVx-0EbUXEfJUux6V_5qe_QDzVp63m3mA85_GyBcTznbI0aj5UTvzzmdP7g3lDpBmI)
+三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUC6eME0Pcpyof5J_8kkSbG_N08YxExmd6u8gF30L5gWX892otSDTWD8nxPucgpL2KHuYt3gFofd7A8ceRWQkA-I6xe9D8jeq3H8GMvEsy5nemviFh4)
 
 Translate
 
-[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkle Hub 實測，超過 5 萬筆政府資料直接問 AI｜未來商務](https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/18
+[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkle Hub 實測，超過 5 萬筆政府資料直接問 AI｜未來商務](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/18
 ```

@@ -17,7 +17,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-11-28T08:18:25+00:00"
+generated_at: "2026-11-29T07:52:39+00:00"
 ---
 
 # boris_cherny 的 AI 工作流案例：I'm Boris and I created Claude Code. Lots 
@@ -39,8 +39,7 @@ Claude、Claude Code、MCP、RAG、Make、Slack、Cursor、GitHub
 ## 原始工作流拆解
 
 1. 7/ I use slash commands for every inner loop workflow that I do many times a day. This saves me from repeated prompting, and makes it so Claude can use these workflows, too. Commands are checked into git and live in .claude/commands/.
-2. u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fsub-agents&e=AUC_dTqYpKA7gcfjaHf2B8K3eIukbLr_kvgC7oaUXEEANk6B1yagmYynJSE96dQbxoalPgwGTbZTjkf8-8HZABM9S4xnTqlcrvq-7y0aEB6O-CuIrvo)
-3. I can also recommend telling it to ‘use many subagents’ to complete a task. It keeps the context slimmer and often seems faster
+2. u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fsub-agents&e=AUDJf9v1k1vramH_bObck4A1iZJFfhkYrctqLdP4GtcQWQGC_GHNv6WxN_Ve_BEm5ni0J6RN1zhPjpbF67DytLZ8_B5Xxh6-RCq-VpQwPB5zJ61zOA0)
 
 ## 可以直接複製的做法
 
@@ -71,12 +70,20 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 Markdown Content:
-[![Image 1: boris_cherny’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_
+[![Image 1: boris_cherny’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_
+- Title: Boris Cherny (@boris_cherny) on Threads
+
+URL Source: http://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
+
+Final URL: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
+
+Markdown Content:
+[![Image 1: boris_cherny’s profile picture](https://scontent
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、RAG、MCP、Make、Cursor、Agent、agent、prompt、CRM、Slack、GitHub、CLI、workflow
+- keyword_hits: AI、Claude、RAG、MCP、Make、Cursor、Agent、agent、prompt、Slack、GitHub、CLI、workflow
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
@@ -118,7 +125,7 @@ More
 
 488K views
 
-[![Image 1: boris_cherny’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=uUjQcCukK9UQ7kNvwEkd1gs&_nc_oc=AdpsSSqzHX8ra3kiet6uPfc8dyQ6ThTypOgXcxZa8yUB4TRAgS3C1hJViyeXtgR7eb4&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWrJaUACh8glqJVAYU-JbMxd4PDcgrGMJzI7MrI5pYZcw&oe=6B1055E2)](https://www.threads.com/@boris_cherny)
+[![Image 1: A Threads user’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=uUjQcCukK9UQ7kNvwE6AqMi&_nc_oc=AdpQqPSFhnDP31hewOB1e4d0-uHHn7WSBEOoe6v4v7DHKknsXdY9-9ms5Z-d3oRw4bg&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWtvhno-3UhXC_qDRTuePCjtnpl9XC6qAkYtyRUzUb8zw&oe=6B11A762)](https://www.threads.com/@boris_cherny)
 
 [boris_cherny](https://www.threads.com/@boris_cherny)
 
@@ -138,7 +145,7 @@ So, here goes.
 
 3K
 
-[![Image 2: boris_cherny’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=uUjQcCukK9UQ7kNvwEkd1gs&_nc_oc=AdpsSSqzHX8ra3kiet6uPfc8dyQ6ThTypOgXcxZa8yUB4TRAgS3C1hJViyeXtgR7eb4&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWrJaUACh8glqJVAYU-JbMxd4PDcgrGMJzI7MrI5pYZcw&oe=6B1055E2)](https://www.threads.com/@boris_cherny)
+[![Image 2: A Threads user’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=uUjQcCukK9UQ7kNvwE6AqMi&_nc_oc=AdpQqPSFhnDP31hewOB1e4d0-uHHn7WSBEOoe6v4v7DHKknsXdY9-9ms5Z-d3oRw4bg&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWtvhno-3UhXC_qDRTuePCjtnpl9XC6qAkYtyRUzUb8zw&oe=6B11A762)](https://www.threads.com/@boris_cherny)
 
 [boris_cherny](https://www.threads.com/@boris_cherny)
 
@@ -146,5 +153,5 @@ So, here goes.
 
 ·Author
 
-1/ I run 5 Claudes in parallel in my terminal. I number my tabs 1-5, and use system notifications to know when a Claude needs input [code.claude.com/docs…](https://l.threads.com/?u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fterminal-config%23iterm-2-system-notifications&e=AUC_dTqYpKA7gcfjaHf2B8K3eIukbLr_kvgC7oaUXEEANk6B1yagmYynJSE96dQbxoalPgwGTbZTjkf8-8HZABM9S4xnTqlcrvq-7y0
+1/ I run 5 Claudes in parallel in my terminal. I number my tabs 1-5, and use system notifications to know when a Claude needs input [code.claude.com/docs…](https://l.threads.com/?u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fterminal-config%23iterm-2-system-notifications&e=AUDJf9v1k1vramH_bObck4A1iZJFfhkYrctqLdP4GtcQWQGC_GHNv6WxN_Ve_BEm5ni0J6RN1zhPjpbF67DytLZ8_B5Xxh6-RCq
 ```

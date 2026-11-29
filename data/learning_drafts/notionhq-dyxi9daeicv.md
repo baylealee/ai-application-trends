@@ -14,7 +14,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-11-28T08:18:25+00:00"
+generated_at: "2026-11-29T07:52:39+00:00"
 ---
 
 # notionhq 的 AI 工作流案例：Title: Notion (@notionhq) on Threads
@@ -36,10 +36,10 @@ Claude、Claude Code、Make、Notion、GitHub
 ## 原始工作流拆解
 
 1. So, Brainlabs used Custom Agents in Notion to handle the 70%. And now, the real work gets 100% of the team’s attention 🫡
-2. [Image 4: Brainlabs' Get Stuff Done System: Custom Agents That Execute While You Focus on Deep Work](https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/10909103957404751877?
+2. [Image 4: Brainlabs' Get Stuff Done System: Custom Agents That Execute While You Focus on Deep Work](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/10909103957404751877?
 3. An AI agent can be a little bit dumb sometimes, and I say that as the CEO of an AI company.
 4. The technology is great. Agents get brittle when they don’t understand how your business works, because so much of what your teams do all day was never written down.
-5. u=http%3A%2F%2Fmonday.com%2F&e=AUB8g5AgAGd3ETFatuy7MRMQL5oTvpC4GX3xfC8nEPrONZky8AUlbncopxIm7dDkO3NT-G1j_7g4lg0XR_Qh9dunxLlk8UPTpfQKTaEq-3-sEtDz4dE). dacticai reads your existing files, then interviews you about the rest. Agents we spin up in
+5. u=http%3A%2F%2Fmonday.com%2F&e=AUBh6-Bj8KdLHXmWWXKce7yS27qW-FgS20HkJEzjKpoiG_tBdNn6RTrXqNRmBPB4gWBOUcHWzdyro4lZko7aUwFrY4wvahxfLVgHfbeOd3KUqHViRaQ). dacticai reads your existing files, then interviews you about the rest. Agents we spin up in
 
 ## 可以直接複製的做法
 
@@ -67,17 +67,23 @@ reply_summary_status: `partial`
 
 - Title: Notion (@notionhq) on Threads
 
+URL Source: https://www.threads.com/@notionhq/post/DYXi9DaEicv
+
+Markdown Content:
+[![Image 1: notionhq’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/462197617_1580485426175360_584587685547827455
+- Title: Notion (@notionhq) on Threads
+
 URL Source: http://www.threads.com/@notionhq/post/DYXi9DaEicv
 
 Final URL: https://www.threads.com/@notionhq/post/DYXi9DaEicv
 
 Markdown Content:
-[![Image 1: notionhq’s profile picture](https://scontent-atl3-2.cdninstagram.c
+[![Image 1: notionhq’s profile picture](https://scontent-ord5-2.cdninstagram.c
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、Make、Agent、agent、prompt、Notion、GitHub、CLI
+- keyword_hits: AI、Claude、Make、Agent、agent、prompt、Notion、GitHub
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@notionhq/post/DYXi9DaEicv
 
@@ -105,7 +111,7 @@ Profile
 
 Insights
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+[Log in](https://www.threads.com/login?next=https%3A%2F%2Fwww.threads.com%2F%40notionhq%2Fpost%2FDYXi9DaEicv&show_choice_screen=false)
 
 More
 
@@ -119,7 +125,7 @@ More
 
 4.4K views
 
-[![Image 1: notionhq’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/462197617_1580485426175360_5845876855478274559_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GHGTjBuAXWZwcZ0FAP-JdfsGuiBRbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=c8Y5bGX6HbgQ7kNvwGQNPnm&_nc_oc=Adpdpw33NyNE_TSXUEcmuJTA_-2ufPV79Q7jOE4v6ncydVBn0S1dRHmHc1Yb6s8WJzQ&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVYTuF9tbnvQ2X7h-uJVLxwUt5GLbPmVCbiUxT-pyJF5g&oe=6B106970)](https://www.threads.com/@notionhq)
+[![Image 1: notionhq’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/462197617_1580485426175360_5845876855478274559_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GHGTjBuAXWZwcZ0FAP-JdfsGuiBRbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=8V2jESrGK24Q7kNvwE0vBlw&_nc_oc=AdpOpuVDmsdJcu92DpVAt5T2jzYnl7IsYgLQkzX06XjXgUSseNepm2LwktNT0HoYDM4&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQUjtmfibyqg5AZW_8PJsnxK7FPZuqYZgmEb3SF39FVw7g&oe=6B11BAF0)](https://www.threads.com/@notionhq)
 
 [notionhq](https://www.threads.com/@notionhq)
 
@@ -129,7 +135,19 @@ More
 
 So, Brainlabs used Custom Agents in Notion to handle the 70%. And now, the real work gets 100% of the team’s attention 🫡
 
-![Image 2](https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/700361208_2151090722402922_737535006898628711_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzg5NzczNzczMTY0MDUzNDgzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNjQwLnNkci52aWRlb19kZWZhdWx0X2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=EFgpV-zTNQoQ7kNvwG9Dpcc&_nc_oc=AdqF7Vzqku-LA5fF_Ub2J9ukxMRezq1v665QzPIO6NiR4KZaKkhdbt3u6CJMqOt-10s&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=bJT5IiR2Kpt4DYWO4kAyVQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQVLCzSQnizrm9-N3-jAteYLky4XPlwf9tXxKNSv27lq4w&oe=6B10643C)
+![Image 2](https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/700361208_2151090722402922_737535006898628711_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzg5NzczNzczMTY0MDUzNDgzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNjQwLnNkci52aWRlb19kZWZhdWx0X2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=EFgpV-zTNQoQ7kNvwE18NfF&_nc_oc=AdpnFrj6zLAkyaC4lVdYyV44T3LBt9wogp6oK5u5eGvKQzyD59baWkyylnWHJ78PwAA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=e_UE5fAqkYEUIMnr8ufCiQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQUQlhXtVj4Wb0LM9fBRMR20hLRgEh8RBwXWOgaQlX1slw&oe=6B11B5BC)
 
-[Video 7](https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m367/AQNM5UKP8Rdh5mdEvHGGpDEjVsFDwoN-5Tm_9Pc41PHZk3xsVCsNa6l76B2zoLpvpv4XJl8gM7_ipf1M3Z4WM6nZrOxqMaERBspAhEeWgA.mp4?_nc_cat=110&_nc_sid=8bf8fe&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=kS7zYsyUR9IQ7kNvwGLj90B&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzk2ODYyNDYzODEwMzAxMiwiYXNzZXRfYWdlX2RheXMiOjE5NiwidmlfdXNlY2FzZV9pZCI6MTAxNjQsImR1cmF0aW9uX3MiOjMyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=bJT5IiR2Kpt4DYWO4kAyVQ&_nc_ss=7b389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2g9KnmMVi7Cinx66AZ_T_0NMyLN_uCHu5crvcYLACsVH21MT8h26i71nkHQOcD8BvHQYF93s6DGCB4v8J04zM2JnpWlDG-UEJaugA0bRaklGmzTtLwFtLt5ASc&oh=00_AQUbnoDZNgyq66RS
+Sorry, we're having trouble playing this video.
+
+[Learn more](https://l.threads.com/?u=https%3A%2F%2Fwww.facebook.com%2Fhelp%2F396404120401278%2Flist&e=AUBh6-Bj8KdLHXmWWXKce7yS27qW-FgS20HkJEzjKpoiG_tBdNn6RTrXqNRmBPB4gWBOUcHWzdyro4lZko7aUwFrY4wvahxfLVgHfbeOd3KUqHViRaQ)
+
+52
+
+2
+
+2
+
+4
+
+[![Image 3: notionhq’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/462197617_1580485426175360_5845876855478274559_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GHGTjBuAXWZwcZ0FAP-JdfsGuiBRbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=8V2jESrGK24Q7kNvwE0vBlw&_nc_oc=AdpOpuVDmsdJcu92DpVAt5T2jzYnl7IsYgLQkzX06
 ```

@@ -7,9 +7,9 @@ language: "unknown"
 category: "coding"
 tools:
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-11-28T08:18:25+00:00"
+generated_at: "2026-11-29T07:52:39+00:00"
 ---
 
 # techtip_s 的 AI 工作流案例：Title: Threads • Log in
@@ -60,6 +60,14 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
+Warning: This page maybe req
+- Title: Threads • Log in
+
 URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -72,21 +80,14 @@ Markdown Content:
 New thread
 
 [Search](https://www.
-- Title: Threads • Log in
-
-URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
-
-Final URL: https://www.threads.com/?error=invalid_post
-
+- Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Con
-- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Log in or sign up for Threads See what people are talking about and join the conversation.[Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、CLI
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -100,59 +101,35 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
+[![Image 1: iamardriajordan’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/465683822_1540332506842808_8357709928990725044_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4zMjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=108&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=92iEJyCEpTkQ7kNvwHt35Yl&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXqK2HkTZTGfWH1vCasIPnYayqHe0ArY_PvCDoMYqFgIQ&oe=6B11AFFB&_nc_sid=10d13b)](https://www.threads.com/@iamardriajordan)
 
-[Home](https://www.threads.com/)
+Are peptides really changing people’s lives like that?
 
-New thread
+41
 
-[Search](https://www.threads.com/search)
+28
 
-Messages
+[![Image 2: diamond_hamdalah’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/357895944_6251909471523556_3381577476251767303_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=104&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=kY279nAYHdAQ7kNvwEpkhvY&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUCorMuaRZEvk2eF0b90usjzlfA221qjyUCqFltS9S3sQ&oe=6B1195DE&_nc_sid=10d13b)](https://www.threads.com/@diamond_hamdalah)
 
-Activity
+I said I needed an additional source of income, not another course, mentorship or digital product to buy. Can someone actually show me an opportunity?
 
-Profile
+192
 
-Insights
+145
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+6
 
-More
+6
 
-[](https://www.threads.com/)
+[![Image 3: lauren.ashli’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/624214687_17937720846119749_8089582266071353104_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=101&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=9l0WE0mINdgQ7kNvwFhOSF9&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUOBnMfjwNZzCK4X3Kf3TtamxI4PFP9wDJUGfdvYEPv5A&oe=6B119F93&_nc_sid=10d13b)](https://www.threads.com/@lauren.ashli)
 
-[](https://www.threads.com/)
+what’s tjmaxx holiday stuff looking like? should i go dilly dally?
 
-[](https://www.threads.com/search)
+30
 
-# [Home](https://www.threads.com/?error=invalid_post)
+21
 
-[![Image 1: blacklovemanifesto’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/358101451_1992903127710169_1974919106600001078_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby44MTYuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=101&_nc_oc=Q6cZ2gGZwWBvLq3_-a2veXSOjbAeMcB3ZUlX6WuCzFmUEyVCC53YD4Xr-dpLsivxl2NAYDfsnVS944QtbD8a7thrbCAK&_nc_ohc=ozzA1NIUZO0Q7kNvwE4TXs_&_nc_gid=NDXariYT9M9cbyFpOA9lmA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQX_n0_J8tO2NM7BLHZfGQc5E4lcfcrD79hwMhn6e8nZYw&oe=6B107574&_nc_sid=68810c)](https://www.threads.com/@blacklovemanifesto)
+[![Image 4: hmniajs’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/723118658_17970991134104280_8043211043325417991_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=Q7FqmiFB8gAQ7kNvwHo4iui&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUtTbdIU1iweixqqkNT7m_pjU0amnLZI0aO_GoM-siT6w&oe=6B11B60E&_nc_sid=10d13b)](https://www.threads.com/@hmniajs)
 
-[blacklovemanifesto](https://www.threads.com/@blacklovemanifesto)
-
-[Black Love](https://www.threads.com/search?q=Black%20Love&serp_type=tags&tag_id=18329119711103456)
-
-[14h](https://www.threads.com/@blacklovemanifesto/post/DgQQdILkUq8)
-
-That’s that Rasputia type kiss ❤️🤣🤣🤣 Congrats to them 💍
-
-![Image 2](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/921270490_1487466896636179_5886615387692098161_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjIwMDQ4MTE1OTU0MTI3ODE0ODc0NjY4OTMzMDI4NDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMTkuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=t7DfhNHluJ4Q7kNvwF4nOdD&_nc_oc=AdonMglMhtrjOW09TPml7cLpmcbgAjgRdmneNcDFNy9Sm9gTWZmeB3aK5NKx_M8DO1mBoSh2g7j8ftu9JxN4eo3I&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=NDXariYT9M9cbyFpOA9lmA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQXUwiiyFjCClIKiFeR8CCWKcm5qW-TQkYdkfl-3o_vCxA&oe=6B106CDE)
-
-Sorry, we're having trouble playing this video.
-
-[Learn more](https://l.threads.com/?u=https%3A%2F%2Fwww.facebook.com%2Fhelp%2F396404120401278%2Flist&e=AUBWfTNsYMwhJk2jhJpg6CJndJubYZZu90w4UsI5IWt9PqoXL2m7BbzghyqHciJkoc_nPLSOPfeVg_50b4mdN9AvqYj4QU2UpF4T8X3bg9vJwRMGxqg)
-
-candidsbykey
-
-1.1K
-
-12
-
-96
-
-48
-
-[![Image 3: wrigleyville_sports’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/656265825_18415898638127673_2942943947494437953_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gGZwWBvLq3_-a2veXSOjbAeMcB3ZUlX6WuCzFmUEyVCC53YD4Xr-dpLsivxl2NAYDfsnVS944QtbD8a7thrbCAK&_nc_ohc=Lxu75fPXT7YQ7kNvwFQq60q&_nc_gid=NDXariYT9M9cbyFpOA9lmA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAA
+Trump called El-Sayed "very smart" and agreed to meet on TrumpCare. Now Rep. Andy Harris tells Newsmax he's "not sure the president understands" it. The GOP'
 ```
