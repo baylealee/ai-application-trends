@@ -1,27 +1,24 @@
 ---
-title: "govin999999 的 AI 工作流案例：Nā Koa Aliʻi raised more than $875,000, fr"
+title: "govin999999 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "GPT"
-  - "RAG"
-  - "Make"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-11-29T07:52:39+00:00"
+generated_at: "2026-11-30T08:53:22+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Nā Koa Aliʻi raised more than $875,000, fr
+# govin999999 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Nā Koa Aliʻi raised more than $875,000, from thousands of donors averaging $67 each. Hawaiian and Alaska Airlines added a flight home.
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -29,7 +26,7 @@ Nā Koa Aliʻi raised more than $875,000, from thousands of donors averaging $67
 
 ## 使用工具
 
-GPT、RAG、Make
+待人工確認
 
 ## 原始工作流拆解
 
@@ -68,13 +65,7 @@ URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://ww
+[![Image 1: ella.doodella’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/5
 - Title: Threads • Log in
 
 URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
@@ -84,11 +75,15 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown C
+- Markdown Content:
+[![Image 1: ella.doodella’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/588630428_17863856730517452_3270129403967398697_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby44OTYuYzIifQ&_nc_ht
+- [![Image 4: scarytoremarry’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/559503033_18084108872300049_2630273118547868275_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdnins
+- [![Image 2: the_falcoholic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358029782_250297511064908_8589252476613327344_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MDEuYzIifQ&_nc_ht=scontent.cdninstagr
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、GPT、RAG、Make、CLI
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -130,37 +125,35 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: drewduncanradio’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/925060585_17998913961103655_2425146038333608157_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gHNOnULoZIG31S5t4Yq6L2lZnCCXYWlnDsn0KXpk2_ENwb2Q-RCDEiHSsD6LoNvEGNcpEsi4SULSrC2qhlQrUdu&_nc_ohc=etOdpQipPbYQ7kNvwHAJCs6&_nc_gid=V8YnrYXnqZwuIbe5_yuaoA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUMUZfLozfNK-QontR0RyVs5Kmg3GJC2Ci4DA2Qvz6sWA&oe=6B11A663&_nc_sid=68810c)](https://www.threads.com/@drewduncanradio)
+[![Image 1: scarytoremarry’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/559503033_18084108872300049_2630273118547868275_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gH15vKF1roWQTbZdChKCKs4s4O2Coc6-j4qxHeKvL_YQmfNQqWWnLfnj2haN_mVVeQLViZZdIxIirtf_6djQs95&_nc_ohc=dfNtEK-pw3cQ7kNvwHNzOwd&_nc_gid=ZHy2HNuGAh7uoblnRgboWQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXN45F3MnjbPn0CnCJabD9IJHS2dTiW_lQJw2mqna9jHA&oe=6B12F71B&_nc_sid=68810c)](https://www.threads.com/@scarytoremarry)
 
-[drewduncanradio](https://www.threads.com/@drewduncanradio)
+[scarytoremarry](https://www.threads.com/@scarytoremarry)
 
-[![Image 2](https://scontent.xx.fbcdn.net/v/t1.6435-9/721665976_18476736100098035_7866033814518762855_n.png?_nc_ht=scontent.xx.fbcdn.net&_nc_sid=b55947&ccb=14-4&oh=00_AQWFIaqQRWWLbM00PWXmaxYCTpDTdYTLbJCZkpaej0aASw&oe=6B333507) CFB Threads](https://www.threads.com/search?q=cfbthreads&serp_type=tags&tag_id=18401009929013813)
+[8h](https://www.threads.com/@scarytoremarry/post/DgWEb9ym2aD)
 
-[8h](https://www.threads.com/@drewduncanradio/post/DgTePUJEZXB)
+What’s one small thing you did after your divorce that made you think, “I’m going to be okay”? Somebody in their first week needs to hear it.
 
-UCLA is probably out of the College Football Playoff. Who replaces them?
+67
 
-7
-
-14
-
-[![Image 3: brooketrantor’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/448886605_25834918682822326_7721131722665535745_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby43OTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=110&_nc_oc=Q6cZ2gHNOnULoZIG31S5t4Yq6L2lZnCCXYWlnDsn0KXpk2_ENwb2Q-RCDEiHSsD6LoNvEGNcpEsi4SULSrC2qhlQrUdu&_nc_ohc=5G0lrg2cgpAQ7kNvwHs_Vzr&_nc_gid=V8YnrYXnqZwuIbe5_yuaoA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVGRl1_YIY7kiWg6ZrugGfYCEp6f3djc5F1WuH8fmmaRw&oe=6B11A5FA&_nc_sid=68810c)](https://www.threads.com/@brooketrantor)
-
-[brooketrantor](https://www.threads.com/@brooketrantor)
-
-[![Image 4](https://scontent.xx.fbcdn.net/v/t1.6435-9/721516358_18430137586121777_3527259687028256931_n.png?_nc_ht=scontent.xx.fbcdn.net&_nc_sid=b55947&ccb=14-4&oh=00_AQU9PmNXBjM2H3ssyAaL8YFIdcCa6v-xvdssg3dHGDlrYw&oe=6B334922) Los Angeles](https://www.threads.com/search?q=losangeles&serp_type=tags&tag_id=18401216404048600)
-
-[14h](https://www.threads.com/@brooketrantor/post/DgSzaiHmIae)
-
-25 crows were in my front yard. Felt very unsettling (I love crows & their spiritual significance in my life)… but felt off. Two minutes later: huge earthquake. SO WEIRD.
-
-542
-
-33
-
-9
+64
 
 1
 
-[![Image 5: brentbuttheyc
+[![Image 2: __alysonwonderland__’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/877055212_17995431594106579_4091127730786103284_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gH15vKF1roWQTbZdChKCKs4s4O2Coc6-j4qxHeKvL_YQmfNQqWWnLfnj2haN_mVVeQLViZZdIxIirtf_6djQs95&_nc_ohc=4HLe4mgSyB8Q7kNvwG3gjcr&_nc_gid=ZHy2HNuGAh7uoblnRgboWQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWRhpB_PiGaYwXusQ2EPOCSUrv92kO1LogLvzcbb7bKNQ&oe=6B130C30&_nc_sid=68810c)](https://www.threads.com/@__alysonwonderland__)
+
+[__alysonwonderland__](https://www.threads.com/@__alysonwonderland__)
+
+[7h](https://www.threads.com/@__alysonwonderland__/post/DgWMEzim4CL)
+
+As a girl from the south, I have earthquake questions. Like…how do you know that the main one is the main one? Like how do you know that it’s done with the big shakes after the 5.0 quake? Like, do you KNOW these are aftershocks?
+
+Like I will help y’all with tornado questions, I just need some Seismic Splainin’ please.
+
+51
+
+128
+
+2
+
+[![Image 3: lmichellesmith’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/483285752_1139045631050609_4455863837719352387_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gH15vKF1roWQTbZdChKCKs4s4O2Coc6-j4qxHeKvL_YQmfNQqWWnLfnj2haN_mVVeQLViZZdIxIirtf_6djQs95&_nc_ohc=yZB5726tcF0Q7kNvwG1gqln&_n
 ```

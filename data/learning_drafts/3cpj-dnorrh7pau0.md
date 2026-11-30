@@ -1,10 +1,10 @@
 ---
-title: "_3cpj_ 的 AI 工作流案例：最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短"
+title: "_3cpj_ 的 AI 工作流案例：Recently, I saw a great person named Chris"
 source_url: "https://www.threads.com/@_3cpj_/post/DNORrH7Pau0"
 source_author: "_3cpj_"
 post_id: "DNORrH7Pau0"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
   - "Claude"
   - "Claude Code"
@@ -12,17 +12,17 @@ tools:
   - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0992
-generated_at: "2026-11-29T07:52:39+00:00"
+zh_ratio: 0.0148
+generated_at: "2026-11-30T08:53:22+00:00"
 ---
 
-# _3cpj_ 的 AI 工作流案例：最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短
+# _3cpj_ 的 AI 工作流案例：Recently, I saw a great person named Chris
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短時間內寫了整整12個項目，效率高到嚇人。
+Recently, I saw a great person named Chris Dzombak online, who wrote 12 items in a short time using Claude Code, with an astonishing level of efficiency.
 
 ## 這篇在解決什麼問題
 
@@ -34,10 +34,10 @@ Claude、Claude Code、GPT、GitHub
 
 ## 原始工作流拆解
 
-1. 我深挖了一下他的方法，發現終極秘訣不是什麼花哨的Prompt，而是給 Claude 植入一個“資深工程師”的靈魂。
-2. > 標準工作流：規劃 -> 寫測試 -> 實現 -> 重構 -> 提交。
-3. [Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/554017123579966266?
-4. u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUDDVm9IXDh4P__4ibLGTwMDSGZp15l8xaYRah6rFPmW8Z0cAxsYGylG6FzUaocpBbI3fu4GGEaRKgFNQJTPcdSHVoi9qtyaIrH9YqFGiM4jNXWDGLQ)
+1. I dug deeper into his method and found that the ultimate secret is not some fancy prompt, but to implant a "senior engineer's soul" into Claude.
+2. [Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/554017123579966266?
+3. u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUA8jHp1alh2qsXwqYNWW5PaxRAc6ppRALCIFfcLU2YR2gF2vvU30UPJNY8Lwc4XDn60NdBu821qHcOsD1Uxdkc9a0A9lIH-SD99svy2IzBNzLOfjlA)
+4. 現在都是直接用 agent skills 體系去做
 
 ## 可以直接複製的做法
 
@@ -68,6 +68,31 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
 
 Markdown Content:
+Recently, I saw a great person named Chris Dzombak online, who wrote 12 items in a short time using Claude Code, with an astonishing level of ef
+- Title: Jun CP (@_3cpj_) on Threads
+
+URL Source: http://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+
+Final URL: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+
+Markdown Content:
+Recently, I saw a great person named Chris Dzombak online, who wrote 12 items in a s
+
+## 抓取品質
+
+- content_quality: `strong`
+- keyword_hits: AI、Claude、GPT、Agent、agent、prompt、知識庫、GitHub、workflow
+- zh_ratio: `0.0148`
+- source_url: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+
+## 原始抓取內容
+
+```text
+Title: Jun CP (@_3cpj_) on Threads
+
+URL Source: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+
+Markdown Content:
 [](https://www.threads.com/)
 
 [Home](https://www.threads.com/)
@@ -80,74 +105,51 @@ Messages
 
 Activity
 
-Profil
-- 呢篇嘢超正！我自己用Claude Code既時候，最大既問題就係、成日無限loop去嘗試同一樣既嘢。「失敗三次必須停低」呢個規則真係精髓——Naval Ravikant都話：「用腦袋唔係時間賺錢」，AI幫手做嘢都係咁道理，要識得何時停低、等一等，再諗過方向。多謝分享呢個[CLAUDE.md](https://l.threads.com/?u=http%3A%2F%2FCLAUDE.md%2F&e=AUD_45ltoawoA2J1yBe5TA0Cd8kXkmxjArbJaw5N0zamKxZHLnf7_5rq3DAu
-- [![Image 4: dustin_gmat’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/539770324_17853895812516583_5384598132147164372_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GNQ9LCDnCsMNBm4-ANQU3ex477lKbmN
-- [![Image 17: aipeterai’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.75761-19/503103835_17900494737231155_7021856660211893683_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GFvB-B0zzR22Z5g-ALMFpNdtpXJhbvEn
-- [![Image 7: tototal999’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/710307360_17968367730118461_6836976940656628950_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GCBuVio9T7_fItY-ANYUYL1N0uFebmND
+Profile
 
-## 抓取品質
+Insights
 
-- content_quality: `strong`
-- keyword_hits: AI、Claude、GPT、工作流、prompt、工具、CRM、GitHub
-- zh_ratio: `0.0992`
-- source_url: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+[Log in](https://www.threads.com/login?show_choice_screen=false)
 
-## 原始抓取內容
+More
 
-```text
-Title: Jun CP (@_3cpj_) on Threads
-
-URL Source: http://www.threads.com/@_3cpj_/post/DNORrH7Pau0
-
-Final URL: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
-
-Markdown Content:
 [](https://www.threads.com/)
 
 [](https://www.threads.com/)
 
 [](https://www.threads.com/search)
 
-# [Thread 115K views](https://www.threads.com/@_3cpj_/post/DNORrH7Pau0)
+# [Thread](https://www.threads.com/@_3cpj_/post/DNORrH7Pau0)
 
-[![Image 1: _3cpj_’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/482687589_640258335646180_5026697820721851548_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GGU6xRzkIanCT0YCAJwsWw0Ja8JFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=ieOVXJokPj0Q7kNvwE-hZT7&_nc_oc=Adrz0n-dCYavmqzNtLJdzV7JesVibH6AzLML0M3yOGUsqHQ5aHXLmPy_zmGixMAU1AY&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXUwruntDeySFgfocRMXt_TpencCuL54JGIhuAXezYeIg&oe=6B11BBB4)](https://www.threads.com/@_3cpj_)
+115K views
+
+[![Image 1: A Threads user’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/482687589_640258335646180_5026697820721851548_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GGU6xRzkIanCT0YCAJwsWw0Ja8JFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=ieOVXJokPj0Q7kNvwFwxC4L&_nc_oc=Adpq1ip3urHqVVfhImZDJSs_2rOIw8r9wAna3z-khtMZ1tOLGbcCahUIN03J5j6sUss&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVvFt7PcbdmpBZ0citH65PMn3hdqQQNoZD41wB6gMumVQ&oe=6B130D34)](https://www.threads.com/@_3cpj_)
 
 [_3cpj_](https://www.threads.com/@_3cpj_)
 
 [08/11/25](https://www.threads.com/@_3cpj_/post/DNORrH7Pau0)
 
-最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短時間內寫了整整12個項目，效率高到嚇人。
+Translated from Chinese·
 
-我深挖了一下他的方法，發現終極秘訣不是什麼花哨的Prompt，而是給 Claude 植入一個“資深工程師”的靈魂。
+See original
 
-他創建了一個全局配置文件 CLAUDE .md，也就是AI的個人操作系統。這個文件里定義了：
+Recently, I saw a great person named Chris Dzombak online, who wrote 12 items in a short time using Claude Code, with an astonishing level of efficiency.
 
-> 開發哲學：比如“增量優於全部重構”、“代碼要清晰而非聰明”。
+I dug deeper into his method and found that the ultimate secret is not some fancy prompt, but to implant a "senior engineer's soul" into Claude.
 
-> 標準工作流：規劃 -> 寫測試 -> 實現 -> 重構 -> 提交。
+He created a comprehensive configuration file called CLAUDE .md, which is the AI's personal operating system. This file defines:
 
-> “卡住怎麼辦”預案：嘗試3次失敗後，必須停下來，記錄失敗、研究替代方案、反思根本問題。
+> Development philosophy: such as "addition is better than total reconstruction" and "code should be clear rather than smart".
 
-> 決策框架：當有多種方案時，按可測試性 > 可讀性 > 一致性 > 簡單性的順序選擇。
+> Standard workflow: planning -> writing tests -> implementation -> reconstruction -> submission.
 
-最關鍵的是，他強調“AI寫的代碼，最終責任在人”，所有代碼都必須手動審查和測試。
+> "What to do when stuck" plan: after 3 failed attempts, you must stop, record failures, study alternative solutions, and reflect on the root problem.
 
-這個 CLAUDE .md 文件簡直是把高級工程師的思維模式和職業素養灌輸給了AI，讓它從一個“工具”變成了一個有章法、懂取捨的“准同事”。
+> Decision framework: when there are multiple options, choose the one that is testable > readable > consistent > simple.
 
-我已經把他的這份“AI調教聖經”fork了，強烈建議大家也去學習一下。
+The most important thing is that he emphasized that "AI code is ultimately the responsibility of humans," and all code must be manually reviewed and tested. This CLAUDE .md file is simply a way of thinking and professional development that is being injected into AI, transforming it from a "tool" into a well-structured, discerning "colleague."
 
-Translate
+I have already forked his "AI training bible," and I strongly recommend that everyone else also go and learn from it.
 
-[![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/554017123579966266?url=https%3A%2F%2Fopengraph.githubassets.com%2Fa0a66bcb682aa24cb3369b890eec6ef3823d6ed51c84c954206ef1755762bfb1%2FLichAmnesia%2FGPT-Prompt-Hub&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-ord5-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=YjtOCTgQa7G1iqBmQ1gxLw&_nc_zt=3&oh=06_Q3_FAdPrxMOlqa9FzJ7dNQgxfZ2z0Lg1cdd7bVP6gJIygKqZ&oe=6B0DA468) ![Image 3](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/16987156186558036987?url=https%3A%2F%2Fgithub.githubassets.com%2Ffavicons%2Ffavicon.svg&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-ord5-1.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=YjtOCTgQa7G1iqBmQ1gxLw&_nc_zt=3&_nc_enc=U4fMsWC5e02b7pNRUWuaJ3Q0K0CQUXQiqtdEcTwadz_TVG2rPKy3EfYK4LxG2p6Sh4W93aVc3H1UruO8&oh=06_Q3_FAatH_OS87SW4AK9b47L9DCbSJmdZt8968i-2rbkP3Q9f&oe=6B0DC087) github.com GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUDDVm9IXDh4P__4ibLGTwMDSGZp15l8xaYRah6rFPmW8Z0cAxsYGylG6FzUaocpBbI3fu4GGEaRKgFNQJTPcdSHVoi9qtyaIrH9YqFGiM4jNXWDGLQ)
-
-1.9K
-
-54
-
-368
-
-2.1K
-
-Log in or sign up for Threads See what people are talking about and join the conversation.[Log in with username instead](https://www.threads.com/login
+[![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/554017123579966266?url=https%3A%2F%2Fopengraph.githubassets.com%2Fa0a66bcb682aa24cb3369b890eec6ef3823d6ed51c84c954206ef1755762bfb1%2FLichAmnesia%2FGPT-Prompt-H
 ```

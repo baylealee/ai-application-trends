@@ -1,24 +1,24 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
+title: "techtip_s 的 AI 工作流案例：[Image 4](https://scontent-ord5-2.cdninsta"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "coding"
+category: "ai_workflow"
 tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-11-29T07:52:39+00:00"
+generated_at: "2026-11-30T08:53:22+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Title: Threads • Log in
+# techtip_s 的 AI 工作流案例：[Image 4](https://scontent-ord5-2.cdninsta
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Title: Threads • Log in
+[Image 4](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/910249314_18078293801783764_1180197414940948780_n.jpg?
 
 ## 這篇在解決什麼問題
 
@@ -58,17 +58,11 @@ Title: Threads • Log in
 
 reply_summary_status: `partial`
 
+- ![Image 5](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/910391972_18078293777783764_8755893083014786932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwNTIwNzAyMDA1NDcxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg
+- ![Image 8](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/907282928_18078293852783764_125728857166463726_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwNTIxMDY1MjM2NzYyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=
 - Title: Threads • Log in
 
 URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
-Warning: This page maybe req
-- Title: Threads • Log in
-
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
@@ -79,10 +73,17 @@ Markdown Content:
 
 New thread
 
-[Search](https://www.
-- Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
+[Search](https://www
+- Title: Threads • Log in
+
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+Final URL: https://www.threads.com/?error=invalid_post
+
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-- Log in or sign up for Threads See what people are talking about and join the conversation.[Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
+
+Markdown Cont
+- [![Image 13: The Clarence Thomas Dissent That Could Lead to Impeachment for Trump](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/13588257613587650360?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYInnK-iJTlo%2Fmaxresdefault.jpg&utld=ytimg.com&_nc_sid=1d65fc&_nc_ht=ex
 
 ## 抓取品質
 
@@ -94,42 +95,5 @@ Warning: This page maybe requiring CAPTCHA, please make sure you are authorized 
 ## 原始抓取內容
 
 ```text
-Title: Threads • Log in
-
-URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Markdown Content:
-[![Image 1: iamardriajordan’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/465683822_1540332506842808_8357709928990725044_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4zMjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=108&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=92iEJyCEpTkQ7kNvwHt35Yl&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXqK2HkTZTGfWH1vCasIPnYayqHe0ArY_PvCDoMYqFgIQ&oe=6B11AFFB&_nc_sid=10d13b)](https://www.threads.com/@iamardriajordan)
-
-Are peptides really changing people’s lives like that?
-
-41
-
-28
-
-[![Image 2: diamond_hamdalah’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/357895944_6251909471523556_3381577476251767303_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=104&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=kY279nAYHdAQ7kNvwEpkhvY&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUCorMuaRZEvk2eF0b90usjzlfA221qjyUCqFltS9S3sQ&oe=6B1195DE&_nc_sid=10d13b)](https://www.threads.com/@diamond_hamdalah)
-
-I said I needed an additional source of income, not another course, mentorship or digital product to buy. Can someone actually show me an opportunity?
-
-192
-
-145
-
-6
-
-6
-
-[![Image 3: lauren.ashli’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/624214687_17937720846119749_8089582266071353104_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=101&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=9l0WE0mINdgQ7kNvwFhOSF9&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUOBnMfjwNZzCK4X3Kf3TtamxI4PFP9wDJUGfdvYEPv5A&oe=6B119F93&_nc_sid=10d13b)](https://www.threads.com/@lauren.ashli)
-
-what’s tjmaxx holiday stuff looking like? should i go dilly dally?
-
-30
-
-21
-
-[![Image 4: hmniajs’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/723118658_17970991134104280_8043211043325417991_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gEjS6vcSUTc1R_gBkYj5h1JzK4C3Kyu48L7UYeQb0oV57AfsulKwi634UoBF5T_-4k&_nc_ohc=Q7FqmiFB8gAQ7kNvwHo4iui&_nc_gid=hvsGeA8t34Nr8d-0WRprxw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUtTbdIU1iweixqqkNT7m_pjU0amnLZI0aO_GoM-siT6w&oe=6B11B60E&_nc_sid=10d13b)](https://www.threads.com/@hmniajs)
-
-Trump called El-Sayed "very smart" and agreed to meet on TrumpCare. Now Rep. Andy Harris tells Newsmax he's "not sure the president understands" it. The GOP'
+![Image 4](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/910249314_18078293801783764_1180197414940948780_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwNTIwNjE0Nzc1NDc3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA5Mi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=6UETpVU6nOwQ7kNvwEqaiBd&_nc_oc=Ado_c3qVz653lEEBQGlXnonsh0z4Pku9u6X75YxF9F_ghDDT7DiqGbikRApVdYDmP13Yyc9GIjXAXbIh3ULCGEcm&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=20ynx1Yr_OzvLZfAKQMH8g&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWXtf002ZKgF-TI3u9qlIxUXMh3zwu9U0er3izkSRYh1g&oe=6B131898)
 ```

@@ -10,8 +10,8 @@ tools:
   - "Claude Code"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0078
-generated_at: "2026-11-29T07:52:39+00:00"
+zh_ratio: 0.0117
+generated_at: "2026-11-30T08:53:22+00:00"
 ---
 
 # kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads
@@ -61,34 +61,24 @@ reply_summary_status: `partial`
 
 - Title: 高見龍.agent (@kaochenlong) on Threads
 
-URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+
+Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Act
+[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2
 - Title: 高見龍.agent (@kaochenlong) on Threads
 
 URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
 [![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
-- [![Image 18: mouthygurl’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/851829072_18634332880000953_8953071834258839745_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GFDhxTK5V-C30zNCAMGYjdllsz98bmN
-- [![Image 3: ryumo.dev’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/659467277_17883433572524078_1078830067371362278_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GA2sTicuYHRZ44g-AOZHrvo6xvgObmNDA
 
 ## 抓取品質
 
 - content_quality: `strong`
 - keyword_hits: AI、Claude、Agent、agent、工具
-- zh_ratio: `0.0078`
+- zh_ratio: `0.0117`
 - source_url: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 原始抓取內容
@@ -96,9 +86,7 @@ Markdown Content:
 ```text
 Title: 高見龍.agent (@kaochenlong) on Threads
 
-URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
-
-Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -131,7 +119,7 @@ More
 
 12.3K views
 
-[![Image 1: A Threads user’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=xJ0GApPLuk8Q7kNvwElqzIu&_nc_oc=Adq5gdPwbFBfZmUpz79-Ucqg6zukb0msWo6zo_hlh13cs0V0witOyyv14kBgPacAifc&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVFS5J9z6e-CKofPkYXO-dLLkvFTene_RzAAi7xYE39CQ&oe=6B11C78B)](https://www.threads.com/@kaochenlong)
+[![Image 1: A Threads user’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=zboVFTJI6P0Q7kNvwFDwKDq&_nc_oc=AdpybSXOXbZNrjUV8jyHeLUSc44ZXyeVd1YUtNbwUYHwXAtHfdEfDJC2H3iPhCo1To8&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWVqgUAyN8SWPcwEITWpGtq70L1z_ik17QX-h67qe9ahA&oe=6B13190B)](https://www.threads.com/@kaochenlong)
 
 [kaochenlong](https://www.threads.com/@kaochenlong)
 
@@ -143,7 +131,7 @@ CC 有「叫 Opus 想，然後叫 Sonnet 做」的模式了，Good！就是台�
 
 Translate
 
-[![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=zsT7b68b83UQ7kNvwE6sLRk&_nc_oc=AdqHlg7R8o117ZIowrofA78vyJyGPiyPC62n4Rs-S-v-ByGC_LFMhBqz70R4RtmLtUA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=SQP7pyhDDRe8I19KO8TM2g&_nc_ss=7b389&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUGECmI7YgvxqgQVQ0MH7G6et1pWo-_OeryK51oSbRrLQ&oe=6B11BE20)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
+[![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=r4lTypD0Jf0Q7kNvwG-MPBR&_nc_oc=Adp7DD2u2O_lR0lAd_-e0zNl0EQvQ1SBESwd4JsTNZHl9puT302pm6aRZYn4FH7KlDU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=VIoUtB9qa8DPX1pFFCc7UQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVl3-CZrIrXW7nQpvJiJ3gZvC1MXlFOiGkcGz6MV5pC0w&oe=6B130FA0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
 
 218
 
@@ -153,9 +141,11 @@ Translate
 
 16
 
-[![Image 3: hydai’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/422768959_1088526665673234_4039006746009258262_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GD-xMhkSajxdAt4DABbJSWU8bw04bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_JVwO8bOFAQQ7kNvwEn3Mqn&_nc_oc=AdqhrRfjUHWES3yaFVzgKwdru2sODFf-hFBLmZnJtPcz2Qye9lcCydLWd-qWbAKgOjM&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQW7P7_PwBgqMY7jyjvw1NtPB51JGKOousRtQXkrgCLkQA&oe=6B11903C)](https://www.threads.com/@hydai)
+[![Image 3: john.mc.1988’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/455832773_1955609024871646_353547486828154406_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GMV0KxvePD_1nfIGACbOn_uQDegEbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=DkmYDjaQUCAQ7kNvwHbnzpo&_nc_oc=AdqMx8CV74Htbxt7xEhNSSRih4y_VHyA4-4AlBWuiccHfZHrQi-sgIZ3CRiPImm4Xx4&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQW-9v1YpWZYJD3aFZZ9ywSCIxirw6wVhTTPFi5MQtqOFg&oe=6B13258D)](https://www.threads.com/@john.mc.1988)
 
-[hydai](https://www.threads.com/@hydai)
+[john.mc.1988](https://www.threads.com/@john.mc.1988)
 
-[08/12/25](https://www.threads.com/@
+[08/12/25](https://www.threads.com/@john.mc.1988/post/DNRyizTS3Pq)
+
+![Im
 ```
