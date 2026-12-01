@@ -1,24 +1,26 @@
 ---
-title: "techtip_s 的 AI 工作流案例：[Image 4](https://scontent-ord5-2.cdninsta"
+title: "techtip_s 的 AI 工作流案例：Computah...make it victory monday!"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "ai_workflow"
+category: "knowledge_base"
 tools:
+  - "RAG"
+  - "Make"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-11-30T08:53:22+00:00"
+generated_at: "2026-12-01T16:29:01+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：[Image 4](https://scontent-ord5-2.cdninsta
+# techtip_s 的 AI 工作流案例：Computah...make it victory monday!
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-[Image 4](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/910249314_18078293801783764_1180197414940948780_n.jpg?
+Computah...make it victory monday!
 
 ## 這篇在解決什麼問題
 
@@ -26,7 +28,7 @@ generated_at: "2026-11-30T08:53:22+00:00"
 
 ## 使用工具
 
-待人工確認
+RAG、Make
 
 ## 原始工作流拆解
 
@@ -58,9 +60,19 @@ generated_at: "2026-11-30T08:53:22+00:00"
 
 reply_summary_status: `partial`
 
-- ![Image 5](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/910391972_18078293777783764_8755893083014786932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwNTIwNzAyMDA1NDcxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg
-- ![Image 8](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/907282928_18078293852783764_125728857166463726_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwNTIxMDY1MjM2NzYyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=
-- Title: Threads • Log in
+- [![Image 3: raiders’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/357776268_609556991274271_3789049738053271488_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDY3LmMyIn0&_nc_ht=scontent.cdninstagram.com
+
+## 抓取品質
+
+- content_quality: `strong`
+- keyword_hits: AI、RAG、Make
+- zh_ratio: `0.0`
+- source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+## 原始抓取內容
+
+```text
+Title: Threads • Log in
 
 URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -73,27 +85,61 @@ Markdown Content:
 
 New thread
 
-[Search](https://www
-- Title: Threads • Log in
+[Search](https://www.threads.com/search)
 
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+Messages
 
-Final URL: https://www.threads.com/?error=invalid_post
+Activity
 
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+Profile
 
-Markdown Cont
-- [![Image 13: The Clarence Thomas Dissent That Could Lead to Impeachment for Trump](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/13588257613587650360?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYInnK-iJTlo%2Fmaxresdefault.jpg&utld=ytimg.com&_nc_sid=1d65fc&_nc_ht=ex
+Insights
 
-## 抓取品質
+[Log in](https://www.threads.com/login?show_choice_screen=false)
 
-- content_quality: `medium`
-- keyword_hits: AI
-- zh_ratio: `0.0`
-- source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+More
 
-## 原始抓取內容
+[](https://www.threads.com/)
 
-```text
-![Image 4](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/910249314_18078293801783764_1180197414940948780_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwNTIwNjE0Nzc1NDc3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA5Mi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=6UETpVU6nOwQ7kNvwEqaiBd&_nc_oc=Ado_c3qVz653lEEBQGlXnonsh0z4Pku9u6X75YxF9F_ghDDT7DiqGbikRApVdYDmP13Yyc9GIjXAXbIh3ULCGEcm&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=20ynx1Yr_OzvLZfAKQMH8g&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWXtf002ZKgF-TI3u9qlIxUXMh3zwu9U0er3izkSRYh1g&oe=6B131898)
+[](https://www.threads.com/)
+
+[](https://www.threads.com/search)
+
+# [Home](https://www.threads.com/?error=invalid_post)
+
+[![Image 1: chellylondon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/755221050_17978462205100627_7354435340313092619_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gH0vmAzxaON9VlhzeVQWZpQaVoA-26_9CFGAkWeQxW2uKhdYcPIJnG8YI0eFAfD1Sc&_nc_ohc=WprmfRTNtHYQ7kNvwEclVp-&_nc_gid=96jaZX-t3AxMYO3WW9klEA&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUQQ08brmDZOn_K8IKTXpzNJGZALVB8dmhiCWNoaZyndw&oe=6B14DDBC&_nc_sid=10d13b)](https://www.threads.com/@chellylondon)
+
+[chellylondon](https://www.threads.com/@chellylondon)
+
+[22h](https://www.threads.com/@chellylondon/post/DgX8zU_EbGd)
+
+:: Toddler Mom’s this one is for you. I just got my son two pair of shoes for $30 from vans. If you don’t want to order online, they do honor the price in the store. RUN dont walk!
+
+[![Image 2](https://scontent.cdninstagram.com/v/t51.82787-15/937225596_17998561506100627_8671324168710452584_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=NDA0MTk2NjYwMDYwNTI0OTk0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTMyMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=sLyONf2K-kQQ7kNvwHdIq-B&_nc_oc=AdqtXDG7FWPDbjCm5piCJcmb92I2gOz_XXRygXPRf7IPa1opiEANbCpmKNZNiDYkXas&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=96jaZX-t3AxMYO3WW9klEA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQX07bgEBf2Oq4QdXIKBX6CCytRpDH6C8uagwRT2fMubbQ&oe=6B14DA68)](https://www.threads.com/@chellylondon/post/DgX8zU_EbGd/media)
+
+220
+
+19
+
+11
+
+206
+
+[![Image 3: kenkrantzcomic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/359290046_1460363751466553_7882006280140862948_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby43NzUuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gH0vmAzxaON9VlhzeVQWZpQaVoA-26_9CFGAkWeQxW2uKhdYcPIJnG8YI0eFAfD1Sc&_nc_ohc=FtSllQ9QY10Q7kNvwE6HKKD&_nc_gid=96jaZX-t3AxMYO3WW9klEA&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUhhGs-yOQO-ob3SpwuQJZfLDpo6-8fzrpkUELPZnYUlw&oe=6B14C269&_nc_sid=10d13b)](https://www.threads.com/@kenkrantzcomic)
+
+[kenkrantzcomic](https://www.threads.com/@kenkrantzcomic)
+
+[17h](https://www.threads.com/@kenkrantzcomic/post/DgYjXfjGnUx)
+
+Ground ground in the ground he's in the ground. RIP Mike Love.
+
+142
+
+1
+
+12
+
+22
+
+[![Image 4: raiders’s profile picture](https://scontent.cdninstagram.com/v
 ```

@@ -8,10 +8,11 @@ category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
+  - "Make"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0117
-generated_at: "2026-11-30T08:53:22+00:00"
+zh_ratio: 0.0095
+generated_at: "2026-12-01T16:29:01+00:00"
 ---
 
 # kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads
@@ -28,7 +29,7 @@ Title: 高見龍.agent (@kaochenlong) on Threads
 
 ## 使用工具
 
-Claude、Claude Code
+Claude、Claude Code、Make
 
 ## 原始工作流拆解
 
@@ -66,19 +67,19 @@ URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2
+[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1
 - Title: 高見龍.agent (@kaochenlong) on Threads
 
 URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
+[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、Agent、agent、工具
-- zh_ratio: `0.0117`
+- keyword_hits: AI、Claude、Make、Agent、agent、工具
+- zh_ratio: `0.0095`
 - source_url: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 原始抓取內容
@@ -119,7 +120,7 @@ More
 
 12.3K views
 
-[![Image 1: A Threads user’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=zboVFTJI6P0Q7kNvwFDwKDq&_nc_oc=AdpybSXOXbZNrjUV8jyHeLUSc44ZXyeVd1YUtNbwUYHwXAtHfdEfDJC2H3iPhCo1To8&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWVqgUAyN8SWPcwEITWpGtq70L1z_ik17QX-h67qe9ahA&oe=6B13190B)](https://www.threads.com/@kaochenlong)
+[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=zboVFTJI6P0Q7kNvwE3UFw-&_nc_oc=AdoAJw4jSY0hNsQycu_HazNb9pkoVq1M04r8rVsU9ltVX8gQiQm3DCvupXR4W0u7kZ0&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVpuaDHxCmJyzLX5Yq2pRthcEyKWmN_K5WIqHeo8CqdYQ&oe=6B14DB0B)](https://www.threads.com/@kaochenlong)
 
 [kaochenlong](https://www.threads.com/@kaochenlong)
 
@@ -131,7 +132,7 @@ CC 有「叫 Opus 想，然後叫 Sonnet 做」的模式了，Good！就是台�
 
 Translate
 
-[![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=r4lTypD0Jf0Q7kNvwG-MPBR&_nc_oc=Adp7DD2u2O_lR0lAd_-e0zNl0EQvQ1SBESwd4JsTNZHl9puT302pm6aRZYn4FH7KlDU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=VIoUtB9qa8DPX1pFFCc7UQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVl3-CZrIrXW7nQpvJiJ3gZvC1MXlFOiGkcGz6MV5pC0w&oe=6B130FA0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=r4lTypD0Jf0Q7kNvwFGkVbO&_nc_oc=AdpYZkB4Tbm9xdcBtS302FdghYUM1mubbCVq153TiBz2lizFloxC7a47JVqIlPeOsbw&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=y-U5lgv_Ntu3emgZIkNjrA&_nc_ss=7b389&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXxh-l-Ohgx-bHkpqah7XwYEhtpwUzjM50AspiiQifQ2w&oe=6B14D1A0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
 
 218
 
@@ -141,11 +142,11 @@ Translate
 
 16
 
-[![Image 3: john.mc.1988’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/455832773_1955609024871646_353547486828154406_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GMV0KxvePD_1nfIGACbOn_uQDegEbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=DkmYDjaQUCAQ7kNvwHbnzpo&_nc_oc=AdqMx8CV74Htbxt7xEhNSSRih4y_VHyA4-4AlBWuiccHfZHrQi-sgIZ3CRiPImm4Xx4&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQW-9v1YpWZYJD3aFZZ9ywSCIxirw6wVhTTPFi5MQtqOFg&oe=6B13258D)](https://www.threads.com/@john.mc.1988)
+[![Image 3: frencyliu’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=T49xc8AiYUcQ7kNvwFFnMzW&_nc_oc=Adod49WlAiVZslhEULCTa3JwJ_0KILTcTIHNcPQHyW-jbBPzWAr4oXAQHCBjFPI9bD0&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=RP5dp5MFDk4fLC6SyBfqUw&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVfVgDO3j_EWPfDLeNUUqbjWUvX2_uo9VpPShDAEN9zUA&oe=6B14BF59)](https://www.threads.com/@frencyliu)
 
-[john.mc.1988](https://www.threads.com/@john.mc.1988)
+[frencyliu](https://www.threads.com/@frencyliu)
 
-[08/12/25](https://www.threads.com/@john.mc.1988/post/DNRyizTS3Pq)
+[08/12/25](https://www.threads.com/@frencyliu/post/DNRtpRfhLjO)
 
-![Im
+酷 話說……pro $20 為什麼不能選模型……永遠 sonn
 ```

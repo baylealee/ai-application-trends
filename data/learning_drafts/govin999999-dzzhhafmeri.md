@@ -9,7 +9,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-11-30T08:53:22+00:00"
+generated_at: "2026-12-01T16:29:01+00:00"
 ---
 
 # govin999999 的 AI 工作流案例：Title: Threads • Log in
@@ -58,27 +58,24 @@ Title: Threads • Log in
 
 reply_summary_status: `partial`
 
-- Title: Threads • Log in
-
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Markdown Content:
-[![Image 1: ella.doodella’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/5
+- [![Image 3: laurenyuanxu’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/524333958_17850538527510592_5149548062561563018_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMxIn0&_nc_ht=scontent-s
 - Title: Threads • Log in
 
 URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+Markdown Content:
+[](https://www.threads.com/)
 
-Markdown C
-- Markdown Content:
-[![Image 1: ella.doodella’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/588630428_17863856730517452_3270129403967398697_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby44OTYuYzIifQ&_nc_ht
-- [![Image 4: scarytoremarry’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/559503033_18084108872300049_2630273118547868275_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdnins
-- [![Image 2: the_falcoholic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358029782_250297511064908_8589252476613327344_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MDEuYzIifQ&_nc_ht=scontent.cdninstagr
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://w
+- No, but the fact that it was a simple IRISH stew that ended up winning the President over, ultimately becoming a game changer for Ms. Van Rhijn and game over for Ms. Russell during that dinner, is what makes it so fascinating to me. Bertha herself is Irish, ye
+- [![Image 8](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/935701599_18184417075439301_7020086301455848607_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA0ODkwOTA3MzkzNjQ1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&ef
+- [![Image 4: cuddyseason’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/629790500_17945768181104974_3873735295430210510_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMxIn0&_nc_ht=scontent-se
 
 ## 抓取品質
 
@@ -92,7 +89,7 @@ Markdown C
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
@@ -125,35 +122,25 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: scarytoremarry’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/559503033_18084108872300049_2630273118547868275_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gH15vKF1roWQTbZdChKCKs4s4O2Coc6-j4qxHeKvL_YQmfNQqWWnLfnj2haN_mVVeQLViZZdIxIirtf_6djQs95&_nc_ohc=dfNtEK-pw3cQ7kNvwHNzOwd&_nc_gid=ZHy2HNuGAh7uoblnRgboWQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXN45F3MnjbPn0CnCJabD9IJHS2dTiW_lQJw2mqna9jHA&oe=6B12F71B&_nc_sid=68810c)](https://www.threads.com/@scarytoremarry)
+[![Image 1: dseas17’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/907215110_17965358895246983_2507644443299005213_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gFQuxVhEAwmGuNnhzJJlajRMQKUp0aRe7WyweG-GWBO1F7O-3AZiznUL-D10kKyHr0&_nc_ohc=cZ-y1PR6pg0Q7kNvwHkszrE&_nc_gid=IDEmgIljiOwfVe62_inJJw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU75mW-yKEZTPINrOoclKd4p2Naimm8cZr1RSX-i6_R6Q&oe=6B14B2D9&_nc_sid=10d13b)](https://www.threads.com/@dseas17)
 
-[scarytoremarry](https://www.threads.com/@scarytoremarry)
+[dseas17](https://www.threads.com/@dseas17)
 
-[8h](https://www.threads.com/@scarytoremarry/post/DgWEb9ym2aD)
+[Crypto](https://www.threads.com/search?q=Crypto&serp_type=tags&tag_id=18273361459082650)
 
-What’s one small thing you did after your divorce that made you think, “I’m going to be okay”? Somebody in their first week needs to hear it.
+[19h](https://www.threads.com/@dseas17/post/DgYTn8Lj5pu)
 
-67
-
-64
+XRP has practically become the political party of cryptocurrency. People pick a side and defend it like their identity depends on it. The supporters think every banking announcement means XRP is going to explode. The critics act like anyone holding it is financially illiterat🤦‍♀️
 
 1
 
-[![Image 2: __alysonwonderland__’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/877055212_17995431594106579_4091127730786103284_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gH15vKF1roWQTbZdChKCKs4s4O2Coc6-j4qxHeKvL_YQmfNQqWWnLfnj2haN_mVVeQLViZZdIxIirtf_6djQs95&_nc_ohc=4HLe4mgSyB8Q7kNvwG3gjcr&_nc_gid=ZHy2HNuGAh7uoblnRgboWQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWRhpB_PiGaYwXusQ2EPOCSUrv92kO1LogLvzcbb7bKNQ&oe=6B130C30&_nc_sid=68810c)](https://www.threads.com/@__alysonwonderland__)
+[![Image 2: darren.mart27’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/649187101_18059438819384971_5033817971581982191_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gFQuxVhEAwmGuNnhzJJlajRMQKUp0aRe7WyweG-GWBO1F7O-3AZiznUL-D10kKyHr0&_nc_ohc=nh8FNb3KvBEQ7kNvwGMG0VZ&_nc_gid=IDEmgIljiOwfVe62_inJJw&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUreBPySBB3YdJwPjcsbIfZVFS2me2rARzDj42p5-FYhw&oe=6B14CC0D&_nc_sid=10d13b)](https://www.threads.com/@darren.mart27)
 
-[__alysonwonderland__](https://www.threads.com/@__alysonwonderland__)
+[darren.mart27](https://www.threads.com/@darren.mart27)
 
-[7h](https://www.threads.com/@__alysonwonderland__/post/DgWMEzim4CL)
+[12h](https://www.threads.com/@darren.mart27/post/DgZHvY4FHQV)
 
-As a girl from the south, I have earthquake questions. Like…how do you know that the main one is the main one? Like how do you know that it’s done with the big shakes after the 5.0 quake? Like, do you KNOW these are aftershocks?
+I didn't realize until this Ted Lasso binge that Jason Sudeikis is actually a great actor. He's not just an "aww shucks" comedian, he knows how to take us through a full emotional journey with subtle expressions. I'm really impressed.
 
-Like I will help y’all with tornado questions, I just need some Seismic Splainin’ please.
-
-51
-
-128
-
-2
-
-[![Image 3: lmichellesmith’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/483285752_1139045631050609_4455863837719352387_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gH15vKF1roWQTbZdChKCKs4s4O2Coc6-j4qxHeKvL_YQmfNQqWWnLfnj2haN_mVVeQLViZZdIxIirtf_6djQs95&_nc_ohc=yZB5726tcF0Q7kNvwG1gqln&_n
+[![Image 3](https://scontent.cdninstagram.com/v/t51.82787-15/916148775_18104061821384971_1906617245903311828_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ig_cache_key=NDA0MjI5NjE4MzM5MzM4MzQ0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNzUwLnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=DmN9efUsne4Q7kNvwHt7ueD&_nc_oc=AdoJm0gh1-9dIrYfdE4sE_YiFgg0jCTsvlH7TZPOIznBkStDiWTphDcTn9K29uvc0Xw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23
 ```

@@ -7,12 +7,15 @@ language: "unknown"
 category: "mcp"
 tools:
   - "Claude"
+  - "ChatGPT"
   - "GPT"
   - "MCP"
+  - "GAS"
+  - "Codex"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0087
-generated_at: "2026-11-30T08:53:22+00:00"
+zh_ratio: 0.017
+generated_at: "2026-12-01T16:29:01+00:00"
 ---
 
 # atai_coding_data 的 AI 工作流案例：[數據分析](https://www.threads.com/search?
@@ -29,7 +32,7 @@ generated_at: "2026-11-30T08:53:22+00:00"
 
 ## 使用工具
 
-Claude、GPT、MCP
+Claude、ChatGPT、GPT、MCP、GAS、Codex
 
 ## 原始工作流拆解
 
@@ -65,28 +68,20 @@ reply_summary_status: `partial`
 
 - Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
 
-URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
-
-Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/7584691
-- Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
-
 URL Source: http://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Final URL: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
-[![Image 1: atai_coding_data’s profile pi
-- Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2F
-- Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2F
+[](https://www.threads.com/)
+
+[Home](http
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、GPT、MCP、Agent、agent、整理、生成
-- zh_ratio: `0.0087`
+- keyword_hits: AI、Claude、ChatGPT、GPT、MCP、Codex、Agent、agent、整理、生成、設計
+- zh_ratio: `0.017`
 - source_url: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 ## 原始抓取內容
@@ -113,7 +108,7 @@ Profile
 
 Insights
 
-[Log in](https://www.threads.com/login?next=https%3A%2F%2Fwww.threads.com%2F%40atai_coding_data%2Fpost%2FDZUK8bdmenT&show_choice_screen=false)
+[Log in](https://www.threads.com/login?show_choice_screen=false)
 
 More
 
@@ -127,13 +122,13 @@ More
 
 11.8K views
 
-[![Image 1: atai_coding_data’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-pSJ4sGfIlsQ7kNvwHURth4&_nc_oc=AdpK6G6y663USPnlWZSxBt9hADXNQYoeSQHCVZHUa2VSYmjtG-sIkYKFSxd3LJfN1aE&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=CIlzzoZzvC_QICfQ6H6LKQ&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQV1WCiPnt0hiSIq6xAo-Ii29jLQ8iyRpKWVxOQ9jIL2Cw&oe=6B130615)](https://www.threads.com/@atai_coding_data)
+[![Image 1: atai_coding_data’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-pSJ4sGfIlsQ7kNvwFPuZ4m&_nc_oc=AdpBurGNXNPhuw0sfoAiP81c_837sGHLyosWnOOJOWiNYgRI_B-eJQEWZE-1h5t00f4&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=AMRptFZLkNN8rCs-R5Htbw&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU-z6owRdJqWTJEm9sjuTnSvJjnxg01PxO5qqI5zUZ_WQ&oe=6B14C815)](https://www.threads.com/@atai_coding_data)
 
 [atai_coding_data](https://www.threads.com/@atai_coding_data)
 
 [數據分析](https://www.threads.com/search?q=%E6%95%B8%E6%93%9A%E5%88%86%E6%9E%90&serp_type=tags&tag_id=18423481333053834)
 
-[06/08/26](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT)
+[06/07/26](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT)
 
 MCP x META 廣告數據串接教學
 
@@ -147,7 +142,7 @@ MCP x META 廣告數據串接教學
 
 ** 圖片皆為AI 生成的Demo 數據
 
-[![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/720031476_17972772141105477_18957545394604620_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzkxNDgwMjEwOTIxMzE3NDIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=jpHlut5KbTcQ7kNvwE5uBOM&_nc_oc=AdoBBL4ddcrdj2116VIR958zG9ffvi3_GucPGLmej2wEtx2DFGMYFDUnIqm1sq2ymVc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=MsWY3NaLnLDeb1qfb2PExQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUUd1W7eH6kQ_wCR_Ndya9h8-vJVm2HYV3Hwzw0QWnVTw&oe=6B12FAA6)](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/720031476_17972772141105477_18957545394604620_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzkxNDgwMjEwOTIxMzE3NDIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=jpHlut5KbTcQ7kNvwEXbnx_&_nc_oc=Adr1D_fbeB_GpxVgSeUqbU8-GGMKUD9WVkIofrtmPHHTV29L5wH3xq5F75YGdu8Yuho&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=f8Nf21W-hoyunwZK4w4gzA&_nc_ss=7b389&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQU0F8rFZQ4DFRLSxFxMFTGvEE8cS3Gpm6jwa0t0GIYj3A&oe=6B14BCA6)](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT/media)
 
 150
 
@@ -157,5 +152,5 @@ MCP x META 廣告數據串接教學
 
 96
 
-[![Image 3: atai_coding_data’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-pSJ4sGfIlsQ7kNvwHURth4&_nc_oc=AdpK6G6y663USPnlWZSxBt9hADXNQYoeSQHCVZHUa2
+[![Image 3: atai_coding_data’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-pSJ4sGfIlsQ7kNvwFPuZ4m&_nc_oc=AdpBurGNXNPhuw0sfoAiP81c_837sGHLyosWnOOJOWiNYgRI_B-eJQEWZE-1h5t00f4&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_n
 ```
