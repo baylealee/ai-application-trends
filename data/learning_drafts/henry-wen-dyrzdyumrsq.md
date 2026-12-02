@@ -7,11 +7,10 @@ language: "unknown"
 category: "coding"
 tools:
   - "Manus"
-  - "GAS"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0738
-generated_at: "2026-12-01T16:29:01+00:00"
+zh_ratio: 0.0887
+generated_at: "2026-12-02T21:55:36+00:00"
 ---
 
 # henry.wen 的 AI 工作流案例：Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競
@@ -28,7 +27,7 @@ Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫
 
 ## 使用工具
 
-Manus、GAS
+Manus
 
 ## 原始工作流拆解
 
@@ -64,20 +63,28 @@ reply_summary_status: `partial`
 
 - Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
 
+URL Source: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
+
+Markdown Content:
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165
+- Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
+
 URL Source: http://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Final URL: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.c
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.c
 - Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA
+- Markdown Content:
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA
 
 ## 抓取品質
 
 - content_quality: `strong`
 - keyword_hits: AI、工作流、自動化、流程、工具、整理、生成
-- zh_ratio: `0.0738`
+- zh_ratio: `0.0887`
 - source_url: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 ## 原始抓取內容
@@ -118,7 +125,7 @@ More
 
 805 views
 
-[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=R-eWAlpC5OIQ7kNvwF0l8Sk&_nc_oc=AdrwFZIQvtHGvf6BswhtrDGnblvn8kwkrRfO6T-c85SMTTVNDmHrCiv1Ai0bvOLzVoM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=9WiM2x_pBLF1YLl0HXtZEQ&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVEF9-GQnnVXVrc17xahc1IL66s3oo2mBJN8i5o6P23hg&oe=6B14AC85)](https://www.threads.com/@henry.wen)
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=NUuP1tCDAxEQ7kNvwFzpQcS&_nc_oc=AdrQ5PQ-lxqZv9CgwyXBioJAqQwNXOm9j3b2wWcFwDp1Q3COQ3l-LdKKjHxNsI_TOH4&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=i8iK5shtomoSJVr9N5Wkjg&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWLAVhp13D-4Hkir8NcA7ZrbxzPo7CCnXZB_4y-fc-0fg&oe=6B166E85)](https://www.threads.com/@henry.wen)
 
 [henry.wen](https://www.threads.com/@henry.wen)
 
@@ -132,7 +139,19 @@ Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫
 
 Translate
 
-![Image 2](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/705259302_18587927410029292_198851330198745150_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMzM4MTA0MjUzMjUzNjk0MjE4NTg3OTI3NDA0MDI5Mjky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMTUuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=-1Na9CXfPWcQ7kNvwEtpN_2&_nc_oc=Adp4vn3I-vovaKYkEb8DsuvVm9QSDLgtKlY8S1xQs6yVvfK8zr-f3fPSth3ppLOJeMk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=Eyua8Ko9eV9-tDINUaELMA&_nc_ss=7b389&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQUkDX7GxTf5BnrWGeIH9W_PCsUoRXBmSVTP4xdDHYNOCw&oe=6B14B63D)
+![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/705259302_18587927410029292_198851330198745150_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMzM4MTA0MjUzMjUzNjk0MjE4NTg3OTI3NDA0MDI5Mjky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMTUuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=PrIwFUcR9JsQ7kNvwHeU4WC&_nc_oc=AdrnJsoDc7tD65USPiupWyBrx1wQwU46TOrgLFGBMGrG62rDYP-TCoW06kBB1Uj3x-I&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=cExZHEHkRyUeHb9VCkl3QQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQUKFUlGcLq5-smVukJNQm7MaO_kAxsCecpwMvGM_zZtOw&oe=6B16783D)
 
-[Video 4](https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNsjbO1iGPmsgygwhUK6TPg4rzvxekYcKtZsuOkHOowqVsNVGuQm5A2Qm3GiskVBRx5Mw9hlpFkhELpffQaj5viTNoiC2CUEjONU9s.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=O8-28MLyuYEQ7kNvwGhCnxS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzMyMjMzODkyNDU5OTkyMywiYXNzZXRfYWdlX2RheXMiOjE5MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjcwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=fba47b055de6ea80&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENTRCMDM2ODVGQkQ3RjAzM0VBNDQwMkRDNkM4MTJBRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyNDAwNzhFQ
+Sorry, we're having trouble playing this video.
+
+[Learn more](https://l.threads.com/?u=https%3A%2F%2Fwww.facebook.com%2Fhelp%2F396404120401278%2Flist&e=AUAPo3tuW5xlMar7vmp4SfFilFdowOFtrl1bT1q713IET_R-W3wGsSY6i9JMDrbeVPr49dqyTe1XNFBbOa3F7IfQRGe8vQLNtVLvlVmn6t9fsMyRc6E)
+
+henry.wen
+
+13
+
+1
+
+9
+
+[![Image 3: nosugar_greentea’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/887160497_17941157991397006_4695248567028436286_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GLH_4DSOtu9cY70-AD5N5Pmx3yhBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=sL_XOnIyejcQ7kNvwGEJ0mu&_nc_oc=AdqFXI24vrVIyhFu0COvT2PQpWS4saFT5V8LJWJSOTadEeWCG
 ```
