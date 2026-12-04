@@ -1,24 +1,26 @@
 ---
-title: "govin999999 的 AI 工作流案例：Title: Threads • Log in"
+title: "govin999999 的 AI 工作流案例：The Kings are expected to make Zach LaVine"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
+  - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-02T21:55:36+00:00"
+generated_at: "2026-12-04T01:22:39+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Title: Threads • Log in
+# govin999999 的 AI 工作流案例：The Kings are expected to make Zach LaVine
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Title: Threads • Log in
+The Kings are expected to make Zach LaVine, Domantas Sabonis and Malik Monk available in trade discussions as the deadline approaches, per ShamsCharania.
 
 ## 這篇在解決什麼問題
 
@@ -26,7 +28,7 @@ Title: Threads • Log in
 
 ## 使用工具
 
-待人工確認
+Make、GAS
 
 ## 原始工作流拆解
 
@@ -56,30 +58,14 @@ Title: Threads • Log in
 
 ## 回覆區重點
 
-reply_summary_status: `partial`
+reply_summary_status: `unavailable`
 
-- [![Image 3](https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/932835098_30582227811377490_5670272742136567830_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjkyNTM2MDYwMTQ3OTY0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg
-- Title: Threads • Log in
-
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://w
-- [![Image 4: erikjpearsonmusic’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/715730242_18362000614237235_2188495981779207986_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scont
-- [![Image 1: migueliletocarlos’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/938504143_18653193331027020_3990033814907192664_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scont
+- 目前公開抓取結果沒有可可靠分離的回覆內容。
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: AI
+- content_quality: `strong`
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -88,7 +74,7 @@ New thread
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
@@ -121,27 +107,41 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: hylahyla’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/619665223_17850452667664954_1137943578081925205_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=110&_nc_oc=Q6cZ2gG_9HuV5BPFU_0wue6Sg_mpVInQY08uwmLV_SY315iKnQyqVG5IVFb23FLX8F2jqj4&_nc_ohc=qc75wxNGwHwQ7kNvwF224_w&_nc_gid=-oJzZRO2AIlfM5yHnLXHlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWs8bep17eCHhjkDfi3Syb6CA3LRPwVFuXqJsFCreCiMA&oe=6B1659DD&_nc_sid=10d13b)](https://www.threads.com/@hylahyla)
+[![Image 1: thatemilywaldon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/543786266_17924344116106659_3159685287548323569_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gFpAldfVbCFvB5EPzp3Lha9mr_1_EsyuoZ9yRsVEgLodtmGCLQKHheVJhO3OyvMAG0&_nc_ohc=eQixJbzkk8wQ7kNvwFDWDwt&_nc_gid=ptuzzFT2q-xFhkjLZjJYlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQV7tbHJZvGIVbD_Hyb2akTheQFMTnUjUAO006xbULOpIQ&oe=6B17EF41&_nc_sid=10d13b)](https://www.threads.com/@thatemilywaldon)
 
-[hylahyla](https://www.threads.com/@hylahyla)
+[thatemilywaldon](https://www.threads.com/@thatemilywaldon)
 
-[17h](https://www.threads.com/@hylahyla/post/Dgbtc5xpd9h)
+[22h](https://www.threads.com/@thatemilywaldon/post/DgeHHGVDuad)
 
-I don’t understand why everyone keeps pronouncing Jensen Huang without the H. They’re pronouncing it like his name is spelled WANG or WONG. Why is there no aspirated H sound when these otherwise very intelligent reporters say his name? Yes, it’s annoying as someone who speaks Chinese. But it’s spelled with the romanized letter H for God sakes!
+GIF therapy time. Drop your current feelings below, MLB fam.
 
-17
+50
 
-16
+104
 
-[![Image 2: left_eye_blind’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/484984283_1795249877931741_9130471471953415070_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby42NDIuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gG_9HuV5BPFU_0wue6Sg_mpVInQY08uwmLV_SY315iKnQyqVG5IVFb23FLX8F2jqj4&_nc_ohc=URXV8qaTiaQQ7kNvwFnw0WN&_nc_gid=-oJzZRO2AIlfM5yHnLXHlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXDh3i6MOW03N-SWmYVmvR544s24L0krSLQH_Gi_Gungg&oe=6B1654AC&_nc_sid=10d13b)](https://www.threads.com/@left_eye_blind)
+2
 
-[left_eye_blind](https://www.threads.com/@left_eye_blind)
+[![Image 2: covie_93’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358528981_1229914251044716_441780462984622923_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby40MDAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFpAldfVbCFvB5EPzp3Lha9mr_1_EsyuoZ9yRsVEgLodtmGCLQKHheVJhO3OyvMAG0&_nc_ohc=3akc6Ajn74sQ7kNvwHnYNGV&_nc_gid=ptuzzFT2q-xFhkjLZjJYlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWsZ6HOFTF3GgDFqd1SmpoR4sFlRxMglJ2pQmZwFcohlA&oe=6B17FA24&_nc_sid=10d13b)](https://www.threads.com/@covie_93)
 
-[21h](https://www.threads.com/@left_eye_blind/post/DgbPFlslpKg)
+[covie_93](https://www.threads.com/@covie_93)
 
-I'm on the fence about this, $10 I didn't have to send my kiddo with anything, but at the same time, what about other parents? $10 isn't much for me, but for someone else it could mean their child can't attend
+[7h](https://www.threads.com/@covie_93/post/DgfqRXzG_Zc)
 
-Thoughts?
+To think that the justice department looked at all this and thought no investigation of Huang was necessary but mobilized the entire federal government to investigate a former olympian for touching the Reflecting Pool is crazy!
 
-[![Image 3](https://scontent.cdninstagram.com/v/t51.82787-15/941445254_17929270209433276_7733535953024337236_n.webp?_nc_cat=111&ig_cache_key=NDA0Mjg5MTQ0NTI2NjcxNTI5Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTUzNi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=69inb5z0AVYQ7kNvwH_ipTS&_nc_oc=Adq1cVN0NbhZDgPAZyE-0j0RkpPQzomJoEWIfOPyxrh2ilm2XiVB3qEsGvm9_97vBpU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=-oJzZRO
+2.9K
+
+27
+
+212
+
+11
+
+[![Image 3: meidastouch’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358355031_1519142135497486_6605009527406147878_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby40MDAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFpAldfVbCFvB5EPzp3Lha9mr_1_EsyuoZ9yRsVEgLodtmGCLQKHheVJhO3OyvMAG0&_nc_ohc=7DcCkLDH6b8Q7kNvwGNXlp_&_nc_gid=ptuzzFT2q-xFhkjLZjJYlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXuxR_jD-9zosudU7lCZYyR0_xGQxIJMfimaJHml2JUxQ&oe=6B17DDBD&_nc_sid=10d13b)](https://www.threads.com/@meidastouch)
+
+[meidastouch](https://www.threads.com/@meidastouch)
+
+[8h](https://www.threads.com/@meidastouch/post/DgfpE0DAtRA)
+
+Gallego: You do realiz
 ```

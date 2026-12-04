@@ -4,13 +4,17 @@ source_url: "https://www.threads.com/@itszero/post/DYH_wqQGzgH"
 source_author: "itszero"
 post_id: "DYH_wqQGzgH"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
+  - "Claude"
+  - "Claude Code"
+  - "RAG"
+  - "Cursor"
   - "Codex"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0174
-generated_at: "2026-12-02T21:55:36+00:00"
+zh_ratio: 0.0495
+generated_at: "2026-12-04T01:22:39+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -27,11 +31,15 @@ generated_at: "2026-12-02T21:55:36+00:00"
 
 ## 使用工具
 
-Codex
+Claude、Claude Code、RAG、Cursor、Codex
 
 ## 原始工作流拆解
 
 1. 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1. <test name> this fails, fix it 2. "<command>" I need to run this, figure it out
+2. 信我，之後用係任何AI之間遷移都方便好多 - 以Markdown File為依歸，對提升AI輸出嘅穩定性，都好大幫助 - 講咩都假，用左先，邊用邊學，唔好得個睇字
+3. 查資料、更新表格、檢查來源、回報結果：這堂課從你已經會做的流程開始，帶你打造自己的 AI 工作助理。
+4. 這些步驟做久了，真的很想複製一個自己。
+5. 這堂課帶你用 Codex 把熟悉的操作整理成可重複執行的 AI 工作流程，從示範到檢查與回報一起實作👇
 
 ## 可以直接複製的做法
 
@@ -59,23 +67,27 @@ reply_summary_status: `partial`
 
 - Title: 傑洛 Zero Cho (@itszero) on Threads
 
+URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
+
+Markdown Content:
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
+- Title: 傑洛 Zero Cho (@itszero) on Threads
+
 URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.
 - 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1.
 this fails, fix it 2. "
 " I need to run this, figure it out
-- URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
-- Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Codex、prompt
-- zh_ratio: `0.0174`
+- keyword_hits: AI、Claude、RAG、Cursor、Codex、Agent、agent、工作流、流程、prompt、工具、記憶、整理、CLI
+- zh_ratio: `0.0495`
 - source_url: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 ## 原始抓取內容
@@ -86,7 +98,41 @@ Title: 傑洛 Zero Cho (@itszero) on Threads
 URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=h8679gv0CUsQ7kNvwH5dKcM&_nc_oc=AdoCi-CgTopsZQq9PAzXoNhEzLng3EEzj8CSwvq4C5pYYcY_vlgjkonyoW4EA1JO_s0&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=16N80Sh53JjrtHdV4I3SDA&_nc_ss=7b389&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVr2kEVT7tMJWrJeMZ71aMQXg7XcMCYVR98PXyk3lxPJw&oe=6B166A0B)](https://www.threads.com/@itszero)
+[](https://www.threads.com/)
+
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/search)
+
+Messages
+
+Activity
+
+Profile
+
+Insights
+
+[Log in](https://www.threads.com/login?show_choice_screen=false)
+
+More
+
+[](https://www.threads.com/)
+
+[](https://www.threads.com/)
+
+[](https://www.threads.com/search)
+
+# [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
+
+629 views
+
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=upuGNK2R20sQ7kNvwE8SDxM&_nc_oc=Ado_he4vWfNH3pb305F9xuAJcIs0etl9doY2DhYbSWUDYiDxJcqm0FYkf-Zvh1ZQiIc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=328mPghdaNH2_i1uhmdnRg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUwC6ULh6G-XAJbNyYbeBl3bVtBekJY6wJpowuawl92HA&oe=6B17F3CB)](https://www.threads.com/@itszero)
+
+[itszero](https://www.threads.com/@itszero)
+
+[05/09/26](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1. <test name> this fails, fix it 2. "<command>" I need to run this, figure it out
 
@@ -95,4 +141,16 @@ it just works™
 18
 
 1
+
+[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=PxXG0mSLIy8Q7kNvwHvoAhQ&_nc_oc=Adrj4peZbHMpPLVCKyP3az6qUeiYVeDvzibYZCmH28m9YEhKuj7EHDg_LJ0YZbH2yBQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=328mPghdaNH2_i1uhmdnRg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUliXYxhtGEhwBo4GTt5aurIZ_Koan3XjlxHL01tyJ_ag&oe=6B17D2D1)](https://www.threads.com/@ethanhuang13)
+
+[ethanhuang13](https://www.threads.com/@ethanhuang13)
+
+[05/10/26](https://www.threads.com/@ethanhuang13/post/DYKDh9DlHlI)
+
+大道至簡
+
+Related threads
+
+[![Image 3: cs2pm_ghost’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/486616588_609315855434671_6411448859237287813_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GAwuAR2vgx5nKyoCAIUHbKbECvpYbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=Kj4yCRB1l84Q7kNvwF1fESH&_nc_oc=AdqO7wa1RFuwQi-wd9zGYnwaT_BmkvQXrLxnH4cOlBJlxfh3kH7rhMNm77PYDvQ05gI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWUHYn1AdntGnlE64wZ9sjvQBroNO8F2DSEf2EKnYizOA&oe=6B17D379)](https://www.threads.com/@cs2pm_ghost)
 ```
