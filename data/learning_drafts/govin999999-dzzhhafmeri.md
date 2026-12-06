@@ -1,5 +1,5 @@
 ---
-title: "govin999999 的 AI 工作流案例：The Kings are expected to make Zach LaVine"
+title: "govin999999 的 AI 工作流案例：Missouri is short on revenue to fund state"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
@@ -7,20 +7,19 @@ language: "unknown"
 category: "coding"
 tools:
   - "Make"
-  - "GAS"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-04T01:22:39+00:00"
+generated_at: "2026-12-06T08:00:52+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：The Kings are expected to make Zach LaVine
+# govin999999 的 AI 工作流案例：Missouri is short on revenue to fund state
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-The Kings are expected to make Zach LaVine, Domantas Sabonis and Malik Monk available in trade discussions as the deadline approaches, per ShamsCharania.
+Missouri is short on revenue to fund state services, so our Republican governor and Republican lawmakers are suggesting we cut taxes…
 
 ## 這篇在解決什麼問題
 
@@ -28,7 +27,7 @@ The Kings are expected to make Zach LaVine, Domantas Sabonis and Malik Monk avai
 
 ## 使用工具
 
-Make、GAS
+Make
 
 ## 原始工作流拆解
 
@@ -58,9 +57,26 @@ Make、GAS
 
 ## 回覆區重點
 
-reply_summary_status: `unavailable`
+reply_summary_status: `partial`
 
-- 目前公開抓取結果沒有可可靠分離的回覆內容。
+- Title: Threads • Log in
+
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown C
+- Title: Threads • Log in
+
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown Co
 
 ## 抓取品質
 
@@ -107,41 +123,35 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: thatemilywaldon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/543786266_17924344116106659_3159685287548323569_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gFpAldfVbCFvB5EPzp3Lha9mr_1_EsyuoZ9yRsVEgLodtmGCLQKHheVJhO3OyvMAG0&_nc_ohc=eQixJbzkk8wQ7kNvwFDWDwt&_nc_gid=ptuzzFT2q-xFhkjLZjJYlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQV7tbHJZvGIVbD_Hyb2akTheQFMTnUjUAO006xbULOpIQ&oe=6B17EF41&_nc_sid=10d13b)](https://www.threads.com/@thatemilywaldon)
+[![Image 1: domhomeops’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/914250900_18000281886105771_1899229766499473407_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gEc4n4XVgupf4j_kkL4ilfmO4P4foUtXCrDQNPS4TV4FxX8FOWKlfc6RceKORDm6jlHVQC6Z8jS7nVWKYngLOCl&_nc_ohc=QT1bO1-vHSEQ7kNvwGZRZB2&_nc_gid=hB0qqRyMRf1kbSdV2uj6Ig&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWaExiWrH5CCKsb2oDzc_IDqaq29q0ixScy-VpxBxNf5g&oe=6B1AEBBC&_nc_sid=68810c)](https://www.threads.com/@domhomeops)
 
-[thatemilywaldon](https://www.threads.com/@thatemilywaldon)
+[domhomeops](https://www.threads.com/@domhomeops)
 
-[22h](https://www.threads.com/@thatemilywaldon/post/DgeHHGVDuad)
+[14h](https://www.threads.com/@domhomeops/post/Dgk0cGdDPJk)
 
-GIF therapy time. Drop your current feelings below, MLB fam.
+What’s one thing your mother did religiously around the house that you’ve decided you’re absolutely NOT carrying into your own household?
 
-50
+25
 
-104
+63
 
-2
+[![Image 2: piper_for_missouri’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/496970836_17907844374117887_2702265340582050060_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDYwLmMyIn0&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gEc4n4XVgupf4j_kkL4ilfmO4P4foUtXCrDQNPS4TV4FxX8FOWKlfc6RceKORDm6jlHVQC6Z8jS7nVWKYngLOCl&_nc_ohc=5U0L64eK_rsQ7kNvwGgxJEu&_nc_gid=hB0qqRyMRf1kbSdV2uj6Ig&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQW0aikHp0aYhBIKDJZ4atU6CEJCF2gBLza9RYUQ3OL0iQ&oe=6B1AD0AF&_nc_sid=68810c)](https://www.threads.com/@piper_for_missouri)
 
-[![Image 2: covie_93’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358528981_1229914251044716_441780462984622923_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby40MDAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFpAldfVbCFvB5EPzp3Lha9mr_1_EsyuoZ9yRsVEgLodtmGCLQKHheVJhO3OyvMAG0&_nc_ohc=3akc6Ajn74sQ7kNvwHnYNGV&_nc_gid=ptuzzFT2q-xFhkjLZjJYlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWsZ6HOFTF3GgDFqd1SmpoR4sFlRxMglJ2pQmZwFcohlA&oe=6B17FA24&_nc_sid=10d13b)](https://www.threads.com/@covie_93)
+[piper_for_missouri](https://www.threads.com/@piper_for_missouri)
 
-[covie_93](https://www.threads.com/@covie_93)
+[10h](https://www.threads.com/@piper_for_missouri/post/DglQjK8HYLY)
 
-[7h](https://www.threads.com/@covie_93/post/DgfqRXzG_Zc)
+Missouri is short on revenue to fund state services, so our Republican governor and Republican lawmakers are suggesting we cut taxes…
 
-To think that the justice department looked at all this and thought no investigation of Huang was necessary but mobilized the entire federal government to investigate a former olympian for touching the Reflecting Pool is crazy!
+Read that again.
 
-2.9K
+810
 
-27
+43
 
-212
+66
 
-11
+5
 
-[![Image 3: meidastouch’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358355031_1519142135497486_6605009527406147878_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby40MDAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFpAldfVbCFvB5EPzp3Lha9mr_1_EsyuoZ9yRsVEgLodtmGCLQKHheVJhO3OyvMAG0&_nc_ohc=7DcCkLDH6b8Q7kNvwGNXlp_&_nc_gid=ptuzzFT2q-xFhkjLZjJYlQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXuxR_jD-9zosudU7lCZYyR0_xGQxIJMfimaJHml2JUxQ&oe=6B17DDBD&_nc_sid=10d13b)](https://www.threads.com/@meidastouch)
-
-[meidastouch](https://www.threads.com/@meidastouch)
-
-[8h](https://www.threads.com/@meidastouch/post/DgfpE0DAtRA)
-
-Gallego: You do realiz
+[![Image 3: alexaphilippou_espn’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/357770175_6276470715800013_2523084662302101404_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby43NTMuYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gEc4n4XVgupf4j_kkL4ilfmO4P4foUtXCrDQNPS4TV4FxX8FOWKlfc6RceKORDm6jlHVQC6Z8jS7nVWKYngLOCl&_nc_ohc=3OALZUi_3UgQ7kNvwHdvIHd&_nc_gid=hB0qqRyMRf1kbSdV2uj6Ig&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU1mHHf1mNrqVxcKsvKuO-CbdxPV0aXjtp4IXc4nMK4Tw&oe=6B1AE860&_nc_sid=68810c)](https://www.threads.com/@alexaphili
 ```

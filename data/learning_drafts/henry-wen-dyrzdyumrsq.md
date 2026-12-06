@@ -9,8 +9,8 @@ tools:
   - "Manus"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0885
-generated_at: "2026-12-04T01:22:39+00:00"
+zh_ratio: 0.0877
+generated_at: "2026-12-06T08:00:52+00:00"
 ---
 
 # henry.wen 的 AI 工作流案例：Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競
@@ -80,7 +80,7 @@ Markdown Content:
 
 - content_quality: `strong`
 - keyword_hits: AI、工作流、自動化、流程、工具、整理、生成
-- zh_ratio: `0.0885`
+- zh_ratio: `0.0877`
 - source_url: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 ## 原始抓取內容
@@ -107,7 +107,7 @@ Profile
 
 Insights
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+[Log in](https://www.threads.com/login?next=https%3A%2F%2Fwww.threads.com%2F%40henry.wen%2Fpost%2FDYrzDyumRsq&show_choice_screen=false)
 
 More
 
@@ -119,9 +119,9 @@ More
 
 # [Thread](https://www.threads.com/@henry.wen/post/DYrzDyumRsq)
 
-808 views
+809 views
 
-[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=NUuP1tCDAxEQ7kNvwHE41te&_nc_oc=AdqMB__-o4nk99wvYKaolktSv38pNFKhvokT6GJLAHtjKRamgCP6R1WkXJqVT9M_nY4&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=VlNMAny_BXiNx6q7llbHNA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUF8wIrxQ9mZ_QJpA7rJM23nPzUd7XdBf4C0k-mi0GQXA&oe=6B17F845)](https://www.threads.com/@henry.wen)
+[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=5CNg2KMki2oQ7kNvwESGcWc&_nc_oc=AdqqsdgxcFRnnxmH2rKWypjXttqHMSviXLleFDuLdoh7g9JscnJOE9gwEDeQIEiCh4o&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=bJ8AFFNggOyNXgpLBFmIIw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV-dFZU3xTBqdFxIDyIEOcvdEC9jv6SMnL_KWQXULueTg&oe=6B1AD385)](https://www.threads.com/@henry.wen)
 
 [henry.wen](https://www.threads.com/@henry.wen)
 
@@ -135,11 +135,11 @@ Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫
 
 Translate
 
-![Image 2](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/705259302_18587927410029292_198851330198745150_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMzM4MTA0MjUzMjUzNjk0MjE4NTg3OTI3NDA0MDI5Mjky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=PrIwFUcR9JsQ7kNvwHK-01U&_nc_oc=Adqn7jJjcLLtQmOuIcYJlLY0ritxK1X0f9lOAVYI5QZ_6hOvBGhk-aRB2CLbg-jDRGU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=DO8P9MV2kjkmvYbVDFvQ-w&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUNfWzwKTmHwGSyRAnWMyZtCcsWIG-c6mlfDZ_MMVqH-w&oe=6B1801FD)
+![Image 2](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/705259302_18587927410029292_198851330198745150_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMzM4MTA0MjUzMjUzNjk0MjE4NTg3OTI3NDA0MDI5Mjky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=kzIv8A-bhMwQ7kNvwFw68eX&_nc_oc=AdrS9GwvCJHNNZDaHej0lkdzRIdroA0as1fkZ_qxwclTIoLJ5GMvFBHjBBeZFJjonxQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=XgR-tmdiH1xlZlPJtyE_dw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQXo-3tGIb83KJxqFgCBTRQ0MC0O6nSHaCMoGR-Q5bqgMA&oe=6B1ADD3D)
 
 Sorry, we're having trouble playing this video.
 
-[Learn more](https://l.threads.com/?u=https%3A%2F%2Fwww.facebook.com%2Fhelp%2F396404120401278%2Flist&e=AUBqBNi5OZFzgVPvMr2awVKSJyqH8bH0m7OB8wey0rU7t7f0CDX1InA1gT7xkiKx-O-3VADBIHwv4Y-mhs1lHNQCZoFR3iANf2zTMT89S_oRpzlQHJk)
+[Learn more](https://l.threads.com/?u=https%3A%2F%2Fwww.facebook.com%2Fhelp%2F396404120401278%2Flist&e=AUC1vooiU56Q8uJM75EtWzOIPwoR5P8HweH-JMCM-KSLIL5IuP0lV5nFJqu8Qy63abWpnzmtkTBdMWlAKcIXN1Qe3FAN7HMeL2wOa0wIGWWUK5HONas)
 
 henry.wen
 
@@ -149,5 +149,5 @@ henry.wen
 
 9
 
-[![Image 3: nosugar_greentea’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/887160497_17941157991397006_4695248567028436286_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GLH_4DSOtu9cY70-AD5N5Pmx3yhBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=sL_XOnIyejcQ7kNvwGGALuH&_nc_oc=Adosg2UDsIIvwy0ugjAmp29LSRQXjcSs9M8TmG_dM2WBkz72
+[![Image 3: nosugar_greentea’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/887160497_17941157991397006_4695248567028436286_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GLH_4DSOtu9cY70-AD5N5Pmx3yhBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=51sqJk0l
 ```

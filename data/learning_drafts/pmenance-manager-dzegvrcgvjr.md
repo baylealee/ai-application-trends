@@ -4,15 +4,16 @@ source_url: "https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR"
 source_author: "pmenance.manager"
 post_id: "DZEgVRcGVJR"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
   - "Notion"
   - "Slack"
+  - "GAS"
   - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0323
-generated_at: "2026-12-04T01:22:39+00:00"
+zh_ratio: 0.0367
+generated_at: "2026-12-06T08:00:52+00:00"
 ---
 
 # pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實
@@ -29,7 +30,7 @@ generated_at: "2026-12-04T01:22:39+00:00"
 
 ## 使用工具
 
-Notion、Slack、GitHub
+Notion、Slack、GAS、GitHub
 
 ## 原始工作流拆解
 
@@ -75,12 +76,13 @@ Markdown Content:
 New thread
 
 [Search](https://www.threads.com/s
+- [![Image 10: GitHub - Oliviaiii/issue_tmp: GitHub Issue Forms、Pull Request 模板與 Projects 繁體中文實作教學](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/12832438084137350568?url=https%3A%2F%2Fopengraph.githubassets.com%2Faa5d77d1c988f211c6697fc56b3e918d1487bffe17c522
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Agent、agent、工作流、流程、工具、整理、Slack、Notion、GitHub
-- zh_ratio: `0.0323`
+- keyword_hits: AI、Agent、agent、工作流、流程、工具、整理、Slack、Notion、GitHub、開源
+- zh_ratio: `0.0367`
 - source_url: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 ## 原始抓取內容
@@ -95,35 +97,13 @@ Final URL: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 Markdown Content:
 [](https://www.threads.com/)
 
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
 [](https://www.threads.com/)
 
 [](https://www.threads.com/search)
 
-# [Thread](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR)
+# [Thread 28.3K views](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR)
 
-28.3K views
-
-[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=yzjlZUBZmWoQ7kNvwEa5Nbk&_nc_oc=Adr5D_AHlV3pO354ITbsdVuKWAw3STk0wVYm50KG7gtoINEKRIron0PN1ZYT2oPhpGc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5hNWHqp27BEUokH_ALOjuw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXS6WjG0K8QFYneFFcodcjH6xmBTeEMvJR-xvESed54Kw&oe=6B17CFCE)](https://www.threads.com/@pmenance.manager)
+[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41NDIuYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gGsI1WnZcPN3yq7279tgt3e1LYFSN-0VSgs-31GjgxuU7WoGorUbzwud052NKoMNh0&_nc_ohc=OD0YsuLBg6IQ7kNvwFiieJ5&_nc_gid=lD37m3Oa4uJZSHGIaYOikg&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVMI6utSt9PEyv7hBpiJFqjO5Eaaws3MmSwK9YZI5O_Yg&oe=6B1AE34E&_nc_sid=10d13b)](https://www.threads.com/@pmenance.manager)
 
 [pmenance.manager](https://www.threads.com/@pmenance.manager)
 
@@ -149,7 +129,7 @@ PM 也不用一直當人肉同步器，至少比每天在 Jira、Notion、Excel�
 
 Translate
 
-[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=NQcd_Vam5swQ7kNvwGvyFCQ&_nc_oc=AdrLRlxqsgyYxfztZfNxFzPyW_LnhHn1DP_tITttu2u8H_N7Glpqutqs7sBvCWOAdGo&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=ukfRAwpJ1Jf_aVd2ZvffdA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUbWcIltfkzy-eXBm_v23-96f-UofO8tqtPTk_D74VgaA&oe=6B17F2C8)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=jS0dGJvAg9cQ7kNvwFPLc_P&_nc_oc=Adova4ZxjrGYVBI51t8xUurWaiOm0tRNHYzfl9spf2dQyuT5LfgS0yMf4Pz9PnlvAgc&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=8I0JghhdvuSOTgPxPO5fxw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWdhU1bDp29BhtczgkAnSR2RO5TxF2kkmaTfguNkIeq2g&oe=6B1ACE08)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
 
 506
 
@@ -161,5 +141,5 @@ Translate
 
 Pinned
 
-[![Image 3: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_
+[![Image 3: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41NDIuYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gGsI1WnZcPN3yq7279tgt3e1LYFSN-0VSgs-31GjgxuU7WoGorUbzwud052NKoMNh0&_nc_ohc=OD0YsuLBg6IQ7kNvwFiieJ5&_nc_gid=lD37m3Oa4uJZSHGIaYOikg&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVMI6utSt9PEyv7hB
 ```

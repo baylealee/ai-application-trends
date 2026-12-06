@@ -1,25 +1,25 @@
 ---
-title: "techtip_s 的 AI 工作流案例：My favorite show is on: Elizabeth Warren i"
+title: "techtip_s 的 AI 工作流案例：Alright now we really got Georgia right wh"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "RAG"
+  - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-04T01:22:39+00:00"
+generated_at: "2026-12-06T08:00:52+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：My favorite show is on: Elizabeth Warren i
+# techtip_s 的 AI 工作流案例：Alright now we really got Georgia right wh
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-My favorite show is on: Elizabeth Warren is dragging Jensen Huang in a Committee hearing.
+Alright now we really got Georgia right where we want them. Giving up a late TD. That makes it a 3 possession game with less than 2 minutes to go.
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ My favorite show is on: Elizabeth Warren is dragging Jensen Huang in a Committee
 
 ## 使用工具
 
-RAG
+Make
 
 ## 原始工作流拆解
 
@@ -66,18 +66,22 @@ URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
+[![Image 1: truce.off’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/47154079
+- Title: Threads • Log in
 
-[Home](https://www.threads.com/)
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
-New thread
+Final URL: https://www.threads.com/?error=invalid_post
 
-[Search](https://www.
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown Con
+- Can someone explain to me why some publishers are trying to keep all the Anthropic money? Besides the greed, it seems optically lethal. What the heck is going on?
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、RAG
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -119,45 +123,37 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: steadypawslive’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/742362181_18176260207381815_527235682554480572_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4zMjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gHL34NtPfvpC4LxyYKJeXUljAaZLggwMyFcoSwyisw_SnVWzHIwyKmS6EJyteehios&_nc_ohc=QW2S1PVLRK8Q7kNvwE4zPis&_nc_gid=-UqiuXHcE66lIbZjcQjXwg&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUR9Mf6vNiEc0BlT8q0Q0q36sZLpklhwC-AqrSozXMtcg&oe=6B17D415&_nc_sid=10d13b)](https://www.threads.com/@steadypawslive)
+[![Image 1: prettypaid234’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/438898965_403473135782592_4533966484846189508_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gFHO_RO95gRSEzBDA_BUcZWDsncl1u6bUZSYfrLMHiJpAuerW9LYBPl1XnCu1kSGtcIHFwWp3NuwcgE8v0JfI5h&_nc_ohc=RHNTPUliLiIQ7kNvwGqQvpp&_nc_gid=qmX3S_BhGEZBIpWXbNl8Eg&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWVGB2Vtp6ijaN3LIv6rG5Ar469ou8zAFOLe0k1k0Yt7g&oe=6B1AD253&_nc_sid=68810c)](https://www.threads.com/@prettypaid234)
 
-[steadypawslive](https://www.threads.com/@steadypawslive)
+[prettypaid234](https://www.threads.com/@prettypaid234)
 
-[7h](https://www.threads.com/@steadypawslive/post/DgfuQ5pmJHg)
+[9h](https://www.threads.com/@prettypaid234/post/DglVceXDvt0)
 
-Dogs are family, through every stage.
+Send me yall ig. I’m tired of seeing the same ppl ..
 
-Including the slower ones.
+105
 
-230
+255
 
-4
+6
 
-5
+[![Image 2: kevonstage’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/508388784_18516696961040466_1327383453674141691_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFHO_RO95gRSEzBDA_BUcZWDsncl1u6bUZSYfrLMHiJpAuerW9LYBPl1XnCu1kSGtcIHFwWp3NuwcgE8v0JfI5h&_nc_ohc=wWo21HDUyCAQ7kNvwGYnS53&_nc_gid=qmX3S_BhGEZBIpWXbNl8Eg&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWjRJ2icdFCbrty4IxT5xYGAd3wMZc976sbjgbsaPd9wg&oe=6B1AFE01&_nc_sid=68810c)](https://www.threads.com/@kevonstage)
 
-[![Image 2: emilykkong’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/544738351_17923868670103170_8545597394775651475_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2gHL34NtPfvpC4LxyYKJeXUljAaZLggwMyFcoSwyisw_SnVWzHIwyKmS6EJyteehios&_nc_ohc=pKKvIahKmaQQ7kNvwFMMdoQ&_nc_gid=-UqiuXHcE66lIbZjcQjXwg&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXwYZf3n0LISDfJkM7MyWLK6lmFP0_DqOyQs785dzNSMw&oe=6B180180&_nc_sid=10d13b)](https://www.threads.com/@emilykkong)
+[kevonstage](https://www.threads.com/@kevonstage)
 
-[emilykkong](https://www.threads.com/@emilykkong)
+[7h](https://www.threads.com/@kevonstage/post/DgllzcbJS1O)
 
-[10h](https://www.threads.com/@emilykkong/post/DgfbB9Olqjt)
+Alright now we really got Georgia right where we want them. Giving up a late TD. That makes it a 3 possession game with less than 2 minutes to go.
 
-My favorite show is on: Elizabeth Warren is dragging Jensen Huang in a Committee hearing.
+70
 
-489
+16
 
-4
+[![Image 3: rikkichuu’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/671766303_17966715183103243_2701248624755555819_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFHO_RO95gRSEzBDA_BUcZWDsncl1u6bUZSYfrLMHiJpAuerW9LYBPl1XnCu1kSGtcIHFwWp3NuwcgE8v0JfI5h&_nc_ohc=9xQFpYIezXQQ7kNvwGTs5I_&_nc_gid=qmX3S_BhGEZBIpWXbNl8Eg&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVL09wTI82GXvSiLrAHRtkHsYew5yM4nu_cCHhExVGHtw&oe=6B1AE6FC&_nc_sid=68810c)](https://www.threads.com/@rikkichuu)
 
-13
+[rikkichuu](https://www.threads.com/@rikkichuu)
 
-4
+[14h](https://www.threads.com/@rikkichuu/post/Dgk0lsCm01w)
 
-[![Image 3: morgan.puente’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/720457516_18433364251131226_7708033241368284935_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=110&_nc_oc=Q6cZ2gHL34NtPfvpC4LxyYKJeXUljAaZLggwMyFcoSwyisw_SnVWzHIwyKmS6EJyteehios&_nc_ohc=ZJTGtvhpBGQQ7kNvwEz4JPS&_nc_gid=-UqiuXHcE66lIbZjcQjXwg&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU0foE0yKWw3bPpYVvuOfkKtwd45FMjR3EgQWaZqgAeiQ&oe=6B17E046&_nc_sid=10d13b)](https://www.threads.com/@morgan.puente)
-
-[morgan.puente](https://www.threads.com/@morgan.puente)
-
-[USWNT Threads](https://www.threads.com/search?q=USWNT%20Threads&serp_type=tags&tag_id=18423847522008402)
-
-[12h](https://www.threads.com/@morgan.puente/post/DgfJbq6kcQ5)
-
-I think I’ve finally cooled of
+The dude who played young
 ```
