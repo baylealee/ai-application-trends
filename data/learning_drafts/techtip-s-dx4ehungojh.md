@@ -1,5 +1,5 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Alright now we really got Georgia right wh"
+title: "techtip_s 的 AI 工作流案例：Would love all your tips and recommendatio"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
@@ -10,16 +10,16 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-06T08:00:52+00:00"
+generated_at: "2026-12-07T08:48:09+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Alright now we really got Georgia right wh
+# techtip_s 的 AI 工作流案例：Would love all your tips and recommendatio
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Alright now we really got Georgia right where we want them. Giving up a late TD. That makes it a 3 possession game with less than 2 minutes to go.
+Would love all your tips and recommendations to make my 14 hrs in NYC smooth and easy
 
 ## 這篇在解決什麼問題
 
@@ -66,7 +66,7 @@ URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: truce.off’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/47154079
+[![Image 1: aaandygs’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/71990852
 - Title: Threads • Log in
 
 URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
@@ -76,7 +76,8 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Con
-- Can someone explain to me why some publishers are trying to keep all the Anthropic money? Besides the greed, it seems optically lethal. What the heck is going on?
+- Well ESPN just flexed on the B1G. Crazy. How’s a 2 loss Conference Champion from a Conference that’s won the past 3 Natty’s get a 9 seed? And have to go on the road to face a team that didn’t even make their own conference championship? Make it make sense?
+- [![Image 3: thebaltimorefoodie’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/830612391_17988008997112827_7857223030155416610_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cd
 
 ## 抓取品質
 
@@ -123,37 +124,41 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: prettypaid234’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/438898965_403473135782592_4533966484846189508_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gFHO_RO95gRSEzBDA_BUcZWDsncl1u6bUZSYfrLMHiJpAuerW9LYBPl1XnCu1kSGtcIHFwWp3NuwcgE8v0JfI5h&_nc_ohc=RHNTPUliLiIQ7kNvwGqQvpp&_nc_gid=qmX3S_BhGEZBIpWXbNl8Eg&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWVGB2Vtp6ijaN3LIv6rG5Ar469ou8zAFOLe0k1k0Yt7g&oe=6B1AD253&_nc_sid=68810c)](https://www.threads.com/@prettypaid234)
+[![Image 1: shebakesnc’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/359727727_3442603329325555_6632611383822304718_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41NzguYzIifQ&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gGRLxPHmFgTpRKwEI58dZrCA_4AJGLjz3tm--_GsMn25QvXucukG_H1iQSb4U6EWEwmtevsG_NUXo-_i1O3Apt3&_nc_ohc=DzkKTfNfVucQ7kNvwFQELTU&_nc_gid=lPae2tM8zzd97m5LnYPyOA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVogDmB9HYFCPtrT8SdeAQbY-4DSIqpMrtUL5INLA39PA&oe=6B1C2F69&_nc_sid=68810c)](https://www.threads.com/@shebakesnc)
 
-[prettypaid234](https://www.threads.com/@prettypaid234)
+[shebakesnc](https://www.threads.com/@shebakesnc)
 
-[9h](https://www.threads.com/@prettypaid234/post/DglVceXDvt0)
+[10h](https://www.threads.com/@shebakesnc/post/Dgn7-2sIU5-)
 
-Send me yall ig. I’m tired of seeing the same ppl ..
+They said that Food Lion code was supposed to be for employees. Ya'll going to jail! 😭😭
 
-105
+22
 
-255
+9
 
-6
+1
 
-[![Image 2: kevonstage’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/508388784_18516696961040466_1327383453674141691_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFHO_RO95gRSEzBDA_BUcZWDsncl1u6bUZSYfrLMHiJpAuerW9LYBPl1XnCu1kSGtcIHFwWp3NuwcgE8v0JfI5h&_nc_ohc=wWo21HDUyCAQ7kNvwGYnS53&_nc_gid=qmX3S_BhGEZBIpWXbNl8Eg&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWjRJ2icdFCbrty4IxT5xYGAd3wMZc976sbjgbsaPd9wg&oe=6B1AFE01&_nc_sid=68810c)](https://www.threads.com/@kevonstage)
+2
 
-[kevonstage](https://www.threads.com/@kevonstage)
+[![Image 2: blogerabandit’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/358406728_807971500836098_9215812132444456600_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gGRLxPHmFgTpRKwEI58dZrCA_4AJGLjz3tm--_GsMn25QvXucukG_H1iQSb4U6EWEwmtevsG_NUXo-_i1O3Apt3&_nc_ohc=Q9V2BhXxY3oQ7kNvwGcy2gy&_nc_gid=lPae2tM8zzd97m5LnYPyOA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXIGKRXeNAZ4t0yanQ2qzheM0fd8Sp-bv872hYKRDJe_g&oe=6B1C2F4E&_nc_sid=68810c)](https://www.threads.com/@blogerabandit)
 
-[7h](https://www.threads.com/@kevonstage/post/DgllzcbJS1O)
+[blogerabandit](https://www.threads.com/@blogerabandit)
 
-Alright now we really got Georgia right where we want them. Giving up a late TD. That makes it a 3 possession game with less than 2 minutes to go.
+[18h](https://www.threads.com/@blogerabandit/post/DgnBXmzkUJh)
 
-70
+give another black man a DOWNWARDS head nod and he looks at me crazy??? wasup with that
 
-16
+88
 
-[![Image 3: rikkichuu’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/671766303_17966715183103243_2701248624755555819_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gFHO_RO95gRSEzBDA_BUcZWDsncl1u6bUZSYfrLMHiJpAuerW9LYBPl1XnCu1kSGtcIHFwWp3NuwcgE8v0JfI5h&_nc_ohc=9xQFpYIezXQQ7kNvwGTs5I_&_nc_gid=qmX3S_BhGEZBIpWXbNl8Eg&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVL09wTI82GXvSiLrAHRtkHsYew5yM4nu_cCHhExVGHtw&oe=6B1AE6FC&_nc_sid=68810c)](https://www.threads.com/@rikkichuu)
+42
 
-[rikkichuu](https://www.threads.com/@rikkichuu)
+2
 
-[14h](https://www.threads.com/@rikkichuu/post/Dgk0lsCm01w)
+[![Image 3: budhablessedbk’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/890459170_18154460452520597_8619972587140963481_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDIwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gGRLxPHmFgTpRKwEI58dZrCA_4AJGLjz3tm--_GsMn25QvXucukG_H1iQSb4U6EWEwmtevsG_NUXo-_i1O3Apt3&_nc_ohc=xn3nLqudM2EQ7kNvwG9HdUt&_nc_gid=lPae2tM8zzd97m5LnYPyOA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQW3Z2FHIKlLTWATNrr6rLdI_z2WHoCvqKKkfrzVXTqWyQ&oe=6B1C481C&_nc_sid=68810c)](https://www.threads.com/@budhablessedbk)
 
-The dude who played young
+[budhablessedbk](https://www.threads.com/@budhablessedbk)
+
+[7h](https://www.threads.com/@budhablessedbk/post/DgoOrD8EdOj)
+
+The lesbian commun
 ```

@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：Missouri is short on revenue to fund state"
+title: "govin999999 的 AI 工作流案例：Hey history buffs: When did our current co"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
+  - "Dify"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-06T08:00:52+00:00"
+generated_at: "2026-12-07T08:48:09+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Missouri is short on revenue to fund state
+# govin999999 的 AI 工作流案例：Hey history buffs: When did our current co
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Missouri is short on revenue to fund state services, so our Republican governor and Republican lawmakers are suggesting we cut taxes…
+Hey history buffs: When did our current construct of "restaurant" solidify?
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Missouri is short on revenue to fund state services, so our Republican governor 
 
 ## 使用工具
 
-Make
+Dify
 
 ## 原始工作流拆解
 
@@ -65,23 +65,31 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+Markdown Content:
+[](https://www.threads.com/)
 
-Markdown C
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://w
+- [![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946666755_17963482122269912_3248405720633067698_n.jpg?stp=cp6_dst-jpegr_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjQwMDg2MTY3NjczNzEyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58c
+- [![Image 5](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943680193_17983200537155129_4117515401157445637_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjM3NjI5MzU0OTI4NTU4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZ
+- [![Image 4: bitethepaintbrush’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/420060138_1083568512794724_7619364534366998988_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=sconten
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown Co
+Markdown C
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Make
+- keyword_hits: AI、Dify、CRM
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -90,7 +98,7 @@ Markdown Co
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
@@ -123,35 +131,27 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: domhomeops’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/914250900_18000281886105771_1899229766499473407_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gEc4n4XVgupf4j_kkL4ilfmO4P4foUtXCrDQNPS4TV4FxX8FOWKlfc6RceKORDm6jlHVQC6Z8jS7nVWKYngLOCl&_nc_ohc=QT1bO1-vHSEQ7kNvwGZRZB2&_nc_gid=hB0qqRyMRf1kbSdV2uj6Ig&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWaExiWrH5CCKsb2oDzc_IDqaq29q0ixScy-VpxBxNf5g&oe=6B1AEBBC&_nc_sid=68810c)](https://www.threads.com/@domhomeops)
+[![Image 1: that_kidd_ma’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/900716620_17943785391381120_6801784171235657960_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gHlIlms0vA8EQSQLLf4Kb9U0ivf-4HIQMikdPbQs5b1EIrwzs-yR55BhrYKWTAuZ88y36X9hEpitjWY4xRgwhUK&_nc_ohc=K4x9oRHdEUYQ7kNvwHDc-AA&_nc_gid=qVVV9Vfiw-pcCSLQVylNWA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVIdTcsleSu56Z1xzr_DzR-OsE7XZnbLU9MSx4Dp4LpDQ&oe=6B1C5CEE&_nc_sid=68810c)](https://www.threads.com/@that_kidd_ma)
 
-[domhomeops](https://www.threads.com/@domhomeops)
+[that_kidd_ma](https://www.threads.com/@that_kidd_ma)
 
-[14h](https://www.threads.com/@domhomeops/post/Dgk0cGdDPJk)
+[18h](https://www.threads.com/@that_kidd_ma/post/DgnCewxlamx)
 
-What’s one thing your mother did religiously around the house that you’ve decided you’re absolutely NOT carrying into your own household?
+When Keyshawn said this man was god and the devil, she was right. His character reminds me of Orlando Jones in American Gods; a gatekeeper, and likely the reason they both ran funeral homes. His character is prophetic and masterfully done
 
-25
+[![Image 2](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945644131_17947764621381120_5977982128180486733_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjIxMzcwMDI2NDUwMzcyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI4MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=_z6SacmbGs0Q7kNvwEUS4hg&_nc_oc=Adre_2Lo5quF8P_Vuy63wMiC2dzdwU97K4KiVb0DqL4I7YwaFkA9cvu_4xBJ4TuaQDbLfgCTWW-GHvlm5HwUPh0F&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=qVVV9Vfiw-pcCSLQVylNWA&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVI9UCq3NCCaPQUg5Wtcbmc3oNAy3FWY0b2cXf165WfaQ&oe=6B1C57DB)](https://www.threads.com/@that_kidd_ma/post/DgnCewxlamx/media)
 
-63
+1.2K
 
-[![Image 2: piper_for_missouri’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/496970836_17907844374117887_2702265340582050060_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDYwLmMyIn0&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gEc4n4XVgupf4j_kkL4ilfmO4P4foUtXCrDQNPS4TV4FxX8FOWKlfc6RceKORDm6jlHVQC6Z8jS7nVWKYngLOCl&_nc_ohc=5U0L64eK_rsQ7kNvwGgxJEu&_nc_gid=hB0qqRyMRf1kbSdV2uj6Ig&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQW0aikHp0aYhBIKDJZ4atU6CEJCF2gBLza9RYUQ3OL0iQ&oe=6B1AD0AF&_nc_sid=68810c)](https://www.threads.com/@piper_for_missouri)
+68
 
-[piper_for_missouri](https://www.threads.com/@piper_for_missouri)
+55
 
-[10h](https://www.threads.com/@piper_for_missouri/post/DglQjK8HYLY)
+2
 
-Missouri is short on revenue to fund state services, so our Republican governor and Republican lawmakers are suggesting we cut taxes…
+[![Image 3: cardinal.point_’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/912514930_17966102784253383_6812683933660855563_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby43NDguYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gHlIlms0vA8EQSQLLf4Kb9U0ivf-4HIQMikdPbQs5b1EIrwzs-yR55BhrYKWTAuZ88y36X9hEpitjWY4xRgwhUK&_nc_ohc=I6JvoeVP88sQ7kNvwG3GAf0&_nc_gid=qVVV9Vfiw-pcCSLQVylNWA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVtuQLDnjCYBj6vt_qMGBc-zYWOu_uRbX6eUVMZmTYs2A&oe=6B1C4447&_nc_sid=68810c)](https://www.threads.com/@cardinal.point_)
 
-Read that again.
+[cardinal.point_](https://www.threads.com/@cardinal.point_)
 
-810
-
-43
-
-66
-
-5
-
-[![Image 3: alexaphilippou_espn’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/357770175_6276470715800013_2523084662302101404_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby43NTMuYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gEc4n4XVgupf4j_kkL4ilfmO4P4foUtXCrDQNPS4TV4FxX8FOWKlfc6RceKORDm6jlHVQC6Z8jS7nVWKYngLOCl&_nc_ohc=3OALZUi_3UgQ7kNvwHdvIHd&_nc_gid=hB0qqRyMRf1kbSdV2uj6Ig&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU1mHHf1mNrqVxcKsvKuO-CbdxPV0aXjtp4IXc4nMK4Tw&oe=6B1AE860&_nc_sid=68810c)](https://www.threads.com/@alexaphili
+[10h](https://www.
 ```
