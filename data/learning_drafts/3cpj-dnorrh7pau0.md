@@ -12,8 +12,8 @@ tools:
   - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0919
-generated_at: "2026-12-07T08:48:09+00:00"
+zh_ratio: 0.0904
+generated_at: "2026-12-08T11:09:59+00:00"
 ---
 
 # _3cpj_ 的 AI 工作流案例：最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短
@@ -37,7 +37,7 @@ Claude、Claude Code、GPT、GitHub
 1. 我深挖了一下他的方法，發現終極秘訣不是什麼花哨的Prompt，而是給 Claude 植入一個“資深工程師”的靈魂。
 2. > 標準工作流：規劃 -> 寫測試 -> 實現 -> 重構 -> 提交。
 3. [Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/17817339941388195211?
-4. u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUD1kMGF5F7I8jCkKkDlJ4USUuUfFr9VFFAaDo4DJ1O4tAt0Vk2T5fZEza-Le-no-f47b8QgN2ZoUfn-oqCFEXDR1Ay-OEn_FnahtzmfY-_OYZasWqo)
+4. u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUCR2XsT5HoDxvcm35XO2P0oZC1mV0TFGBdRBpjuOFwrIxhNOekaVC8twqCpBrOYOVsO2r2C0jmv657BRs9XY8aZ1zpWEDzJDfF-y4DiUCVVArGE5FY)
 
 ## 可以直接複製的做法
 
@@ -65,9 +65,7 @@ reply_summary_status: `partial`
 
 - Title: Jun CP (@_3cpj_) on Threads
 
-URL Source: http://www.threads.com/@_3cpj_/post/DNORrH7Pau0
-
-Final URL: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+URL Source: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -76,17 +74,23 @@ Markdown Content:
 
 New thread
 
-[Search]
-- [![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/17817339941388195211?url=https%3A%2F%2Fopengraph.githubassets.com%2F5be7186a8cce202b27462694bff5ccd255c5ae0666fccac80d3289e89b84c252%2FLi
-- [![Image 18: How Claude remembers your project - Claude Code Docs](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/4647309657535407203?url=https%3A%2F%2Fclaude-code.mintlify.site%2Fdocs%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DUse%2BClaude%2BCode%26title%3DHow
-- NYT reports Trump Admin has diverted private legal settlements that normally go to US Treasury to ballroom and other pet projects. He’s essentially spending taxpayer money without congressional appropriation. [nytimes.com/2026…](https://l.threads.com/?u=https%
-- [![Image 27: Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/14062486004956352546?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F07%2Fmultimedia%2F07dc-tiktok-mgjz%2F07d
+[Search](https://www.threads.com/search)
+
+Messages
+
+Activity
+
+Profil
+- [![Image 17: How Claude remembers your project - Claude Code Docs](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/4647309657535407203?url=https%3A%2F%2Fclaude-code.mintlify.site%2Fdocs%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DUse%2BClaude%2BCode%26title%3DHow
+- [![Image 22: How Claude remembers your project - Claude Code Docs](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/4647309657535407203?url=https%3A%2F%2Fclaude-code.mintlify.site%2Fdocs%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DUse%2BClaude%2BCode%26title%3DHow
+- 「失敗三次必須停下來」這條規則是整份 [CLAUDE.md](https://l.threads.com/?u=http%3A%2F%2FCLAUDE.md%2F&e=AUCyY9BgbSZuRalXYzhGh-K0BlCjllROu1vnCaO53UPHSHjjGtv4WHly5uIuXO_s1Z9QhI3dLKyncgiNUqgYY3yIcbzsfLfC8tytRradRdDNuVJHtTk) 裡最有價値的設計。AI 最危險的行為模式就是陷入「換個說法再試一次」的迴圈——看起來在努力解決，實際上在繞圈子。強制停
+- 呢篇嘢超正！我自己用Claude Code既時候，最大既問題就係、成日無限loop去嘗試同一樣既嘢。「失敗三次必須停低」呢個規則真係精髓——Naval Ravikant都話：「用腦袋唔係時間賺錢」，AI幫手做嘢都係咁道理，要識得何時停低、等一等，再諗過方向。多謝分享呢個[CLAUDE.md](https://l.threads.com/?u=http%3A%2F%2FCLAUDE.md%2F&e=AUCyY9BgbSZuRalXYzhGh-K0BlCjllROu1vnCaO53UPHSHjjGtv4WHly5uIu
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、GPT、工作流、prompt、工具、GitHub
-- zh_ratio: `0.0919`
+- keyword_hits: AI、Claude、GPT、工作流、prompt、工具、CRM、GitHub
+- zh_ratio: `0.0904`
 - source_url: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
 
 ## 原始抓取內容
@@ -94,7 +98,9 @@ New thread
 ```text
 Title: Jun CP (@_3cpj_) on Threads
 
-URL Source: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+URL Source: http://www.threads.com/@_3cpj_/post/DNORrH7Pau0
+
+Final URL: https://www.threads.com/@_3cpj_/post/DNORrH7Pau0
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -127,7 +133,7 @@ More
 
 115K views
 
-[![Image 1: _3cpj_’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/482687589_640258335646180_5026697820721851548_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GGU6xRzkIanCT0YCAJwsWw0Ja8JFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=eMzP5WWfLwQQ7kNvwGY119T&_nc_oc=AdrREn7o0MqKzlLJGOHE0bLyRMWtHSwg8lFrzzANSAM-2Kqi7BBG7XlxD4qtz2v80uE&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVsYgMsJ0Z-elqlOdZccIU-HKZy8ingiiLlpk8BO4R-GQ&oe=6B1C47B4)](https://www.threads.com/@_3cpj_)
+[![Image 1: _3cpj_’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/482687589_640258335646180_5026697820721851548_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GGU6xRzkIanCT0YCAJwsWw0Ja8JFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=eMzP5WWfLwQQ7kNvwGXZDXd&_nc_oc=Adp9QUbXomjN6d53du3M3kCdZ_LtfRumcUU-MnVQT6mSm265kHVydyeM5xqpgnKJeqA&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUH1VHK4e5HnplyniMx06bXb_UMbnZMs6SjMKk2SEOMBg&oe=6B1DD174)](https://www.threads.com/@_3cpj_)
 
 [_3cpj_](https://www.threads.com/@_3cpj_)
 
@@ -155,5 +161,5 @@ More
 
 Translate
 
-[![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/17817339941388195211?url=https%3A%2F%2Fopengraph.githubassets.com%2F5be7186a8cce202b27462694bff5ccd255c5ae0666fccac80d3289e89b84c252%2FLichAmnesia%2FGPT-Prompt-Hub&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=ElpMX4AjWdPm00b4cheipg&_nc_zt=3&_nc_enc=UyP8wm8WNjMV1P0ROdBWH5tN0BMcxwpupcU560haA5hf502Rtmw0STjZgj2D0HHeKTJMUwRDnTn8TQOA&oh=06_Q3_GAafKIzuPoSzE63SEj0lI0IW2dxTNj3t_WzVC6T18d1Yd&oe=6B18419D) ![Image 3](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/16987156186558036987?url=https%3A%2F%2Fgithub.githubassets.com%2Ffavicons%2Ffavicon.svg&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=ElpMX4AjWdPm00b4cheipg&_nc_zt=3&_nc_enc=U9mrnKE6E6giZg6yKiaJPXvc8gwFkfttrUw0lWcx00dBsOaoJ56rwO3QBjw7t1ceyY7JIg6ydT6t1R3D&oh=06_Q3_GAW3S7zBxw3751mZmULwZA1O0_NFjCqBdg5eywQ_2Ueby&oe=6B184C87) github.com GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUD1kMGF5F7I8jCkKkDlJ4USU
+[![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/17817339941388195211?url=https%3A%2F%2Fopengraph.githubassets.com%2F5be7186a8cce202b27462694bff5ccd255c5ae0666fccac80d3289e89b84c252%2FLichAmnesia%2FGPT-Prompt-Hub&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=WScXcrm0QLOUhuqLX6eW7Q&_nc_zt=3&_nc_enc=UxJz-ZVag2fzISlGi1c0xxQp-aEfoKYFS5MmSRQ-eQDLzb9MsoIaBKtoJnThokQa2_ZiiqJ2mAeeqH2n&oh=06_Q3_GAaSncquJtP1Jqvsgm1KIKPeRSIwXoLDOTqO8XRUMkupx&oe=6B19CB5D) ![Image 3](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/16987156186558036987?url=https%3A%2F%2Fgithub.githubassets.com%2Ffavicons%2Ffavicon.svg&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=WScXcrm0QLOUhuqLX6eW7Q&_nc_zt=3&_nc_enc=U2gIHRPovfdMqfcXH0-eXN8Jjut_9KMgeCoFCQpePfRf1v9Ryd-sC8R0DJrkWYY33fq0iP_mrpItYNJv&oh=06_Q3_GAX2OmYZl8U83boBL7SZYkZWmxS-gO10kP8pdKmTHIgLS&oe=6B19D647) github.com GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prom
 ```

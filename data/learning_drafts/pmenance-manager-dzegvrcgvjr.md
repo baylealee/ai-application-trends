@@ -4,14 +4,15 @@ source_url: "https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR"
 source_author: "pmenance.manager"
 post_id: "DZEgVRcGVJR"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
+  - "RAG"
   - "Notion"
   - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0886
-generated_at: "2026-12-07T08:48:09+00:00"
+zh_ratio: 0.0866
+generated_at: "2026-12-08T11:09:59+00:00"
 ---
 
 # pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實
@@ -28,7 +29,7 @@ generated_at: "2026-12-07T08:48:09+00:00"
 
 ## 使用工具
 
-Notion、GitHub
+RAG、Notion、GitHub
 
 ## 原始工作流拆解
 
@@ -60,15 +61,17 @@ reply_summary_status: `partial`
 
 - Title: Penance Manager 專案經理 (@pmenance.manager) on Threads
 
-URL Source: http://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
-
-Final URL: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+URL Source: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 Markdown Content:
 [](https://www.threads.com/)
 
-[Home](htt
-- [稍早有跟大家分享用 GitHub 管理專案，結果收到不少私訊問我：「那實際上要怎麼開始？」 所以我來分享我目前的做法 👇 第一步，先建立 Issue Template 我自己整理了一份範例放在這裡： [github.com/olivi…](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2Foliviaiii1224%2Fissue_tmp&e=AUDOjbnhZstlr8VhzlHJeM6oOJ0rt5EjRiO6LmHF2b18f-rM9reqkVrUk6m
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/s
+- [稍早有跟大家分享用 GitHub 管理專案，結果收到不少私訊問我：「那實際上要怎麼開始？」 所以我來分享我目前的做法 👇 第一步，先建立 Issue Template 我自己整理了一份範例放在這裡： [github.com/olivi…](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2Foliviaiii1224%2Fissue_tmp&e=AUCOwBNUwuNsPhcdmSuszyHXBLVI2vErpMpJ-D5WwGkFd7oaUsgUkaaE0Ze
 - pmenance.manager 以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實也能拿來做專案管理~ 需求進來先開 Issue，再用 Issue Form 把需求背景、範圍、驗收條件填完整，避免看到一句「幫我改一下」，就直接進入渡劫模式 😭 接著用 Project 管理進度，Status、Priority、Sprint、Target Date 都能自己定義! PM 看時程，工程師看看板，主管看 Roadmap，大家看的都是同一份資料! 最方便的是 PR 跟 Issue 可以綁在
 - [![Image 10: GitHub - Oliviaiii/issue_tmp: GitHub Issue Forms、Pull Request 模板與 Projects 繁體中文實作教學](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/12832438084137350568?url=https%3A%2F%2Fopengraph.githubassets.com%2Faa5d77d1c988f211c6697fc56b3e918d1487bffe17c522
 - [![Image 20: GitHub - oliviaiii1224/issue_tmp](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/8017211224499971911?url=https%3A%2F%2Fopengraph.githubassets.com%2Fada4f1658ae1ce73dd0c1abfd727456140f85c3a5913acba3fb64d8e0425d7a8%2Foliviaiii1224%2Fissue_tmp&utld=
@@ -76,8 +79,8 @@ Markdown Content:
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、流程、工具、Notion、GitHub
-- zh_ratio: `0.0886`
+- keyword_hits: AI、RAG、流程、工具、Notion、GitHub
+- zh_ratio: `0.0866`
 - source_url: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 ## 原始抓取內容
@@ -85,7 +88,9 @@ Markdown Content:
 ```text
 Title: Penance Manager 專案經理 (@pmenance.manager) on Threads
 
-URL Source: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+URL Source: http://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+
+Final URL: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -118,7 +123,7 @@ More
 
 28.3K views
 
-[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ejt5amGINhcQ7kNvwGHV8I_&_nc_oc=AdqTN9nJMH2XDvRy_PzHNPf8yzvwViPyeTueOUKiIOmEqKSlaQiuFjM3zIu84-QrZZc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=H8E09tHJM1lYEgfVynLChQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXOernEuAmNHUVfbJFyN6BviB2R5vUpWBucOusfYKucQw&oe=6B1C34CE)](https://www.threads.com/@pmenance.manager)
+[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ejt5amGINhcQ7kNvwFJ7Swh&_nc_oc=Adp3wdfb2wjDGY7EhvQ1yCLVrWW14psYhs25RSk49ah-BGeUL0gC0RhOkeC6L8L75_Y&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=KwEpsSPQm5rUGQivpBh1Fw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX0lAVGhqgaKoluM_ZcC9F9pNcA1dl17BDKORn1lA_wKA&oe=6B1DBE8E)](https://www.threads.com/@pmenance.manager)
 
 [pmenance.manager](https://www.threads.com/@pmenance.manager)
 
@@ -144,7 +149,7 @@ PM 也不用一直當人肉同步器，至少比每天在 Jira、Notion、Excel�
 
 Translate
 
-[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=jS0dGJvAg9cQ7kNvwETVlrG&_nc_oc=Adouuope9gcwrd5tMQGpv5TbYabJ-fBXQ6euKCNU7Hg0eiAjHAC-dx9UY6sO_jOQAsM&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=H8E09tHJM1lYEgfVynLChQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXuOpM4Bketa5ON0VjmMTEdYvunNCfbb4bfIId4dmKMgw&oe=6B1C57C8)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=LQwZq63a-YIQ7kNvwGbavxK&_nc_oc=AdodTt2psxP0QbUKtLr567J1Q7WGJKoIG56LaNUbuqnfRQQAGcrLVExr_7LPGoI2yuk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=KwEpsSPQm5rUGQivpBh1Fw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV7Xm4xzfILq2vtZduCRag3lqnREPXoawySUajGuUW-Kw&oe=6B1DA948)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
 
 506
 
@@ -157,6 +162,5 @@ Translate
 Log in or sign up for Threads See what people are talking about and join the conversation.[Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 * © 2026
-* [Threads Terms](https://help.instagram.com/769983657850450)
-* [Privacy Po
+* [Th
 ```

@@ -1,25 +1,24 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Would love all your tips and recommendatio"
+title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-07T08:48:09+00:00"
+generated_at: "2026-12-08T11:09:59+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Would love all your tips and recommendatio
+# techtip_s 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Would love all your tips and recommendations to make my 14 hrs in NYC smooth and easy
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +26,7 @@ Would love all your tips and recommendations to make my 14 hrs in NYC smooth and
 
 ## 使用工具
 
-Make
+待人工確認
 
 ## 原始工作流拆解
 
@@ -61,14 +60,6 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Markdown Content:
-[![Image 1: aaandygs’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/71990852
-- Title: Threads • Log in
-
 URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -76,13 +67,21 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Con
-- Well ESPN just flexed on the B1G. Crazy. How’s a 2 loss Conference Champion from a Conference that’s won the past 3 Natty’s get a 9 seed? And have to go on the road to face a team that didn’t even make their own conference championship? Make it make sense?
-- [![Image 3: thebaltimorefoodie’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/830612391_17988008997112827_7857223030155416610_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cd
+- Title: Threads • Log in
+
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown Cont
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Make
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -124,41 +123,41 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: shebakesnc’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/359727727_3442603329325555_6632611383822304718_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41NzguYzIifQ&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gGRLxPHmFgTpRKwEI58dZrCA_4AJGLjz3tm--_GsMn25QvXucukG_H1iQSb4U6EWEwmtevsG_NUXo-_i1O3Apt3&_nc_ohc=DzkKTfNfVucQ7kNvwFQELTU&_nc_gid=lPae2tM8zzd97m5LnYPyOA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVogDmB9HYFCPtrT8SdeAQbY-4DSIqpMrtUL5INLA39PA&oe=6B1C2F69&_nc_sid=68810c)](https://www.threads.com/@shebakesnc)
+[![Image 1: ashleybakrr’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/940921252_17977423296190296_3837644894653200673_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gGX_BJuOGhSXiTnHw4AM2-k3YozjE2LMykVz-yaT6d48JYkgf_4F_lNf0aCwILehllRT_wK4tMjiv09FznldaQm&_nc_ohc=MJddZX4NM1kQ7kNvwFZ6m03&_nc_gid=ReiXJ0Xfv0I9vSsdv61QXQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXNZTkbPylsAyyH_KScuT1GS-BDCIGW2TY9YI3KfajZEg&oe=6B1DD0A7&_nc_sid=68810c)](https://www.threads.com/@ashleybakrr)
 
-[shebakesnc](https://www.threads.com/@shebakesnc)
+[ashleybakrr](https://www.threads.com/@ashleybakrr)
 
-[10h](https://www.threads.com/@shebakesnc/post/Dgn7-2sIU5-)
+[12h](https://www.threads.com/@ashleybakrr/post/Dgqe10lDTn-)
 
-They said that Food Lion code was supposed to be for employees. Ya'll going to jail! 😭😭
+Reading books is an expensive hobby ngl
 
-22
+830
 
-9
+92
 
-1
+152
+
+8
+
+[![Image 2: blackgirlthatreads’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/945221470_17959450398315498_6713349591347104503_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2gGX_BJuOGhSXiTnHw4AM2-k3YozjE2LMykVz-yaT6d48JYkgf_4F_lNf0aCwILehllRT_wK4tMjiv09FznldaQm&_nc_ohc=yZZUMO4gctUQ7kNvwHROUkM&_nc_gid=ReiXJ0Xfv0I9vSsdv61QXQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVk6kOaNr7PkBKLohTuYOx4wpwRSugYZP-3PfKrssFABg&oe=6B1DA5C1&_nc_sid=68810c)](https://www.threads.com/@blackgirlthatreads)
+
+[blackgirlthatreads](https://www.threads.com/@blackgirlthatreads)
+
+[8h](https://www.threads.com/@blackgirlthatreads/post/Dgq6Fx2jdsm)
+
+I always take a book to the grocery store solely because of an interview that Nikki Giovanni once did. She said that she made a habit of it.
+
+You can read anywhere and anytime you’re waiting. Take advantage of it.
+
+132
+
+10
+
+4
 
 2
 
-[![Image 2: blogerabandit’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/358406728_807971500836098_9215812132444456600_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gGRLxPHmFgTpRKwEI58dZrCA_4AJGLjz3tm--_GsMn25QvXucukG_H1iQSb4U6EWEwmtevsG_NUXo-_i1O3Apt3&_nc_ohc=Q9V2BhXxY3oQ7kNvwGcy2gy&_nc_gid=lPae2tM8zzd97m5LnYPyOA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXIGKRXeNAZ4t0yanQ2qzheM0fd8Sp-bv872hYKRDJe_g&oe=6B1C2F4E&_nc_sid=68810c)](https://www.threads.com/@blogerabandit)
+[![Image 3: kuhsahndruh’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/360151839_591922252835562_3196131362779071708_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2gGX_BJuOGhSXiTnHw4AM2-k3YozjE2LMykVz-yaT6d48JYkgf_4F_lNf0aCwILehllRT_wK4tMjiv09FznldaQm&_nc_ohc=OMsazzQk7oYQ7kNvwG_fi1r&_nc_gid=ReiXJ0Xfv0I9vSsdv61QXQ&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUo3ij1EOO7kGMZxOw8Qt0naXY9PT0_Tf3O6MHqrKL0xA&oe=6B1DCBB4&_nc_sid=68810c)](https://www.threads.com/@kuhsahndruh)
 
-[blogerabandit](https://www.threads.com/@blogerabandit)
-
-[18h](https://www.threads.com/@blogerabandit/post/DgnBXmzkUJh)
-
-give another black man a DOWNWARDS head nod and he looks at me crazy??? wasup with that
-
-88
-
-42
-
-2
-
-[![Image 3: budhablessedbk’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/890459170_18154460452520597_8619972587140963481_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDIwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gGRLxPHmFgTpRKwEI58dZrCA_4AJGLjz3tm--_GsMn25QvXucukG_H1iQSb4U6EWEwmtevsG_NUXo-_i1O3Apt3&_nc_ohc=xn3nLqudM2EQ7kNvwG9HdUt&_nc_gid=lPae2tM8zzd97m5LnYPyOA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQW3Z2FHIKlLTWATNrr6rLdI_z2WHoCvqKKkfrzVXTqWyQ&oe=6B1C481C&_nc_sid=68810c)](https://www.threads.com/@budhablessedbk)
-
-[budhablessedbk](https://www.threads.com/@budhablessedbk)
-
-[7h](https://www.threads.com/@budhablessedbk/post/DgoOrD8EdOj)
-
-The lesbian commun
+[kuhsahndruh](https://www.thr
 ```

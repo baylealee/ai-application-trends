@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：Hey history buffs: When did our current co"
+title: "govin999999 的 AI 工作流案例：What’s the proper amount to tip for a tatt"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "Dify"
+  - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-07T08:48:09+00:00"
+generated_at: "2026-12-08T11:09:59+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Hey history buffs: When did our current co
+# govin999999 的 AI 工作流案例：What’s the proper amount to tip for a tatt
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Hey history buffs: When did our current construct of "restaurant" solidify?
+What’s the proper amount to tip for a tattoo touch up bc I have no idea and I want to make sure I’m respectful. (The touch up is free)
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Hey history buffs: When did our current construct of "restaurant" solidify?
 
 ## 使用工具
 
-Dify
+Make
 
 ## 原始工作流拆解
 
@@ -61,35 +61,19 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://w
-- [![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946666755_17963482122269912_3248405720633067698_n.jpg?stp=cp6_dst-jpegr_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjQwMDg2MTY3NjczNzEyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58c
-- [![Image 5](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943680193_17983200537155129_4117515401157445637_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjM3NjI5MzU0OTI4NTU4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZ
-- [![Image 4: bitethepaintbrush’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/420060138_1083568512794724_7619364534366998988_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=sconten
-- Title: Threads • Log in
-
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown C
+Markdown Co
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Dify、CRM
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -98,7 +82,7 @@ Markdown C
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
@@ -131,27 +115,33 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: that_kidd_ma’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/900716620_17943785391381120_6801784171235657960_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gHlIlms0vA8EQSQLLf4Kb9U0ivf-4HIQMikdPbQs5b1EIrwzs-yR55BhrYKWTAuZ88y36X9hEpitjWY4xRgwhUK&_nc_ohc=K4x9oRHdEUYQ7kNvwHDc-AA&_nc_gid=qVVV9Vfiw-pcCSLQVylNWA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVIdTcsleSu56Z1xzr_DzR-OsE7XZnbLU9MSx4Dp4LpDQ&oe=6B1C5CEE&_nc_sid=68810c)](https://www.threads.com/@that_kidd_ma)
+[![Image 1: theerenaissancemilf’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/713725292_18097597480932494_7196830341707579405_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gFtM24at1u-ULJLj2x6zGDc7xAzqvPgLflGdnwP7bHAMXv8M2CyEt0j47Ju5Ilsm9GbJQ6z_IEaX6QHRb7BDQy-&_nc_ohc=yp5krTrjiiIQ7kNvwHNYXV0&_nc_gid=gyUoYEaT9KydUHEVNrliHA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU6K-HzCuNs2BFLj5S95IwMpw57ENFPUokkzuZkQ0zKrg&oe=6B1DA711&_nc_sid=68810c)](https://www.threads.com/@theerenaissancemilf)
 
-[that_kidd_ma](https://www.threads.com/@that_kidd_ma)
+[theerenaissancemilf](https://www.threads.com/@theerenaissancemilf)
 
-[18h](https://www.threads.com/@that_kidd_ma/post/DgnCewxlamx)
+[18h](https://www.threads.com/@theerenaissancemilf/post/Dgp01whka-c)
 
-When Keyshawn said this man was god and the devil, she was right. His character reminds me of Orlando Jones in American Gods; a gatekeeper, and likely the reason they both ran funeral homes. His character is prophetic and masterfully done
+Whewwwwwww the tea scalds. We're getting reports of general anti Black vibes at the third space lesbian bar. I am sat, observing, listening, and learning.
 
-[![Image 2](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945644131_17947764621381120_5977982128180486733_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjIxMzcwMDI2NDUwMzcyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI4MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=_z6SacmbGs0Q7kNvwEUS4hg&_nc_oc=Adre_2Lo5quF8P_Vuy63wMiC2dzdwU97K4KiVb0DqL4I7YwaFkA9cvu_4xBJ4TuaQDbLfgCTWW-GHvlm5HwUPh0F&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=qVVV9Vfiw-pcCSLQVylNWA&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVI9UCq3NCCaPQUg5Wtcbmc3oNAy3FWY0b2cXf165WfaQ&oe=6B1C57DB)](https://www.threads.com/@that_kidd_ma/post/DgnCewxlamx/media)
+131
 
-1.2K
+11
 
-68
+11
 
-55
+[![Image 2: bookish.brittt’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/864365906_17946520614357525_2508270894359639931_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby45NDAuYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gFtM24at1u-ULJLj2x6zGDc7xAzqvPgLflGdnwP7bHAMXv8M2CyEt0j47Ju5Ilsm9GbJQ6z_IEaX6QHRb7BDQy-&_nc_ohc=UysQzJyYHWkQ7kNvwH4XYE-&_nc_gid=gyUoYEaT9KydUHEVNrliHA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXfbQBxK79m8tVLSgODsAJuMa0KH5M-FoFPldTWVcjX4g&oe=6B1DCC6D&_nc_sid=68810c)](https://www.threads.com/@bookish.brittt)
 
-2
+[bookish.brittt](https://www.threads.com/@bookish.brittt)
 
-[![Image 3: cardinal.point_’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/912514930_17966102784253383_6812683933660855563_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby43NDguYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gHlIlms0vA8EQSQLLf4Kb9U0ivf-4HIQMikdPbQs5b1EIrwzs-yR55BhrYKWTAuZ88y36X9hEpitjWY4xRgwhUK&_nc_ohc=I6JvoeVP88sQ7kNvwG3GAf0&_nc_gid=qVVV9Vfiw-pcCSLQVylNWA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVtuQLDnjCYBj6vt_qMGBc-zYWOu_uRbX6eUVMZmTYs2A&oe=6B1C4447&_nc_sid=68810c)](https://www.threads.com/@cardinal.point_)
+[![Image 3](https://scontent.xx.fbcdn.net/v/t1.6435-9/719827555_18589035346052194_4517883612480021175_n.png?_nc_ht=scontent.xx.fbcdn.net&_nc_sid=b55947&ccb=14-4&oh=00_AQVR4biIdHRvBCxwva9oHhiIBT94gYpvgatTM2rxzPW29Q&oe=6B3F3DB0) Tattoo Threads](https://www.threads.com/search?q=tattoothreads&serp_type=tags&tag_id=18296727100121099)
 
-[cardinal.point_](https://www.threads.com/@cardinal.point_)
+[22h](https://www.threads.com/@bookish.brittt/post/DgpecQuG3-t)
 
-[10h](https://www.
+What’s the proper amount to tip for a tattoo touch up bc I have no idea and I want to make sure I’m respectful. (The touch up is free)
+
+24
+
+20
+
+[![Image 4: richard_h_mak’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/357999670_1030956884739330_5556297708953275339_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninsta
 ```

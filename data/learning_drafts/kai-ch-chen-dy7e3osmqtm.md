@@ -4,16 +4,14 @@ source_url: "https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm"
 source_author: "kai_ch_chen"
 post_id: "DY7E3oSmqtm"
 language: "unknown"
-category: "mcp"
+category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
-  - "MCP"
-  - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0517
-generated_at: "2026-12-07T08:48:09+00:00"
+zh_ratio: 0.0192
+generated_at: "2026-12-08T11:09:59+00:00"
 ---
 
 # kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
@@ -30,15 +28,12 @@ generated_at: "2026-12-07T08:48:09+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、MCP、GitHub
+Claude、Claude Code
 
 ## 原始工作流拆解
 
 1. 乍看大家都有超棒團隊可以用，但實際上⋯ 它是已存的 subagent / skill 上編排；所以當你的基本功夫越好，workflow的效果也越好￼
 2. 底層機制（Anthropic 官方）： • Workflow = Claude 即時寫的 JS 腳本 • 同一句「audit API」,根據你的 codebase 寫出不同編排 • subagent 一律 acceptEdits + 繼承 allowlist • 同時 16 隻 / 單次 1000 隻上限
-3. [Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/11422783865225561921?
-4. 直接常駐終端機的開源 Coding Agent「claude-code-templates」，改 Code 到跑測試全搞定！
-5. 簡單來說：解決【AI Agents & 智慧工作流】領域痛點：Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,
 
 ## 可以直接複製的做法
 
@@ -76,12 +71,16 @@ Markdown Content:
 [Home](https://www.threads.com/)
 
 New
+- [![Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/11422783865225561921?url=https%3A%2F%2Fclaude-code.mintlify.app%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DAgents%2Band%2Bparall
+- 📌 這款專案到底是什麼？ 簡單來說：解決【AI Agents & 智慧工作流】領域痛點：Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,
+- claude-mem 這個開源外掛（GitHub 12 萬★）就是來解決這件事的。它用 hook 在背景自動記錄你做過的事，再用 AI 壓縮成摘要，下次開新對話，前情提要自動帶進來，完全不用手動操作。
+- ⚡ 核心 3 大技術亮點整理： 1. 【核心特色】：Open-source registry and CLI for Claude Code components: age 2. 【開箱即用】：架構簡潔、以高效能 Python 打造，快速上手。 3. 【免費開源】：Pyth ...
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、MCP、Agent、agent、工作流、工具、記憶、摘要、整理、GitHub、開源、CLI、workflow
-- zh_ratio: `0.0517`
+- keyword_hits: AI、Claude、Agent、agent、workflow
+- zh_ratio: `0.0192`
 - source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 ## 原始抓取內容
@@ -122,7 +121,7 @@ More
 
 1.9K views
 
-[![Image 1: kai_ch_chen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=0YooQ1-xYMgQ7kNvwHApnbL&_nc_oc=Adoa_JtNiKJFKcllXxdqHDi19INDSqpU548hrAcUj_yaVWgI_lot2huDBrpSs8363Kk&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=yFZw3Q99xb7tP5bRMnFKhw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXPOQAD0zgKHgFas3EjdOocaMHzfVA_W3o6asyfuMBIiA&oe=6B1C2EB6)](https://www.threads.com/@kai_ch_chen)
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=LTcrGR9pCssQ7kNvwHWYbb8&_nc_oc=AdryTdXVq9SBhmQVtfVIDHUgc1qva0Hr4AjQ5pmmZYvtTTr40XmD4IBeP_XH0D1_YUo&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=bQ33HCGtItLmSNXo14y8Cw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVhZ1iRzeWGaKfDbg8DdAP62SqN2WYpC5KrZKlc9FcdOA&oe=6B1DB876)](https://www.threads.com/@kai_ch_chen)
 
 [kai_ch_chen](https://www.threads.com/@kai_ch_chen)
 
@@ -140,7 +139,7 @@ More
 
 Translate
 
-![Image 2](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=ar8J0dagG4cQ7kNvwHbKn8E&_nc_oc=Adpd46pswKMn_djAAix60o8BqgcR6TZiGd4efL085uhliCL-rQjsR0SvgcW-sVvhRyI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=NOZGuZlDKRLgwfJoDM7DDw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWQyyFJyxesEM5pJjSCbSJmi-011157p1FCUk5227JEAg&oe=6B1C32DC)
+![Image 3](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=egg0x_FQDN8Q7kNvwFkgKyU&_nc_oc=AdrJ7n52A0Ze3Te10kSZlw1Sx1e0gPuRHTZ3VvtDD-bHgKr5TIdCFFssbOHJzrFvXeo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=bQ33HCGtItLmSNXo14y8Cw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXOtNA0f0r2gd173DpyzTwod7plumk8t16k55iduRG4zQ&oe=6B1DBC9C)
 
-![Image 3](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=djgOaAWT0hgQ7kNvwH8zrlI&_nc_oc=AdpZFE0viLO0j2Yr_ZDKBau12MZwN5ikEFzUcl1KbVQs0VVs2klhA959PN_C85QYw5w&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=NOZGuZlDKRLgwfJoDM7DDw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEA
+![Image 4](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=djgOaAWT0hgQ7kNvwHYnDfx&_nc_oc=AdpDJGn0xAjVhn_rgwrjyoaxIySkoEGLf1diZC1hXO4CJsl7A4t7xux0kfPmsTwhSLQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=bQ33HCGtItLmSNXo14y8Cw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEA
 ```
