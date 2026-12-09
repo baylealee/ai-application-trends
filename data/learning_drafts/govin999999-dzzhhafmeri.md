@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：What’s the proper amount to tip for a tatt"
+title: "govin999999 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
+  - "n8n"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-08T11:09:59+00:00"
+generated_at: "2026-12-09T11:53:54+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：What’s the proper amount to tip for a tatt
+# govin999999 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-What’s the proper amount to tip for a tattoo touch up bc I have no idea and I want to make sure I’m respectful. (The touch up is free)
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ What’s the proper amount to tip for a tattoo touch up bc I have no idea and I 
 
 ## 使用工具
 
-Make
+n8n
 
 ## 原始工作流拆解
 
@@ -61,27 +61,6 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Co
-- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-## 抓取品質
-
-- content_quality: `strong`
-- keyword_hits: AI、Make
-- zh_ratio: `0.0`
-- source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-## 原始抓取內容
-
-```text
-Title: Threads • Log in
-
 URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -93,55 +72,70 @@ Markdown Content:
 
 New thread
 
-[Search](https://www.threads.com/search)
+[Search](https://w
+- [![Image 4: dogearedpaiges’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/894461056_17995573962109789_5490893181080631108_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GIBkUDVdc4oR4e4-AET37JVBkjNM
+- [![Image 3: carolinewarnes.sydney’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/573124715_17845273041597463_3983116701462927853_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGswKSIXdJBoLmY-AO2Zn1mJ30Y3bmNDAQAB1501500j-ccb7
+- Skip the AI flyer and hire a student to make your next flyer. You need flyer, they need the practice.
+- Title: Threads • Log in
 
-Messages
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
-Activity
+Final URL: https://www.threads.com/?error=invalid_post
 
-Profile
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Insights
+Markdown C
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+## 抓取品質
 
-More
+- content_quality: `strong`
+- keyword_hits: n8n、CLI
+- zh_ratio: `0.0`
+- source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
-[](https://www.threads.com/)
+## 原始抓取內容
 
-[](https://www.threads.com/)
+```text
+Title: Threads • Log in
 
-[](https://www.threads.com/search)
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
-# [Home](https://www.threads.com/?error=invalid_post)
+Final URL: https://www.threads.com/?error=invalid_post
 
-[![Image 1: theerenaissancemilf’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/713725292_18097597480932494_7196830341707579405_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gFtM24at1u-ULJLj2x6zGDc7xAzqvPgLflGdnwP7bHAMXv8M2CyEt0j47Ju5Ilsm9GbJQ6z_IEaX6QHRb7BDQy-&_nc_ohc=yp5krTrjiiIQ7kNvwHNYXV0&_nc_gid=gyUoYEaT9KydUHEVNrliHA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU6K-HzCuNs2BFLj5S95IwMpw57ENFPUokkzuZkQ0zKrg&oe=6B1DA711&_nc_sid=68810c)](https://www.threads.com/@theerenaissancemilf)
+Markdown Content:
+[![Image 1: shazzzzzcity’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/777299362_17906165346544961_2987366192030210146_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=k74QzYNsGpAQ7kNvwGHQG0v&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWPgHFoHxcdifAd8fNi9NdQ9wec-XpnY0hxSq66HOc6PQ&oe=6B1F0F03&_nc_sid=10d13b)](https://www.threads.com/@shazzzzzcity)
 
-[theerenaissancemilf](https://www.threads.com/@theerenaissancemilf)
+To all my nurses, what’s your favorite department to work in and why? As a nursing student, I’m curious to hear everyone’s experiences!
 
-[18h](https://www.threads.com/@theerenaissancemilf/post/Dgp01whka-c)
+117
 
-Whewwwwwww the tea scalds. We're getting reports of general anti Black vibes at the third space lesbian bar. I am sat, observing, listening, and learning.
+52
 
-131
+1
 
-11
+3
 
-11
+[![Image 2: jusdelon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/632776191_17864741775590278_2627820847283192680_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=110&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=KIkrv9KtdZgQ7kNvwGfnQ34&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU3mUxoa9YrEHTFQTwFeIqwLHjNKKnEIJZwV3zqoxPgmQ&oe=6B1F1959&_nc_sid=10d13b)](https://www.threads.com/@jusdelon)
 
-[![Image 2: bookish.brittt’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/864365906_17946520614357525_2508270894359639931_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby45NDAuYzIifQ&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gFtM24at1u-ULJLj2x6zGDc7xAzqvPgLflGdnwP7bHAMXv8M2CyEt0j47Ju5Ilsm9GbJQ6z_IEaX6QHRb7BDQy-&_nc_ohc=UysQzJyYHWkQ7kNvwH4XYE-&_nc_gid=gyUoYEaT9KydUHEVNrliHA&edm=ACM2rXoBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQXfbQBxK79m8tVLSgODsAJuMa0KH5M-FoFPldTWVcjX4g&oe=6B1DCC6D&_nc_sid=68810c)](https://www.threads.com/@bookish.brittt)
+I feel like we need a publix in the DMV
 
-[bookish.brittt](https://www.threads.com/@bookish.brittt)
+248
 
-[![Image 3](https://scontent.xx.fbcdn.net/v/t1.6435-9/719827555_18589035346052194_4517883612480021175_n.png?_nc_ht=scontent.xx.fbcdn.net&_nc_sid=b55947&ccb=14-4&oh=00_AQVR4biIdHRvBCxwva9oHhiIBT94gYpvgatTM2rxzPW29Q&oe=6B3F3DB0) Tattoo Threads](https://www.threads.com/search?q=tattoothreads&serp_type=tags&tag_id=18296727100121099)
+69
 
-[22h](https://www.threads.com/@bookish.brittt/post/DgpecQuG3-t)
+38
 
-What’s the proper amount to tip for a tattoo touch up bc I have no idea and I want to make sure I’m respectful. (The touch up is free)
+4
 
-24
+[![Image 3: lindsayfic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358361910_6047066902088484_8765199626957349357_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby45NjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=azi6gDWhFS8Q7kNvwHgS5vu&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUxc8vZzpbXNGV_22uexsHbPxDIfADqnaeiRxKFuAceMA&oe=6B1F112D&_nc_sid=10d13b)](https://www.threads.com/@lindsayfic)
 
-20
+I have a sweater that is so comfortable but the color is atrocious. I continue to wear it simply because every time I do, I get LOTS of compliments… and I love compliments. 💁🏻‍♀️
 
-[![Image 4: richard_h_mak’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/357999670_1030956884739330_5556297708953275339_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sea5-1.cdninsta
+16
+
+7
+
+[![Image 4: simplesimonssays’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/612136612_17935402722117367_1796977718886685527_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4zMjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=s6tpS5fRYl8Q7kNvwH_k9Lw&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVzTOKJYaPKZcOGMDI9nv3vmHOn8D8Z9jc2n8n6wbx0Wg&oe=6B1F057A&_nc_sid=10d13b)](https://www.threads.com/@simplesimonssays)
+
+My Gen X flex is this: senior year 1982-1983; I applied to 3 colleges/unive
 ```

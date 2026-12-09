@@ -6,13 +6,10 @@ post_id: "DNRi-WKzgeC"
 language: "unknown"
 category: "coding"
 tools:
-  - "Claude"
-  - "Claude Code"
-  - "GAS"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0094
-generated_at: "2026-12-08T11:09:59+00:00"
+zh_ratio: 0.0353
+generated_at: "2026-12-09T11:53:54+00:00"
 ---
 
 # kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads
@@ -29,12 +26,11 @@ Title: 高見龍.agent (@kaochenlong) on Threads
 
 ## 使用工具
 
-Claude、Claude Code、GAS
+待人工確認
 
 ## 原始工作流拆解
 
 1. Title: 高見龍.agent (@kaochenlong) on Threads
-2. 我之前是靠 Sub agent 選 sonnet ，然後在規劃階段讓 Opus 出嘴以後叫 agent 做事，現在終於內建了
 
 ## 可以直接複製的做法
 
@@ -67,19 +63,15 @@ URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1
-- Title: 高見龍.agent (@kaochenlong) on Threads
-
-URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
-
-Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
+[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2
+- URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+- Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、Agent、agent、工具
-- zh_ratio: `0.0094`
+- keyword_hits: AI、Agent、agent
+- zh_ratio: `0.0353`
 - source_url: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 原始抓取內容
@@ -90,49 +82,11 @@ Title: 高見龍.agent (@kaochenlong) on Threads
 URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC)
-
-12.3K views
-
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=5ORxfHe3cw8Q7kNvwFv7I14&_nc_oc=Adp6YZ5UbAAdmaz6FrD85vrzJwl2TiOOkZu8rOzxvCbNmHZBc3AH5w82m6sE5KlA1SE&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXhqTAGH6V1bTwJwelXwapyPo-vCat0-lb7TlTx_K1okw&oe=6B1DA50B)](https://www.threads.com/@kaochenlong)
-
-[kaochenlong](https://www.threads.com/@kaochenlong)
-
-[AI Coding](https://www.threads.com/search?q=AI%20Coding&serp_type=tags&tag_id=18459619093014492)
-
-[08/12/25](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC)
+[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=s6vE8J-VlhsQ7kNvwGBpRPG&_nc_oc=AdrMeRoZWxAIAdWsni1S-aYm3oANmYt5Gs6sguEO3J2xAjP9Iq4Q5rg_6YvQqUOCVHw&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVlBVlTVfo22cwp6-3YigqjVvsvZ1xg8wpSLyRj1jsaFA&oe=6B1F2ECB)](https://www.threads.com/@kaochenlong)
 
 CC 有「叫 Opus 想，然後叫 Sonnet 做」的模式了，Good！就是台話「精的出嘴，憨的出力」的意思啦 :)
 
 Translate
-
-[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMy5fZiJ9&_nc_ohc=1DHxS3-ggvoQ7kNvwF0Uofr&_nc_oc=Adr3NgB1dJmyxyyGHi7yAfKKRuZWbPdfUokjc99-2WDEfnq2oYU-DtJuBDcmJbobnkE&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=RxoR9JJsnmH-_YD3FjgJNg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWr5MYvrddYgAjgV6HHcOr1-NIJnuQZUl-0Iv7XrokTCQ&oe=6B1DD3E0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
 
 218
 
@@ -141,16 +95,4 @@ Translate
 18
 
 16
-
-[![Image 3: ziyuang’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/414679080_3190179754622797_6916218365768015547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GCiAtxhNPwubc1ULALueosD1V-tfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yNTYuQzMifQ%3D%3D&_nc_ohc=hD3Zr__NJiYQ7kNvwGTbe0e&_nc_oc=AdqdnV9WVjBsEeHmosAdrqQxQBGO0Tsu_aGk4AXt_DoyzocCoSSBefwy5eQwCdrMuaM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVYB_fV4c3i759IyJGWrHizc2cX2xFwHofugvJG5RCgIg&oe=6B1DA044)](https://www.threads.com/@ziyuang)
-
-[ziyuang](https://www.threads.com/@ziyuang)
-
-[08/12/25](https://www.threads.com/@ziyuang/post/DNRpMmIoU32)
-
-这个是什么
-
-Translate
-
-1
 ```
