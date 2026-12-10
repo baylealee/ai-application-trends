@@ -11,11 +11,12 @@ tools:
   - "MCP"
   - "Make"
   - "Slack"
+  - "Cursor"
   - "GitHub"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-09T11:53:54+00:00"
+generated_at: "2026-12-10T14:45:55+00:00"
 ---
 
 # boris_cherny 的 AI 工作流案例：I'm Boris and I created Claude Code. Lots 
@@ -32,12 +33,13 @@ I'm Boris and I created Claude Code. Lots of people have asked how I use Claude 
 
 ## 使用工具
 
-Claude、Claude Code、MCP、Make、Slack、GitHub
+Claude、Claude Code、MCP、Make、Slack、Cursor、GitHub
 
 ## 原始工作流拆解
 
 1. 7/ I use slash commands for every inner loop workflow that I do many times a day. This saves me from repeated prompting, and makes it so Claude can use these workflows, too. Commands are checked into git and live in .claude/commands/.
-2. u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fsub-agents&e=AUAZRPuQWZJwFb5gz0u8_xzSLHj72iiH_i9kUVDPu_Fhz3cSQQjuFLihMe3oa11nh-NmeBDaNxzaY-sThOyWHSpTijSIWqGv1S-icmR6UUIgYngk890)
+2. Just yesterday I setting up parallel agent execution via tmux and couldn’t beat a socket error when running in sandbox mode.
+3. I use sub-agent to manage a lot of non-coding stuff in my life too. It really saves a lot of times
 
 ## 可以直接複製的做法
 
@@ -68,31 +70,6 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 Markdown Content:
-[![Image 1: boris_cherny’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_
-- Title: Boris Cherny (@boris_cherny) on Threads
-
-URL Source: http://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
-
-Final URL: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
-
-Markdown Content:
-[![Image 1: boris_cherny’s profile picture](https://scontent
-
-## 抓取品質
-
-- content_quality: `strong`
-- keyword_hits: AI、Claude、MCP、Make、Agent、agent、prompt、CRM、Slack、GitHub、CLI、workflow
-- zh_ratio: `0.0`
-- source_url: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
-
-## 原始抓取內容
-
-```text
-Title: Boris Cherny (@boris_cherny) on Threads
-
-URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
-
-Markdown Content:
 [](https://www.threads.com/)
 
 [Home](https://www.threads.com/)
@@ -102,32 +79,29 @@ New thread
 [Search](https://www.threads.com/search)
 
 Messages
+- [![Image 46: How Claude remembers your project - Claude Code Docs](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/4647309657535407203?url=https%3A%2F%2Fclaude-code.mintlify.site%2Fdocs%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DUse%2BClaude%2BCode%26title%3DHow
+- [![Image 26: Claude Code](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/9428646713738360580?url=https%3A%2F%2Fclaude.ai%2Fimages%2Fcode%2FWeb-v2.png&utld=claude.ai&_nc_sid=1d65fc&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=KDYd8WffWdrHK8gk5S5
+- [![Image 49: GitHub - paralleldrive/aidd: The standard framework for AI Driven Development](https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/1593036383122377816?url=https%3A%2F%2Fopengraph.githubassets.com%2Fb5d165edfc2649a48c37077a70d2bf9b55515bf32e42aa0913776
+- [![Image 60: haifengkao’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/408759088_355505033835822_360758826495991945_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GDArXRgu9UF3VEMBAIlg4cY9rAEFbkULAAA
 
-Activity
+## 抓取品質
 
-Profile
+- content_quality: `strong`
+- keyword_hits: AI、Claude、MCP、Make、Cursor、Agent、agent、prompt、Slack、GitHub、CLI、workflow
+- zh_ratio: `0.0`
+- source_url: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
-Insights
+## 原始抓取內容
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+```text
+Title: Boris Cherny (@boris_cherny) on Threads
 
-More
+URL Source: http://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
-[](https://www.threads.com/)
+Final URL: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread](https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm)
-
-488K views
-
-[![Image 1: boris_cherny’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=z6yZRKDzQQAQ7kNvwE_dA-4&_nc_oc=AdoKWf0WrIF7g2GFkAngELgF-aPGSHsOtTc1Al68pHSVwoKFGXpivdQRZJyXCRrmgKk&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWf_4MVQ-L2U4e9GW6Wqp1ATYGRST86gEUxT2UL90Y8FA&oe=6B1F0EA2)](https://www.threads.com/@boris_cherny)
-
-[boris_cherny](https://www.threads.com/@boris_cherny)
-
-[01/02/26](https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm)
+Markdown Content:
+[![Image 1: boris_cherny’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=Zv4XFD17xf0Q7kNvwEqDwXn&_nc_oc=AdpoWuYvhJnyEwc0ql9NRYs7Lq5-ntCV--55pbtBiILk8DFQhWfe8w_PRuEFGT4qzlI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU0T4e70C8FYG5pefXYV-vna-J-Z8BIbQ8tGj68-6_JvA&oe=6B209862)](https://www.threads.com/@boris_cherny)
 
 I'm Boris and I created Claude Code. Lots of people have asked how I use Claude Code, so I wanted to show off my setup a bit.
 
@@ -143,13 +117,19 @@ So, here goes.
 
 3K
 
-[![Image 2: boris_cherny’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=z6yZRKDzQQAQ7kNvwE_dA-4&_nc_oc=AdoKWf0WrIF7g2GFkAngELgF-aPGSHsOtTc1Al68pHSVwoKFGXpivdQRZJyXCRrmgKk&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWf_4MVQ-L2U4e9GW6Wqp1ATYGRST86gEUxT2UL90Y8FA&oe=6B1F0EA2)](https://www.threads.com/@boris_cherny)
-
-[boris_cherny](https://www.threads.com/@boris_cherny)
-
-[01/02/26](https://www.threads.com/@boris_cherny/post/DTBVlq0kobo)
+[![Image 2: boris_cherny’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=Zv4XFD17xf0Q7kNvwEqDwXn&_nc_oc=AdpoWuYvhJnyEwc0ql9NRYs7Lq5-ntCV--55pbtBiILk8DFQhWfe8w_PRuEFGT4qzlI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU0T4e70C8FYG5pefXYV-vna-J-Z8BIbQ8tGj68-6_JvA&oe=6B209862)](https://www.threads.com/@boris_cherny)
 
 ·Author
 
-1/ I run 5 Claudes in parallel in my terminal. I number my tabs 1-5, and use system notifications to know when a Claude needs input [code.claude.com/docs…](https://l.threads.com/?u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fterminal-config%23iterm-2-system-notifications&e=AUAZRPuQWZJwFb5gz0u8_xzSLHj72iiH_i9kUVDPu_Fhz3cSQQjuFLihMe3oa11nh-NmeBDaNxzaY-sThOyWHSpTijSIWqGv1
+1/ I run 5 Claudes in parallel in my terminal. I number my tabs 1-5, and use system notifications to know when a Claude needs input [code.claude.com/docs…](https://l.threads.com/?u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fterminal-config%23iterm-2-system-notifications&e=AUBEc0vR4X9uGmWy0q4geeTGike-22mpXI50gCQl3m6XEhK-Ikl8Iok6FOSOjskCwoACGKOwCUsjSo6Lho5ogt5o7PWLa_RhiUFeLf_dk657yqBgUDs)
+
+195
+
+11
+
+5
+
+39
+
+[![Image 3: boris_cherny’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=Zv4XFD17xf0Q7kNvwEqDwXn&_nc_oc=AdpoWuYvhJnyEwc0ql9NRYs7Lq5-ntCV--55pbtBiILk8DFQhWfe8w_PRuEFGT4qzlI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1
 ```

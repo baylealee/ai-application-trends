@@ -1,5 +1,5 @@
 ---
-title: "govin999999 的 AI 工作流案例：Title: Threads • Log in"
+title: "govin999999 的 AI 工作流案例：Rubio interrupts reporter to make them say"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
@@ -7,19 +7,20 @@ language: "unknown"
 category: "coding"
 tools:
   - "n8n"
+  - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-09T11:53:54+00:00"
+generated_at: "2026-12-10T14:45:55+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Title: Threads • Log in
+# govin999999 的 AI 工作流案例：Rubio interrupts reporter to make them say
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Title: Threads • Log in
+Rubio interrupts reporter to make them say SI instead of AI: “You have to adhere to the law”
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +28,7 @@ Title: Threads • Log in
 
 ## 使用工具
 
-n8n
+n8n、Make
 
 ## 原始工作流拆解
 
@@ -65,31 +66,23 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Markdown Content:
-[](https://www.threads.com/)
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://w
-- [![Image 4: dogearedpaiges’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/894461056_17995573962109789_5490893181080631108_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GIBkUDVdc4oR4e4-AET37JVBkjNM
-- [![Image 3: carolinewarnes.sydney’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/573124715_17845273041597463_3983116701462927853_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGswKSIXdJBoLmY-AO2Zn1mJ30Y3bmNDAQAB1501500j-ccb7
-- Skip the AI flyer and hire a student to make your next flyer. You need flyer, they need the practice.
+Markdown C
 - Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown C
+Markdown Co
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: n8n、CLI
+- keyword_hits: AI、n8n、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -98,44 +91,74 @@ Markdown C
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: shazzzzzcity’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/777299362_17906165346544961_2987366192030210146_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=k74QzYNsGpAQ7kNvwGHQG0v&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQWPgHFoHxcdifAd8fNi9NdQ9wec-XpnY0hxSq66HOc6PQ&oe=6B1F0F03&_nc_sid=10d13b)](https://www.threads.com/@shazzzzzcity)
+[](https://www.threads.com/)
 
-To all my nurses, what’s your favorite department to work in and why? As a nursing student, I’m curious to hear everyone’s experiences!
+[Home](https://www.threads.com/)
 
-117
+New thread
 
-52
+[Search](https://www.threads.com/search)
 
-1
+Messages
 
-3
+Activity
 
-[![Image 2: jusdelon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/632776191_17864741775590278_2627820847283192680_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=110&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=KIkrv9KtdZgQ7kNvwGfnQ34&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQU3mUxoa9YrEHTFQTwFeIqwLHjNKKnEIJZwV3zqoxPgmQ&oe=6B1F1959&_nc_sid=10d13b)](https://www.threads.com/@jusdelon)
+Profile
 
-I feel like we need a publix in the DMV
+Insights
 
-248
+[Log in](https://www.threads.com/login?show_choice_screen=false)
 
-69
+More
 
-38
+[](https://www.threads.com/)
 
-4
+[](https://www.threads.com/)
 
-[![Image 3: lindsayfic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358361910_6047066902088484_8765199626957349357_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby45NjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=azi6gDWhFS8Q7kNvwHgS5vu&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUxc8vZzpbXNGV_22uexsHbPxDIfADqnaeiRxKFuAceMA&oe=6B1F112D&_nc_sid=10d13b)](https://www.threads.com/@lindsayfic)
+[](https://www.threads.com/search)
 
-I have a sweater that is so comfortable but the color is atrocious. I continue to wear it simply because every time I do, I get LOTS of compliments… and I love compliments. 💁🏻‍♀️
+# [Home](https://www.threads.com/?error=invalid_post)
 
-16
+[![Image 1: jonathanquek360’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/292824581_1917965538392936_6678857497705286287_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=108&_nc_oc=Q6cZ2gHZapaMb7dR-NMzw9rwioKOHqVAfETju_mRjnit9dHwxYbR0zviU_nkiVkBlGvvr0s&_nc_ohc=63hF7DceVGsQ7kNvwF6AdeV&_nc_gid=PvQ8BZCcC6iJobwoDYMcMQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=FQolABUALDwVAhUCAAAA&oh=00_AQUZqZfwT-HvYSytTt9ljBmuT2220G_Wq7PWOyLgBuyfMg&oe=6B20A461&_nc_sid=10d13b)](https://www.threads.com/@jonathanquek360)
+
+[jonathanquek360](https://www.threads.com/@jonathanquek360)
+
+[17h](https://www.threads.com/@jonathanquek360/post/DgvfbKao3kM)
+
+The Fed just raised rates again.
+
+But the hike isn't the real story. What they said about 2027 is. 🧵
+
+49
 
 7
 
-[![Image 4: simplesimonssays’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/612136612_17935402722117367_1796977718886685527_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4zMjAuYzIifQ&_nc_ht=scontent.cdninstagram.com&_nc_cat=107&_nc_oc=Q6cZ2gHD2PX8f0I1YGGB0nkYQwiyOI7p_BjD1TwO_57qLMkiQj1YdtCGGIdBlaXNE_V_ltQ&_nc_ohc=s6tpS5fRYl8Q7kNvwH_k9Lw&_nc_gid=FjqPrAXXYWLdgsHJy3-jkQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVzTOKJYaPKZcOGMDI9nv3vmHOn8D8Z9jc2n8n6wbx0Wg&oe=6B1F057A&_nc_sid=10d13b)](https://www.threads.com/@simplesimonssays)
+2
 
-My Gen X flex is this: senior year 1982-1983; I applied to 3 colleges/unive
+6
+
+[![Image 2: ashmilltv’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/710279168_17969457732107602_1919710589844508326_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gHZapaMb7dR-NMzw9rwioKOHqVAfETju_mRjnit9dHwxYbR0zviU_nkiVkBlGvvr0s&_nc_ohc=Koc4irpJnDUQ7kNvwFGfbMA&_nc_gid=PvQ8BZCcC6iJobwoDYMcMQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=FQolABUALDwVAhUCAAAA&oh=00_AQWLDsKsMuJMu9utft_OWjjlQCXhTt0tUYpSeNIgor0FJw&oe=6B2081B4&_nc_sid=10d13b)](https://www.threads.com/@ashmilltv)
+
+[ashmilltv](https://www.threads.com/@ashmilltv)
+
+[13h](https://www.threads.com/@ashmilltv/post/Dgv_PoWGCoz)
+
+What if this was all just a big Nathan for You plan so The Ivy could boost their lobster salad orders
+
+[![Image 3](https://scontent.cdninstagram.com/v/t51.82787-15/948519897_17999206047107602_5952830238009460762_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=NDA0ODczMjc0MTA3MjA3MTIxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuOTE3LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=6oFRjZihPaMQ7kNvwF4Aecv&_nc_oc=AdqYbW5ereuNHHbrjo_LJGw1Y_5hLaLcBqdrAJyzPvcg4ju6IXsGGxFn6j9kiqeYzYo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PvQ8BZCcC6iJobwoDYMcMQ&_nc_ss=7a30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWS3e5BhoznSPEjJ_NYP_zqovph3bJXfTypPSj_ljQQBA&oe=6B208465)](https://www.threads.com/@ashmilltv/post/Dgv_PoWGCoz/media)
+
+1.3K
+
+17
+
+36
+
+142
+
+[![Image 4: factpostnews’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/473684657_570840
 ```
