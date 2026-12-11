@@ -4,13 +4,13 @@ source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "coding"
+category: "automation"
 tools:
   - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-10T14:45:55+00:00"
+generated_at: "2026-12-11T15:36:31+00:00"
 ---
 
 # techtip_s 的 AI 工作流案例：Warning: This page maybe requiring CAPTCHA
@@ -98,42 +98,11 @@ URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
+Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
 Something went wrong, please try again later.
 
 Retry
-
-Say more with Threads
-
-Join Threads to share thoughts, find out what’s going on, follow your people and more.
-
-Continue with Instagram
 ```

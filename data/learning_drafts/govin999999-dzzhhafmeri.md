@@ -1,26 +1,26 @@
 ---
-title: "govin999999 的 AI 工作流案例：Rubio interrupts reporter to make them say"
+title: "govin999999 的 AI 工作流案例：Vegas 19th for the Players Era tournament "
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "n8n"
-  - "Make"
+  - "GPT"
+  - "GAS"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-10T14:45:55+00:00"
+generated_at: "2026-12-11T15:36:31+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Rubio interrupts reporter to make them say
+# govin999999 的 AI 工作流案例：Vegas 19th for the Players Era tournament 
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Rubio interrupts reporter to make them say SI instead of AI: “You have to adhere to the law”
+Vegas 19th for the Players Era tournament I am there!
 
 ## 這篇在解決什麼問題
 
@@ -28,7 +28,7 @@ Rubio interrupts reporter to make them say SI instead of AI: “You have to adhe
 
 ## 使用工具
 
-n8n、Make
+GPT、GAS
 
 ## 原始工作流拆解
 
@@ -62,15 +62,6 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown C
-- Title: Threads • Log in
-
 URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -82,7 +73,7 @@ Markdown Co
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、n8n、Make
+- keyword_hits: AI、GPT
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -124,41 +115,33 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: jonathanquek360’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/292824581_1917965538392936_6678857497705286287_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=108&_nc_oc=Q6cZ2gHZapaMb7dR-NMzw9rwioKOHqVAfETju_mRjnit9dHwxYbR0zviU_nkiVkBlGvvr0s&_nc_ohc=63hF7DceVGsQ7kNvwF6AdeV&_nc_gid=PvQ8BZCcC6iJobwoDYMcMQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=FQolABUALDwVAhUCAAAA&oh=00_AQUZqZfwT-HvYSytTt9ljBmuT2220G_Wq7PWOyLgBuyfMg&oe=6B20A461&_nc_sid=10d13b)](https://www.threads.com/@jonathanquek360)
+[![Image 1: barelyarivalry’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/915246510_17998209015112302_8786542209156616551_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GK6NjTZuYvCWRvE-AGeRwQyWEfB5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=hNvjDhcWd1YQ7kNvwEH8Y_R&_nc_oc=AdrNbocGKeKLvztReYFve0JeYQVBbTlCQXhNHbi-mj3j31Uxu5NcetWCXYTTxZcUxWU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=saaiRaOsw1aak0jL4nuWUw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWAebnWkbMR0T_26mYZ53TOWPndYIocZiQpAV_Z0B6zNQ&oe=6B21E4D8)](https://www.threads.com/@barelyarivalry)
 
-[jonathanquek360](https://www.threads.com/@jonathanquek360)
+[barelyarivalry](https://www.threads.com/@barelyarivalry)
 
-[17h](https://www.threads.com/@jonathanquek360/post/DgvfbKao3kM)
+[Owen Thiele](https://www.threads.com/search?q=Owen%20Thiele&serp_type=tags&tag_id=18483334444110335)
 
-The Fed just raised rates again.
+[16h](https://www.threads.com/@barelyarivalry/post/DgySptWDmj4)
 
-But the hike isn't the real story. What they said about 2027 is. 🧵
+Got my chairs ready 🪑🪑🪑🪑🪑 for Owen's podcast 
 
-49
+(I watch it regardless 🤣)
 
-7
+[![Image 2](https://scontent.cdninstagram.com/v/t51.82787-15/958174731_18002449707112302_8401589714816847097_n.webp?_nc_cat=101&ig_cache_key=NDA0OTM4MTA0NTk4MzY2ODQ3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI4MC5zZHIucmVndWxhcl9waG90by5DMy5BTSJ9&_nc_ohc=YtIkj8C4ZGwQ7kNvwELM81Z&_nc_oc=AdrYLs7gaqP4KHe-MCmm2bhX9P2buJDTI6tmV9QEwalITXPlL52ZKaVHnjIN6AzKb0s&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=saaiRaOsw1aak0jL4nuWUw&_nc_ss=7b389&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWIuf4PQTUvC94XbJeTvsrYriL0yillG8CHkD5dq3iHsA&oe=6B220016)](https://www.threads.com/@barelyarivalry/post/DgySptWDmj4/media)
 
-2
+115
 
-6
+18
 
-[![Image 2: ashmilltv’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/710279168_17969457732107602_1919710589844508326_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2gHZapaMb7dR-NMzw9rwioKOHqVAfETju_mRjnit9dHwxYbR0zviU_nkiVkBlGvvr0s&_nc_ohc=Koc4irpJnDUQ7kNvwFGfbMA&_nc_gid=PvQ8BZCcC6iJobwoDYMcMQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=FQolABUALDwVAhUCAAAA&oh=00_AQWLDsKsMuJMu9utft_OWjjlQCXhTt0tUYpSeNIgor0FJw&oe=6B2081B4&_nc_sid=10d13b)](https://www.threads.com/@ashmilltv)
+1
 
-[ashmilltv](https://www.threads.com/@ashmilltv)
+4
 
-[13h](https://www.threads.com/@ashmilltv/post/Dgv_PoWGCoz)
+[![Image 3: awellthygirl’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358034568_240912611741421_8156393929262642686_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GIgsVxXtDqXWG9sAAP412nEQVTFxbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=450d4o87u2YQ7kNvwEcUHRc&_nc_oc=Adp7PPU-W4yBXqddoGe3F6uow6gAhNFWt3UNtGSDHaJnNX9xwWtxq95RSK38toEvYKQ&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXtyIyppTWIsXztm-rfpWVQ1ciBjJM5ek8CCeH2VqpuRg&oe=6B21DC43)](https://www.threads.com/@awellthygirl)
 
-What if this was all just a big Nathan for You plan so The Ivy could boost their lobster salad orders
+[awellthygirl](https://www.threads.com/@awellthygirl)
 
-[![Image 3](https://scontent.cdninstagram.com/v/t51.82787-15/948519897_17999206047107602_5952830238009460762_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=NDA0ODczMjc0MTA3MjA3MTIxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuOTE3LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=6oFRjZihPaMQ7kNvwF4Aecv&_nc_oc=AdqYbW5ereuNHHbrjo_LJGw1Y_5hLaLcBqdrAJyzPvcg4ju6IXsGGxFn6j9kiqeYzYo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PvQ8BZCcC6iJobwoDYMcMQ&_nc_ss=7a30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWS3e5BhoznSPEjJ_NYP_zqovph3bJXfTypPSj_ljQQBA&oe=6B208465)](https://www.threads.com/@ashmilltv/post/Dgv_PoWGCoz/media)
+[Pilates](https://www.threads.com/search?q=Pilates&serp_type=tags&tag_id=18398264767054510)
 
-1.3K
-
-17
-
-36
-
-142
-
-[![Image 4: factpostnews’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/473684657_570840
+[17h](https://www.threads.com/@awellthygirl/post/Dgy
 ```
