@@ -1,27 +1,27 @@
 ---
-title: "kai_ch_chen 的 AI 工作流案例：[Image 9: Orchestrate subagents at scale w"
+title: "kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我"
 source_url: "https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm"
 source_author: "kai_ch_chen"
 post_id: "DY7E3oSmqtm"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
   - "Claude"
   - "Claude Code"
-  - "n8n"
+  - "RAG"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0
-generated_at: "2026-12-11T15:36:31+00:00"
+zh_ratio: 0.0192
+generated_at: "2026-12-12T15:01:50+00:00"
 ---
 
-# kai_ch_chen 的 AI 工作流案例：[Image 9: Orchestrate subagents at scale w
+# kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-[Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/11422783865225561921?
+今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我的一樣嗎？
 
 ## 這篇在解決什麼問題
 
@@ -29,11 +29,12 @@ generated_at: "2026-12-11T15:36:31+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、n8n
+Claude、Claude Code、RAG
 
 ## 原始工作流拆解
 
-1. [Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/11422783865225561921?
+1. 乍看大家都有超棒團隊可以用，但實際上⋯ 它是已存的 subagent / skill 上編排；所以當你的基本功夫越好，workflow的效果也越好￼
+2. 底層機制（Anthropic 官方）： • Workflow = Claude 即時寫的 JS 腳本 • 同一句「audit API」,根據你的 codebase 寫出不同編排 • subagent 一律 acceptEdits + 繼承 allowlist • 同時 16 隻 / 單次 1000 隻上限
 
 ## 可以直接複製的做法
 
@@ -61,6 +62,33 @@ reply_summary_status: `partial`
 
 - Title: Kai Chen (@kai_ch_chen) on Threads
 
+URL Source: http://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+
+Final URL: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+
+Markdown Content:
+[](https://www.threads.com/)
+
+[Home](https://www.threads.com/)
+
+New
+- [![Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/11422783865225561921?url=https%3A%2F%2Fclaude-code.mintlify.app%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DAgents%2Band%2Bparall
+- 📌 這款專案到底是什麼？ 簡單來說：解決【AI Agents & 智慧工作流】領域痛點：Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,
+- claude-mem 這個開源外掛（GitHub 12 萬★）就是來解決這件事的。它用 hook 在背景自動記錄你做過的事，再用 AI 壓縮成摘要，下次開新對話，前情提要自動帶進來，完全不用手動操作。
+- ⚡ 核心 3 大技術亮點整理： 1. 【核心特色】：Open-source registry and CLI for Claude Code components: age 2. 【開箱即用】：架構簡潔、以高效能 Python 打造，快速上手。 3. 【免費開源】：Pyth ...
+
+## 抓取品質
+
+- content_quality: `strong`
+- keyword_hits: AI、Claude、RAG、Agent、agent、workflow
+- zh_ratio: `0.0192`
+- source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+
+## 原始抓取內容
+
+```text
+Title: Kai Chen (@kai_ch_chen) on Threads
+
 URL Source: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 Markdown Content:
@@ -74,32 +102,45 @@ New thread
 
 Messages
 
-Acti
-- Title: Kai Chen (@kai_ch_chen) on Threads
+Activity
 
-URL Source: http://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+Profile
 
-Final URL: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+Insights
 
-Markdown Content:
+[Log in](https://www.threads.com/login?show_choice_screen=false)
+
+More
+
 [](https://www.threads.com/)
 
-[Home](https://www.threads.com/)
+[](https://www.threads.com/)
 
-New
-- 📌 這款專案到底是什麼？ 簡單來說：解決【AI Agents & 智慧工作流】領域痛點：Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,
-- claude-mem 這個開源外掛（GitHub 12 萬★）就是來解決這件事的。它用 hook 在背景自動記錄你做過的事，再用 AI 壓縮成摘要，下次開新對話，前情提要自動帶進來，完全不用手動操作。
-- 底層機制（Anthropic 官方）： • Workflow = Claude 即時寫的 JS 腳本 • 同一句「audit API」,根據你的 codebase 寫出不同編排 • subagent 一律 acceptEdits + 繼承 allowlist • 同時 16 隻 / 單次 1000 隻上限
+[](https://www.threads.com/search)
 
-## 抓取品質
+# [Thread](https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm)
 
-- content_quality: `strong`
-- keyword_hits: AI、Claude、n8n、Agent、agent、workflow
-- zh_ratio: `0.0`
-- source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+1.9K views
 
-## 原始抓取內容
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-H28lyh3qkIQ7kNvwE6vZr1&_nc_oc=Adr8meKeCfuWR7uKJSluUqWmTVjdaBwyFLcS5IlbdwMitcXyYsp8jXrdd6oSQeMwQNc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=CnR2pnnnOPycGw3VW7Hv9A&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWqqnI-WbZod5WASEv82HdL3_eXaluk7IDxe48krRjipQ&oe=6B2336B6)](https://www.threads.com/@kai_ch_chen)
 
-```text
-[![Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/11422783865225561921?url=https%3A%2F%2Fclaude-code.mintlify.app%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DAgents%2Band%2Bparallel%2Bwork%26title%3DOrchestrate%2Bsubagents%2Bat%2Bscale%2Bwith%2Bdynamic%2Bworkflows%26description%3DDynamic%2Bworkflows%2Borchestrate%2Bmany%2Bsubagents%2Bfrom%2Ba%2Bscript%2BClaude%2Bwrites%2Band%2Byou%2Bcan%2Brerun.%2BUse%2Bthem%2Bfor%2Bcodebase%2Baudits%252C%2Blarge%2Bmigrations%252C%2Band%2Bcross-checked%2Bre%26theme%3D3635cbc3211c3e9f7049b079%26signature%3Dddca1dff826d8d9fd44c3273ffe92a3ac7456e2a625557d3de5535d412d2085b&utld=mintlify.app&_nc_sid=1d65fc&_nc_ht=external-atl3-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=eysdi-W1RFzSi6ewhpBqXQ&_nc_zt=3&_nc_enc=U6ja9h9TF2o7QJvuXePd3e7C92PilZpd_Fi-bdn0skkJkZurvqxtmJrQOTKJPZBKqMWXkUDNxug7K_Ve&oh=06_Q3_GARd0ydv6hE4dMqCHWaO2ecySOQtm00O-NUCZgiBUcjo1&oe=6B1E0953) ![Image 10](https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/9491305770328188246?url=https%3A%2F%2Fcode.claude.com%2Fdocs%2F_mintlify%2Ffavicons%2Fclaude-code%2FpLsy-mRpNksna2sx%2F_generated%2Ffavicon-dark%2Ffavicon-32x32.png&utld=claude.com&_nc_sid=1d65fc&_nc_ht=external-atl3-1.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=eysdi-W1RFzSi6ewhpBqXQ&_nc_zt=3&_nc_enc=U_OxTY7q4rN8BgtVdrpMbsACrBiYhihxRbkx2CLM4SvvXT9eo7vAkbcWzZqod4jK9jbtVx-tmMF1Q6zF&oh=06_Q3_GAVaf7-XV4IQRMJw1jm1fMTqwTMmUI0nWeJEAe4P3Yvog&oe=6B1E019F) code.claude.com Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://l.threads.com/?u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fworkflows&e=AUBm0_aE0ar9UiCIwITHQ82WFkedyGUZhKjIcWHzXWvUn0AveRL8vAIoVL88PAzNUKtk4Fh8ZDpASm5WWUwrjHcxyOc1_VEN8nTYh-16QjRqSPLt38s)
+[kai_ch_chen](https://www.threads.com/@kai_ch_chen)
+
+[05/29/26](https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm)
+
+今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我的一樣嗎？
+
+乍看大家都有超棒團隊可以用，但實際上⋯ 它是已存的 subagent / skill 上編排；所以當你的基本功夫越好，workflow的效果也越好￼
+
+底層機制（Anthropic 官方）： • Workflow = Claude 即時寫的 JS 腳本 • 同一句「audit API」,根據你的 codebase 寫出不同編排 • subagent 一律 acceptEdits + 繼承 allowlist • 同時 16 隻 / 單次 1000 隻上限
+
+3 件你能做: 1️⃣ /workflows 按 s 存成 /<name> 重跑 2️⃣ 路徑 .claude/workflows/ 或 ~/ 3️⃣ 弱 stage 換小 model 控成本
+
+#ClaudeCode #AIWorkflow #VibeCoding
+
+Translate
+
+![Image 3](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=TuM2B4_sCKgQ7kNvwFcwuAE&_nc_oc=AdpvQE1uLD4MYpKR8cNTJQDmA8Axd-UIzhX0o-f3_NVBa0LUVQxli0eZLcTrdSu2RMg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=CnR2pnnnOPycGw3VW7Hv9A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVtCQeyInRB9l_5Mdq6VsBveL0zBjARRTD1AWlsay6NTg&oe=6B233ADC)
+
+![Image 4](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BVX3mYii0eEQ7kNvwFGC_lE&_nc_oc=AdoksLzld82NL_WLEcrbv01OyL9dBZrzk8xmYylRjUgYA7xu_Rq1_Zwmt3MuRTWxIP4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=CnR2pnnnOPycGw3VW7Hv9A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCB
 ```

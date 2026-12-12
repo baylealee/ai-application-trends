@@ -6,9 +6,6 @@ post_id: "DZEgVRcGVJR"
 language: "unknown"
 category: "knowledge_base"
 tools:
-  - "GPT"
-  - "RAG"
-  - "n8n"
   - "Notion"
   - "Slack"
   - "GAS"
@@ -16,7 +13,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0322
-generated_at: "2026-12-11T15:36:31+00:00"
+generated_at: "2026-12-12T15:01:50+00:00"
 ---
 
 # pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實
@@ -33,7 +30,7 @@ generated_at: "2026-12-11T15:36:31+00:00"
 
 ## 使用工具
 
-GPT、RAG、n8n、Notion、Slack、GAS、GitHub
+Notion、Slack、GAS、GitHub
 
 ## 原始工作流拆解
 
@@ -81,7 +78,7 @@ Markdown Content:
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、GPT、RAG、n8n、Agent、agent、工作流、流程、工具、整理、Slack、Notion、GitHub、開源
+- keyword_hits: AI、Agent、agent、工作流、流程、工具、整理、Slack、Notion、GitHub、開源、CLI
 - zh_ratio: `0.0322`
 - source_url: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
@@ -101,13 +98,13 @@ Markdown Content:
 
 # [Thread 28.3K views](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR)
 
-[![Image 1: pmenance.manager’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=SzVAA7zMBAoQ7kNvwGtVAEk&_nc_oc=AdqkvG6RENboj2-HCzqdPC1GLH6zLyUltR5RwMMkS3VWhSzKlLYnjuNrdtY9GCylEzY&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=EjaYT8JQFFc626qQ8-J2ZA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV8EhwQooHeDpR0SYf3q4gti1gDQvshuDyckrC11aI13g&oe=6B21EB4E)](https://www.threads.com/@pmenance.manager)
+[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=SzVAA7zMBAoQ7kNvwFTryRo&_nc_oc=Adrl1VzxvMu5C3wRVUVUBTboXQpXTToOAaRA2ewCDGFFGfVUVcyriSRiTLCGSoN1vfk&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=jZ9UZ9cTbxpMYYWQAJ4r5g&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUzFjHemqgmBAY7WCW9n3bM8zDwSw1CC-3bSnhXcjDdcw&oe=6B233CCE)](https://www.threads.com/@pmenance.manager)
 
 [pmenance.manager](https://www.threads.com/@pmenance.manager)
 
 [pm日常](https://www.threads.com/search?q=pm%E6%97%A5%E5%B8%B8&serp_type=tags&tag_id=18311946088124543)
 
-[06/02/26](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR)
+[06/01/26](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR)
 
 以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實也能拿來做專案管理~
 
@@ -127,7 +124,7 @@ PM 也不用一直當人肉同步器，至少比每天在 Jira、Notion、Excel�
 
 Translate
 
-[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JGdIZtKBIfQQ7kNvwHKClPY&_nc_oc=AdqvgkM0RQ1kZz_IU40FbbUe9Ad_j7v3zixvQiKZSqx72-qt-7mcjygkyn8qgB0SMN0&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=knorPiwSmNJBZr8ouqKRow&_nc_ss=7b389&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUxrmjnoqgwvtJDVePexVA6gygGoy5DNVpHijiSXJb_bA&oe=6B21D608)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JGdIZtKBIfQQ7kNvwF9ywat&_nc_oc=AdoG-DweR6rRzkSwlcrlmt34jWYNnmuJHwtIsQv5cvYH30Hl4ovKXYgCcB7AtAK40BA&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=RnQG0wUkwWNAL4xaNLSkxQ&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQViVtZFDZklCf4IBg908X5LCoXonZAxCVvdWEQ4pDJhAQ&oe=6B232788)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
 
 506
 
@@ -139,5 +136,5 @@ Translate
 
 Pinned
 
-[![Image 3: pmenance.manager’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=SzVAA7zMBAoQ7kNvwGtVAEk&_nc_oc=AdqkvG6RENboj2-HCzqdPC1GLH6zLyUltR5RwMMkS3VWhSzKlLYnjuNrdtY9GCylEzY&
+[![Image 3: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=SzVAA7zMBAoQ7kNvwFTryRo&_nc_oc=Adrl1VzxvMu5C3wRVUVUBTboXQpXTToOAaRA2ewCDGFFGfVUVcyriSRiTLCGSoN1vfk&
 ```

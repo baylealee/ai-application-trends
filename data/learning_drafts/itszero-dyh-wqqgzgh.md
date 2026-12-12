@@ -9,11 +9,12 @@ tools:
   - "Claude"
   - "Claude Code"
   - "RAG"
+  - "GAS"
   - "Codex"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0448
-generated_at: "2026-12-11T15:36:31+00:00"
+zh_ratio: 0.0446
+generated_at: "2026-12-12T15:01:50+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -30,7 +31,7 @@ generated_at: "2026-12-11T15:36:31+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、RAG、Codex
+Claude、Claude Code、RAG、GAS、Codex
 
 ## 原始工作流拆解
 
@@ -68,7 +69,7 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
 - Title: 傑洛 Zero Cho (@itszero) on Threads
 
 URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
@@ -76,7 +77,7 @@ URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.
 - 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1.
 this fails, fix it 2. "
 " I need to run this, figure it out
@@ -85,7 +86,7 @@ this fails, fix it 2. "
 
 - content_quality: `strong`
 - keyword_hits: AI、Claude、RAG、Codex、工作流、流程、prompt、工具、整理、開源、CLI
-- zh_ratio: `0.0448`
+- zh_ratio: `0.0446`
 - source_url: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 ## 原始抓取內容
@@ -124,9 +125,9 @@ More
 
 # [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
-640 views
+642 views
 
-[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=eFFYCJnCwAUQ7kNvwE--CHG&_nc_oc=Adpu9vhjUD9FZ9ufkXxiSfC3dEehMyPJvEfCXRgNw9fzZ349XdsVzIFvIKknA4M6go4&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=t1FlSjWbWe-zuPKhbdDhqA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXk8oMrwsjs2rKUbZNS7kNRWhJWEPkFhl8aV8GclDDhxw&oe=6B21D70B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=etxOM3EXgSsQ7kNvwGUBRK8&_nc_oc=AdpvI07zdIkrlOOAj3rMCSJVHwxo5evCURBmiTeO_eirXFI2Qy9rmSD5K-THKIkOEi4&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=o-yHSqJpua3dV08rEU4BAA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUoykhaq6JRMkxje2dVY1Y8ICGF-MPFIlBXaYFL6ROv5Q&oe=6B23288B)](https://www.threads.com/@itszero)
 
 [itszero](https://www.threads.com/@itszero)
 
@@ -140,7 +141,7 @@ it just works™
 
 1
 
-[![Image 2: ethanhuang13’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RmNVTEEhpNkQ7kNvwHn-iYS&_nc_oc=Adq2rYnabPE0l-2co5C4eZ4DYyLX1a0GxpKs_CU9aJzRD2vLYmVj941OJZVd3zd1TsU&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=t1FlSjWbWe-zuPKhbdDhqA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVVThAeDUzY51_f9kwqMHlO510iPwEXoU84yVQtC061JQ&oe=6B21EE51)](https://www.threads.com/@ethanhuang13)
+[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RmNVTEEhpNkQ7kNvwGhUsoK&_nc_oc=AdotAUKytOB3fBsMNCO67gPeWIzTm0Rm0kAmbsNE1Y7jMueleMsFipTpNUjxzjCakxU&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=o-yHSqJpua3dV08rEU4BAA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUpo9hZKSS5FsITM8jGh45BcDiT8ORULaEQydEkHqzfzQ&oe=6B233FD1)](https://www.threads.com/@ethanhuang13)
 
 [ethanhuang13](https://www.threads.com/@ethanhuang13)
 
@@ -150,5 +151,5 @@ it just works™
 
 Related threads
 
-[![Image 3: cs2pm_ghost’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/486616588_609315855434671_6411448859237287813_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GAwuAR2vgx5nKyoCAIUHbKbECvpYbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=uD-D5Q6h_mcQ7kNvwFuZc9w&_nc_oc=AdquEBEIPEPk9qz5HNhsW2qBNgnaepeJGetb8RTrrGlEu6GmLQn3iDEIBUHWfzzlaDA&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWypv5vibfdR-sy3FP5RLLp1iHPOEslSbzwVdbRee5juA&oe=6B21EEF9)](https://www.threads.com/@cs2pm_ghost)
+[![Image 3: cs2pm_ghost’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/486616588_609315855434671_6411448859237287813_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GAwuAR2vgx5nKyoCAIUHbKbECvpYbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=uD-D5Q6h_mcQ7kNvwFk4b6F&_nc_oc=AdrOpZmUTLtJphoS0oiAMkwzhKnznz6oxSmHaqAyt_lBMUjVXBxbOz3sigTQIFIk6mQ&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUrSHEwBSMln7meCn5ENFzJB-MuVjKN6bHEO4B8H7GaoQ&oe=6B234079)](https://www.threads.com/@cs2pm_ghost)
 ```
