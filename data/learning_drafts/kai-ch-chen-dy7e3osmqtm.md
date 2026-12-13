@@ -4,15 +4,14 @@ source_url: "https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm"
 source_author: "kai_ch_chen"
 post_id: "DY7E3oSmqtm"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
-  - "RAG"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0192
-generated_at: "2026-12-12T15:01:50+00:00"
+generated_at: "2026-12-13T13:46:12+00:00"
 ---
 
 # kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
@@ -29,7 +28,7 @@ generated_at: "2026-12-12T15:01:50+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、RAG
+Claude、Claude Code
 
 ## 原始工作流拆解
 
@@ -72,7 +71,7 @@ Markdown Content:
 [Home](https://www.threads.com/)
 
 New
-- [![Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-sea5-2.xx.fbcdn.net/emg1/v/t13/11422783865225561921?url=https%3A%2F%2Fclaude-code.mintlify.app%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DAgents%2Band%2Bparall
+- [![Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/11422783865225561921?url=https%3A%2F%2Fclaude-code.mintlify.app%2F_mintlify%2Fapi%2Fog%2Fv2%3Fdivision%3DAgents%2Band%2Bparall
 - 📌 這款專案到底是什麼？ 簡單來說：解決【AI Agents & 智慧工作流】領域痛點：Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,
 - claude-mem 這個開源外掛（GitHub 12 萬★）就是來解決這件事的。它用 hook 在背景自動記錄你做過的事，再用 AI 壓縮成摘要，下次開新對話，前情提要自動帶進來，完全不用手動操作。
 - ⚡ 核心 3 大技術亮點整理： 1. 【核心特色】：Open-source registry and CLI for Claude Code components: age 2. 【開箱即用】：架構簡潔、以高效能 Python 打造，快速上手。 3. 【免費開源】：Pyth ...
@@ -80,7 +79,7 @@ New
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、RAG、Agent、agent、workflow
+- keyword_hits: AI、Claude、Agent、agent、workflow
 - zh_ratio: `0.0192`
 - source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
@@ -122,7 +121,7 @@ More
 
 1.9K views
 
-[![Image 2: kai_ch_chen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-H28lyh3qkIQ7kNvwE6vZr1&_nc_oc=Adr8meKeCfuWR7uKJSluUqWmTVjdaBwyFLcS5IlbdwMitcXyYsp8jXrdd6oSQeMwQNc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=CnR2pnnnOPycGw3VW7Hv9A&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWqqnI-WbZod5WASEv82HdL3_eXaluk7IDxe48krRjipQ&oe=6B2336B6)](https://www.threads.com/@kai_ch_chen)
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-H28lyh3qkIQ7kNvwGCEZ1b&_nc_oc=AdpWZ6SqofZ0NvJ9saUBj2mipw4tUT-Hf-ht409NUq17ena-9Y7QxEJ-Jwop1Ko4g3E&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=qNXERao7ndLmnYhTaZp31A&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWMzaYAy6fV4itTiPhsWvGyH6Nk6Nq6j-xm7ihE4lka7Q&oe=6B248836)](https://www.threads.com/@kai_ch_chen)
 
 [kai_ch_chen](https://www.threads.com/@kai_ch_chen)
 
@@ -140,7 +139,7 @@ More
 
 Translate
 
-![Image 3](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=TuM2B4_sCKgQ7kNvwFcwuAE&_nc_oc=AdpvQE1uLD4MYpKR8cNTJQDmA8Axd-UIzhX0o-f3_NVBa0LUVQxli0eZLcTrdSu2RMg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=CnR2pnnnOPycGw3VW7Hv9A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVtCQeyInRB9l_5Mdq6VsBveL0zBjARRTD1AWlsay6NTg&oe=6B233ADC)
+![Image 3](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=uoGdLQEOOEwQ7kNvwHvyuys&_nc_oc=Adr5Of1io8VIDVAup9rG9YOEtAr3ch66f68v-qIPgqAYoLOa0MFbwHV9txVxPQfYdkU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=qNXERao7ndLmnYhTaZp31A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUuNS0PlndM9uOgmuVtubwg9UlLzL6h6jcOPaSX9fr6XA&oe=6B248C5C)
 
-![Image 4](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BVX3mYii0eEQ7kNvwFGC_lE&_nc_oc=AdoksLzld82NL_WLEcrbv01OyL9dBZrzk8xmYylRjUgYA7xu_Rq1_Zwmt3MuRTWxIP4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=CnR2pnnnOPycGw3VW7Hv9A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCB
+![Image 4](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BVX3mYii0eEQ7kNvwHcj8FI&_nc_oc=Adrhu6LgVgd02kiD5l1PoGXXrSPAqIRiU2pjwtiCVE52uNseA6tiUlRgfXne5Yf41vc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=qNXERao7ndLmnYhTaZp31A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCB
 ```
