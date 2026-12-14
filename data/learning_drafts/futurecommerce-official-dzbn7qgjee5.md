@@ -7,14 +7,12 @@ language: "unknown"
 category: "mcp"
 tools:
   - "Claude"
-  - "GPT"
   - "MCP"
   - "RAG"
-  - "GAS"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0326
-generated_at: "2026-12-13T13:46:12+00:00"
+zh_ratio: 0.0328
+generated_at: "2026-12-14T14:44:48+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -31,7 +29,7 @@ generated_at: "2026-12-13T13:46:12+00:00"
 
 ## 使用工具
 
-Claude、GPT、MCP、RAG、GAS
+Claude、MCP、RAG
 
 ## 原始工作流拆解
 
@@ -64,24 +62,28 @@ reply_summary_status: `partial`
 
 - Title: 未來商務 (@futurecommerce_official) on Threads
 
-URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
-
-Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/6
-- Title: 未來商務 (@futurecommerce_official) on Threads
-
 URL Source: http://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Final URL: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
 [![Image 1: futurecommerce_official
+- Title: 未來商務 (@futurecommerce_official) on Threads
+
+URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
+
+Markdown Content:
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/6
+- Markdown Content:
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=G
+- Markdown Content:
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=G
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、GPT、RAG、MCP、工具、CRM
-- zh_ratio: `0.0326`
+- keyword_hits: AI、Claude、RAG、MCP、工具
+- zh_ratio: `0.0328`
 - source_url: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 ## 原始抓取內容
@@ -122,7 +124,7 @@ More
 
 139K views
 
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=urfV6tbvZZIQ7kNvwGUnRf_&_nc_oc=AdqIeZt2jG9Bt3y2UJiq6ghMAr6bqqFeoSGjhDPzD2UVIweWSknl6bPH9NAJDJyR2b8&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=rodIeJ-YJl66JYqpY9j28Q&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUaAYRK-otv3ireo9zyHEfdwQdgeQOnrVHON5JgddQ6Xw&oe=6B2479E8)](https://www.threads.com/@futurecommerce_official)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=urfV6tbvZZIQ7kNvwETGEAc&_nc_oc=Adqp1TqCUF2_bTRY9kdJfJ_YAnpGUPlqRJWX_Rv-sjR7H3uH0Y-kzGV0k4XAeWt_anQ&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=cI5cCo50GIAZYKDcR-HmhQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUqMgl5FniwZEy1ML6QadM47jjQHAgq41zCvqjJypmPWQ&oe=6B25CB68)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -146,7 +148,7 @@ Translate
 
 2.4K
 
-[![Image 2: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=urfV6tbvZZIQ7kNvwGUnRf_&_nc_oc=AdqIeZt2jG9Bt3y2UJiq6ghMAr6bqqFeoSGjhDPzD2UVIweWSknl6bPH9NAJDJyR2b8&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=rodIeJ-YJl66JYqpY9j28Q&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUaAYRK-otv3ireo9zyHEfdwQdgeQOnrVHON5JgddQ6Xw&oe=6B2479E8)](https://www.threads.com/@futurecommerce_official)
+[![Image 2: futurecommerce_official’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=urfV6tbvZZIQ7kNvwETGEAc&_nc_oc=Adqp1TqCUF2_bTRY9kdJfJ_YAnpGUPlqRJWX_Rv-sjR7H3uH0Y-kzGV0k4XAeWt_anQ&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=cI5cCo50GIAZYKDcR-HmhQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUqMgl5FniwZEy1ML6QadM47jjQHAgq41zCvqjJypmPWQ&oe=6B25CB68)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -154,9 +156,9 @@ Translate
 
 ·Author
 
-三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUDxMWEELzJ-vK3ekIuI6yz6Q91G9CRsCi0lsGAs3ro-MdwLO3-aemL-OYtfRX_8Vh-MBmlZITkNBuXERQlRaeMU7N60Xr-aDilzkXoJX9U9eCMlFxg)
+三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUATOH65Mzgmo_DTSs_vZ5szeIifuaQ2MyCYiG8xxyEVUllQh09pGfAUUXI9wDJ6Giol0VvWcUzUWMqVE04mM6ry2zRqA7jGo3DKaujkK1XAn-_-k2c)
 
 Translate
 
-[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkle Hub 實測，超過 5 萬筆政府資料直接問 AI｜未來商務](https://external-ord5-1.xx.fbcdn.net/emg1/v/
+[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkle Hub 實測，超過 5 萬筆政府資料直接問 AI｜未來商務](https://external-sea5-2.xx.fbcdn.net/emg1/v/
 ```

@@ -1,17 +1,19 @@
 [
   {
-    "title": "techtip_s 的 AI 工作流案例：Title: Threads • Log in",
+    "title": "techtip_s 的 AI 工作流案例：Warning: This page maybe requiring CAPTCHA",
     "filename": "techtip-s-dx4ehungojh.md",
     "source_url": "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh",
     "source_author": "techtip_s",
     "post_id": "DX4ehuNGOJh",
-    "category": "coding",
-    "tools": [],
+    "category": "automation",
+    "tools": [
+      "Make"
+    ],
     "status": "draft",
-    "content_quality": "strong",
+    "content_quality": "medium",
     "zh_ratio": 0.0,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實",
@@ -19,16 +21,19 @@
     "source_url": "https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR",
     "source_author": "pmenance.manager",
     "post_id": "DZEgVRcGVJR",
-    "category": "coding",
+    "category": "mcp",
     "tools": [
+      "MCP",
       "Notion",
+      "Slack",
+      "GAS",
       "GitHub"
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0885,
+    "zh_ratio": 0.0332,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "notionhq 的 AI 工作流案例：Title: Notion (@notionhq) on Threads",
@@ -38,16 +43,15 @@
     "post_id": "DYXi9DaEicv",
     "category": "coding",
     "tools": [
-      "Claude",
-      "Make",
       "Notion",
+      "GAS",
       "GitHub"
     ],
     "status": "draft",
     "content_quality": "strong",
     "zh_ratio": 0.0,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads",
@@ -62,9 +66,9 @@
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0075,
+    "zh_ratio": 0.0077,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我",
@@ -81,7 +85,7 @@
     "content_quality": "strong",
     "zh_ratio": 0.0192,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我",
@@ -93,16 +97,15 @@
     "tools": [
       "Claude",
       "Claude Code",
-      "GPT",
       "RAG",
       "GAS",
       "Codex"
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0454,
+    "zh_ratio": 0.0448,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "henry.wen 的 AI 工作流案例：Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競",
@@ -110,19 +113,20 @@
     "source_url": "https://www.threads.com/@henry.wen/post/DYrzDyumRsq",
     "source_author": "henry.wen",
     "post_id": "DYrzDyumRsq",
-    "category": "mcp",
+    "category": "knowledge_base",
     "tools": [
       "Manus",
-      "MCP"
+      "RAG",
+      "GAS"
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0677,
+    "zh_ratio": 0.0554,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
-    "title": "govin999999 的 AI 工作流案例：The only way to keep from getting disappoi",
+    "title": "govin999999 的 AI 工作流案例：Let’s make this a community please.￼ It’s ",
     "filename": "govin999999-dzzhhafmeri.md",
     "source_url": "https://www.threads.com/@govin999999/post/DZzhHaFmErI",
     "source_author": "govin999999",
@@ -135,7 +139,7 @@
     "content_quality": "strong",
     "zh_ratio": 0.0,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。",
@@ -146,16 +150,14 @@
     "category": "mcp",
     "tools": [
       "Claude",
-      "GPT",
       "MCP",
-      "RAG",
-      "GAS"
+      "RAG"
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0326,
+    "zh_ratio": 0.0328,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "boris_cherny 的 AI 工作流案例：I'm Boris and I created Claude Code. Lots ",
@@ -178,7 +180,7 @@
     "content_quality": "strong",
     "zh_ratio": 0.0,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "atai_coding_data 的 AI 工作流案例：[數據分析](https://www.threads.com/search?",
@@ -190,14 +192,13 @@
     "tools": [
       "Claude",
       "GPT",
-      "MCP",
-      "GAS"
+      "MCP"
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0163,
+    "zh_ratio": 0.016,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   },
   {
     "title": "_3cpj_ 的 AI 工作流案例：最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短",
@@ -205,19 +206,17 @@
     "source_url": "https://www.threads.com/@_3cpj_/post/DNORrH7Pau0",
     "source_author": "_3cpj_",
     "post_id": "DNORrH7Pau0",
-    "category": "knowledge_base",
+    "category": "coding",
     "tools": [
       "Claude",
       "Claude Code",
       "GPT",
-      "Make",
-      "GAS",
       "GitHub"
     ],
     "status": "draft",
     "content_quality": "strong",
-    "zh_ratio": 0.0443,
+    "zh_ratio": 0.0919,
     "reply_summary_status": "partial",
-    "generated_at": "2026-12-13T13:46:12+00:00"
+    "generated_at": "2026-12-14T14:44:48+00:00"
   }
 ]
