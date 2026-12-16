@@ -1,25 +1,26 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Warning: This page maybe requiring CAPTCHA"
+title: "techtip_s 的 AI 工作流案例：I'm always fascinated why they decided to "
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "automation"
+category: "coding"
 tools:
   - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-14T14:44:48+00:00"
+generated_at: "2026-12-16T11:54:13+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Warning: This page maybe requiring CAPTCHA
+# techtip_s 的 AI 工作流案例：I'm always fascinated why they decided to 
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+I'm always fascinated why they decided to make the robot Seattle light rail voice talk in first person. They're opening on HER left
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +28,7 @@ Warning: This page maybe requiring CAPTCHA, please make sure you are authorized 
 
 ## 使用工具
 
-Make
+Make、GAS
 
 ## 原始工作流拆解
 
@@ -65,15 +66,16 @@ URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Cont
-- URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+Markdown Content:
+[![Image 1: underratedmercedes’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19
+- Markdown Content:
+[![Image 1: underratedmercedes’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/464728607_853114410139249_7096236796483726990_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GB8ysxtxfl4t5wcDAI7ud9jE5XpibkULAAAB150150
+- The Justice Department told a federal appeals court last night that Washington is "totally vulnerable to attack" unless President Trump gets his 250-foot triumphal arch. The filing asks the D.C. Circuit to lift a Dec. 3 order blocking construction at Memorial 
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: Make
+- content_quality: `strong`
+- keyword_hits: AI、Make、CLI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -86,10 +88,66 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
 Markdown Content:
-Log in or sign up for Threads See what people are talking about and join the conversation.
+[](https://www.threads.com/)
 
-[Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/search)
+
+Messages
+
+Activity
+
+Profile
+
+Insights
+
+[Log in](https://www.threads.com/login?show_choice_screen=false)
+
+More
+
+[](https://www.threads.com/)
+
+[](https://www.threads.com/)
+
+[](https://www.threads.com/search)
+
+# [Home](https://www.threads.com/?error=invalid_post)
+
+[![Image 1: tomwienner’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/946698784_17997935271098219_7102768805231040284_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GCB6bThrN4baBvE-AByXhaWYGpJibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=9Fz2FYD5cDYQ7kNvwF251c2&_nc_oc=AdoxAYrq7rby_BqVZRt6E_OJOXKti3qtp2dVPDMWEVB2KHmEZr8UIL-mCL4AKdrtk10&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=98p19Xjs78mZLt6G0JVpew&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWaUZt6X0eeh8SrPypjTY59X1zOcU9gR2M9kD8p3oDkTQ&oe=6B2836B7)](https://www.threads.com/@tomwienner)
+
+[tomwienner](https://www.threads.com/@tomwienner)
+
+[20h](https://www.threads.com/@tomwienner/post/Dg-TGF5ldA6)
+
+If you haven’t heard the “joke” Vance told at a recent holiday reception at his official residence, then you don’t hate him enough yet. Here it is (as quoted by Axios): “I will say we almost had to cancel tonight’s event because I guess that the kitchen staff, when they saw Stephen Miller, they all fled.”
+
+347
+
+50
+
+32
+
+26
+
+[![Image 2: elisebandana’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/706891184_17967457698111937_7827660804912016463_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GLBNIirB4Zy9TtU-AE9sB4MHcKFsbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=GbjCXNC0yvoQ7kNvwGK4tUy&_nc_oc=AdrDQcxTcDvnOHKTHMq_kzIoyGbc2ZSMSx6cOswjHy0QSMwxSJP271g5Xl3aVz77_Ys&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=98p19Xjs78mZLt6G0JVpew&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW1nJjNTOTviVNpJ4-LBTLhw6XTw7hbZsaVUU1pURTThw&oe=6B284D32)](https://www.threads.com/@elisebandana)
+
+[elisebandana](https://www.threads.com/@elisebandana)
+
+[21h](https://www.threads.com/@elisebandana/post/Dg-M9AIka2V)
+
+I want more Heated Rivalry merch. Can you guys please tag people or links that sell cool, fun stuff? ❤️
+
+189
+
+77
+
+1
+
+5
+
+[![Image 3: christinadistasioinc’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/786213648_18013537226929940_4942000639621539690_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GBCr3C4UN493N-8-AGonZdxlg5VEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NVn8TkNPyscQ7kNvwFulmvx&_nc_oc=AdogNqPVMSjvYFTYyjeIE0MQzUzGwmOwtD6pxG3wRuYnI_PrMJB1gRfqMgAsMmQ8RCc&_nc_zt=24
 ```

@@ -10,8 +10,8 @@ tools:
   - "Claude Code"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0077
-generated_at: "2026-12-14T14:44:48+00:00"
+zh_ratio: 0.0083
+generated_at: "2026-12-16T11:54:13+00:00"
 ---
 
 # kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads
@@ -77,8 +77,8 @@ Markdown Content:
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、Agent、agent、工具、CRM
-- zh_ratio: `0.0077`
+- keyword_hits: AI、Claude、Agent、agent、工具、CLI
+- zh_ratio: `0.0083`
 - source_url: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 原始抓取內容
@@ -119,7 +119,7 @@ More
 
 12.3K views
 
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=09gOk2sUJY4Q7kNvwGY1pLx&_nc_oc=AdoK3GG0zF58qgk0QgkouryPT8ux8bgkZMRY3Ns6j6Fo1Tmd4JdCMIK0eNr9SEUoNVA&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbcCq_XqWX7UJAFHXlVdjwHO5w34cjS4yfrgsAvoHfEg&oe=6B25C64B)](https://www.threads.com/@kaochenlong)
+[![Image 1: A Threads user’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=jua25YXKrVwQ7kNvwHSOULn&_nc_oc=AdrXA6Dx12OZngsn4gH2LKmonRfRh3aL1wINkOgYuQ4CAw3Uonu-eMOMxaXArygPqik&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXmUPsmQBLpOg4Hs5VNg2aBdjAtDm6YvMNqmZlXJh2gDw&oe=6B28694B)](https://www.threads.com/@kaochenlong)
 
 [kaochenlong](https://www.threads.com/@kaochenlong)
 
@@ -131,7 +131,7 @@ CC 有「叫 Opus 想，然後叫 Sonnet 做」的模式了，Good！就是台�
 
 Translate
 
-[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMy5fZiJ9&_nc_ohc=kA4RahJR8nIQ7kNvwG9MxB2&_nc_oc=AdrRZqDtIIkbOdyMOYxXd501IGBit5_k4xpAqRxTg6_4cbEMIwROu4ccjN-rqJuY6NU&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=ooMgKktgQp3G0klB5rjBug&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUwO8zRLL0b_Ky4Nu0sUVo3HUhf6lEnpEJJUhQ-DB7RCw&oe=6B25BCE0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMy5fZiJ9&_nc_ohc=21L2QpO7fWUQ7kNvwH1Lqki&_nc_oc=AdqaOBByPilp0QGVK_1hLSe2lZFUE1QeVWiditVedW2CgjfBZxtnUwTXX8k-o9KLxOM&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=sIP7KL3cZ2zR4r9nnO55kQ&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV1zDaR_mtWdfexnpNxmsBnJY6-0-Qv_4bWsSRS5cF2_g&oe=6B285FE0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
 
 218
 
@@ -141,9 +141,9 @@ Translate
 
 16
 
-[![Image 3: john.mc.1988’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/455832773_1955609024871646_353547486828154406_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GMV0KxvePD_1nfIGACbOn_uQDegEbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=jYszFvCfIH0Q7kNvwGCFK5W&_nc_oc=AdoBtJusJBt_sqOW40KsMU8Z4eaI6CsAVzVwK6A4M2QlJ_kPyhz6BcX4xX9_SSWh_Hw&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXCHSCQiilkWe9cWnbS2NBX6GkLVYSAvCWPx35I2ImDoQ&oe=6B25D2CD)](https://www.threads.com/@john.mc.1988)
+[![Image 3: john.mc.1988’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/455832773_1955609024871646_353547486828154406_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GMV0KxvePD_1nfIGACbOn_uQDegEbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=jYszFvCfIH0Q7kNvwGGU9Q6&_nc_oc=AdqsfykPfNXc90zeIRdv6CTReBKo9A0VKXfwXve-Dj-uyUVVqXV3pRc2pupt4ti0DFM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXnLQLbTIjVbqnD5Nw48QK9V8I0_awfCwI1-flhbJJ4tA&oe=6B283D8D)](https://www.threads.com/@john.mc.1988)
 
 [john.mc.1988](https://www.threads.com/@john.mc.1988)
 
-[08/12/25](https://www.threads.com/@john.mc.1988/post/DNRyiz
+[08/12/25](https://www.threads.com/@john.mc.1988/post/DNR
 ```

@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：Let’s make this a community please.￼ It’s "
+title: "govin999999 的 AI 工作流案例：8. New England Patriots (7-6) 9. Houston T"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-14T14:44:48+00:00"
+generated_at: "2026-12-16T11:54:13+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Let’s make this a community please.￼ It’s 
+# govin999999 的 AI 工作流案例：8. New England Patriots (7-6) 9. Houston T
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Let’s make this a community please.￼ It’s clear that my term
+8. New England Patriots (7-6) 9. Houston Texans (5-8) 10. Las Vegas Raiders (5-8)
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Let’s make this a community please.￼ It’s clear that my term
 
 ## 使用工具
 
-Make
+GAS
 
 ## 原始工作流拆解
 
@@ -61,15 +61,6 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Co
-- Title: Threads • Log in
-
 URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -77,11 +68,21 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown C
+- Title: Threads • Log in
+
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown Co
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Make
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -95,61 +96,35 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
+[![Image 1: rawstorymedia’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358176103_953642725929672_6641689362099487803_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGdVWRXI8us-VWMDADtEbiBJBSxcbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gtGpUIfMLZ0Q7kNvwH1xcE6&_nc_oc=AdrF0S4U43rh8hWMeds_4Gldgo03MoRkpWNFf0wEfjVskD10vh4AgFvXBk5rG8SxkSo&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWqlLawuPORaIAzbI4aIVQhqn_YaD1yqFiCSDBHceVkkg&oe=6B28533D)](https://www.threads.com/@rawstorymedia)
 
-[Home](https://www.threads.com/)
+FBI Director Kash Patel got a new nickname when Justice Department lawyers misspelled his name in a court filing, the latest in a flurry of DOJ misspellings in federal courts.
 
-New thread
+[![Image 2: 'Holy hell': Embarrassing Kash Patel nickname born amid swarm of DOJ filing errors](https://scontent.cdninstagram.com/v/t51.82787-15/962775512_18006153207104648_4343363608513690511_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=NDA1MzA5MzU3MTk5MjkyODgzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=oGj8e-axMMUQ7kNvwGQn-z1&_nc_oc=AdrbYqNRbDo_-0sfjKjVdX1iDzCJ3VEDt0X7v8cSUYi6qS-fNWmXisA0CG12TN2FmHw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=jKtgR9cbJGNjNV-s4Wb1CQ&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXJQmrjHv0jCMb_Uus4lRol-HlobmGVt_OoPkMZiaXw2g&oe=6B283BBD)](https://www.threads.com/@rawstorymedia/post/Dg_eyEoDsJA/media)
 
-[Search](https://www.threads.com/search)
+39
 
-Messages
+2
 
-Activity
+3
 
-Profile
+2
 
-Insights
+[![Image 3: _melissamoon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/902591820_18638202511020026_2087777909138552471_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GEx1zDX6z_uvWDdCAJd2HGTyRvkcbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=R-uzk2AoobAQ7kNvwFyzF4r&_nc_oc=AdqWsv6s2RDg1t3Cu-5Hwgb0WAqseE-3CcGjYVM5zIMLaVJFBiB1Mdo4n_7n-LjXIOE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=jKtgR9cbJGNjNV-s4Wb1CQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVKbNFNxU2YCVTYD95Nzv3wwsn2T3HySWVwAhSd9YYFWg&oe=6B28350A)](https://www.threads.com/@_melissamoon)
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+Is it acceptable to throw a book when you get to THAT chapter?
 
-More
+I have beef with Pierce Brown actually.
 
-[](https://www.threads.com/)
+How am I supposed to finish this book and read lightbringer? 😭💔
 
-[](https://www.threads.com/)
+My heart is currently in 1 million pieces.
 
-[](https://www.threads.com/search)
+175
 
-# [Home](https://www.threads.com/?error=invalid_post)
+122
 
-[![Image 1: eastvanloon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/920164872_17995256967117593_288311919237719574_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GAia2DYZuypDl_4-ABbmrLopSgAEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=IJDGw7jFA70Q7kNvwGwxwxe&_nc_oc=AdrP82dgQbzV9h-agSwaL8KT8ZFBHgw6pv966fr90PWchKIX1Bvlal_JD_4ng1G7VtQ&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=9rL8Riv9OKRQkjUXN0M7xg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXn6fPZaIYhuYQ7kY26K0WlYkN27P4DRvIcHa7hwzbsEA&oe=6B25DEE3)](https://www.threads.com/@eastvanloon)
+6
 
-[eastvanloon](https://www.threads.com/@eastvanloon)
-
-[Hudson Williams](https://www.threads.com/search?q=Hudson%20Williams&serp_type=tags&tag_id=18332103175081238)
-
-[17h](https://www.threads.com/@eastvanloon/post/Dg53d5LEuLE)
-
-In search of: I, for the life of me, cannot Google/find that picture of Hudson front row at a fashion show where he's staring intensely at something (probably the fashion, maybe). Someone help a loon out? I need it....for reasons.
-
-56
-
-19
-
-[![Image 2: thegirljamie’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/819383919_17963376186314409_8066494573778222334_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GG-O1jCpTo1wmNE-AP68qqQT8vFvbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=lOtV7vFo8hwQ7kNvwGznOfa&_nc_oc=AdpNAoU93ehrdFyDnlQoMkl6tXoSS9g3fOdPDUm1gIJmKzxpBsUAFL8cR1-IV4RAAL4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=9rL8Riv9OKRQkjUXN0M7xg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVg-wbONaoxM2uR0Zvj3R7w-bV09Y70iptwdosjdjOwIw&oe=6B25B77E)](https://www.threads.com/@thegirljamie)
-
-[thegirljamie](https://www.threads.com/@thegirljamie)
-
-[Buffalo Bills](https://www.threads.com/search?q=Buffalo%20Bills&serp_type=tags&tag_id=18405136177013887)
-
-[13h](https://www.threads.com/@thegirljamie/post/Dg6TTi1mGUC)
-
-I love the Bills. They are my favorite team. But, can someone explain the logo? What is that stripe going through the middle of the Buffalo? It is so strange and out of place isn’t it? Does it signify something?
-
-8
-
-9
-
-[![Image 3: ashblockburger’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/466555355_537481632412625_5474015780449800418_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GNsRzxvR88Ux1ugBAOLQl4hZn
+[![Image 4: brett_mercer_’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358025653_1478697986290683_6846533199257712960_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GLUJVxX78zM03kAFAEC5rJSrxQNfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=Kb_9a2Cdu7MQ7kNvwFQGxgU&_nc_oc=Adq7PD
 ```

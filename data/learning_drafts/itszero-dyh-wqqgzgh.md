@@ -13,8 +13,8 @@ tools:
   - "Codex"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0448
-generated_at: "2026-12-14T14:44:48+00:00"
+zh_ratio: 0.0368
+generated_at: "2026-12-16T11:54:13+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -39,6 +39,7 @@ Claude、Claude Code、RAG、GAS、Codex
 2. 查資料、更新表格、檢查來源、回報結果：這堂課從你已經會做的流程開始，帶你打造自己的 AI 工作助理。
 3. 這些步驟做久了，真的很想複製一個自己。
 4. 這堂課帶你用 Codex 把熟悉的操作整理成可重複執行的 AI 工作流程，從示範到檢查與回報一起實作👇
+5. 每天查資料、更新表格、整理紀錄，重複做到懷疑人生？
 
 ## 可以直接複製的做法
 
@@ -86,7 +87,7 @@ this fails, fix it 2. "
 
 - content_quality: `strong`
 - keyword_hits: AI、Claude、RAG、Codex、工作流、流程、prompt、工具、整理、開源、CLI
-- zh_ratio: `0.0448`
+- zh_ratio: `0.0368`
 - source_url: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 ## 原始抓取內容
@@ -125,9 +126,9 @@ More
 
 # [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
-645 views
+648 views
 
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=etxOM3EXgSsQ7kNvwGSpBmj&_nc_oc=Adokl1R_cdzQ2PGNLUsSm4OPaueJvmFfa-fxk90Gssx-doKOc3hj_V704FRJ8u8tzOE&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=TuDg-9OhfwsRO0bR4iOgaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXTLERRMm8McKSKAqQpTj6HYQmvXJfmQc4PYjOoXCX7-w&oe=6B25CB8B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NC2MftSJjuQQ7kNvwHhl2UD&_nc_oc=AdrLEoEDDFNnOm9l5VfervSlKeG_wT-wl0KNL_kwOCWizea2v9HHPmiZwcevNKL0I6M&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=iL94y7TXQE1WEVmGiMNRnA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWb66Pw1nvAqA5WwUtl626TfVeK3iQmZ2cvtXWLDsxyFw&oe=6B28364B)](https://www.threads.com/@itszero)
 
 [itszero](https://www.threads.com/@itszero)
 
@@ -141,7 +142,7 @@ it just works™
 
 1
 
-[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Vz3KBrQpUzoQ7kNvwE6_EI1&_nc_oc=AdrkMYKTSC6-EGLM8gP8eLmNw3QxG--iQWfPIzwnD-6b8W8WpoyzJN5w7aKFuwT4jmA&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=TuDg-9OhfwsRO0bR4iOgaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUj2LXCVK9lLDN5L_ahnH5bGVcOdqLDkE1KbfeAFzQdBQ&oe=6B25E2D1)](https://www.threads.com/@ethanhuang13)
+[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Vz3KBrQpUzoQ7kNvwERfZE8&_nc_oc=Adozv5OyOEp0nar3DSH7sb9x66-770NBbqWs_cL26zhdbLt3UFWWhzZjxY7FkMEGCsg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=iL94y7TXQE1WEVmGiMNRnA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXhYdqjxyeBaR15RZxH-bqL4RrEgNtC6Lm2PFGnkp78SQ&oe=6B284D91)](https://www.threads.com/@ethanhuang13)
 
 [ethanhuang13](https://www.threads.com/@ethanhuang13)
 
@@ -151,5 +152,7 @@ it just works™
 
 Related threads
 
-[![Image 3: cs2pm_ghost’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/486616588_609315855434671_6411448859237287813_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GAwuAR2vgx5nKyoCAIUHbKbECvpYbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=rl0hIsB-cksQ7kNvwHnbrF9&_nc_oc=Adpt5w6NdffKyRA_NbW1i5zPEWGhK2OX2VV1tB8oV4lP9WoohIIix3QZM-0s5PkPRK0&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXJcuRkb6QVvNM8nKioNYFo8PTcF_GCwylbwg7mDZnTNA&oe=6B25E379)](https://www.threads.com/@cs2pm_ghost)
+[![Image 3: aiposthub’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/371158559_823109449283951_1962722963615106280_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GB9uHxZv_VUanewCAOjEx_4i-jwbbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=Cj1YQ_sp_FgQ7kNvwFy15Vx&_nc_oc=Adr0XOmWU1XxOv--uSESzUOQXCnRU_EtjTznySvk4lCMic8kSB8UKS-fBhTwfO4nXMg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWLJAEgLRQpNrvyE-BiPV-6ilM0TeWLLhnmrYy_ZjTrdQ&oe=6B28581F)](https://www.threads.com/@aiposthub)
+
+[a
 ```
