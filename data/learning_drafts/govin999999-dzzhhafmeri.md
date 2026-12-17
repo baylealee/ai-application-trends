@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：8. New England Patriots (7-6) 9. Houston T"
+title: "govin999999 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
-  - "GAS"
+  - "RAG"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-16T11:54:13+00:00"
+generated_at: "2026-12-17T06:25:50+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：8. New England Patriots (7-6) 9. Houston T
+# govin999999 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-8. New England Patriots (7-6) 9. Houston Texans (5-8) 10. Las Vegas Raiders (5-8)
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ generated_at: "2026-12-16T11:54:13+00:00"
 
 ## 使用工具
 
-GAS
+RAG
 
 ## 原始工作流拆解
 
@@ -61,6 +61,14 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Markdown Content:
+[![Image 1: demzdeliver’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/671
+- Title: Threads • Log in
+
 URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -68,21 +76,11 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown C
-- Title: Threads • Log in
-
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Co
-- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: AI
+- content_quality: `strong`
+- keyword_hits: AI、RAG
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -96,35 +94,55 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: rawstorymedia’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358176103_953642725929672_6641689362099487803_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGdVWRXI8us-VWMDADtEbiBJBSxcbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gtGpUIfMLZ0Q7kNvwH1xcE6&_nc_oc=AdrF0S4U43rh8hWMeds_4Gldgo03MoRkpWNFf0wEfjVskD10vh4AgFvXBk5rG8SxkSo&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWqlLawuPORaIAzbI4aIVQhqn_YaD1yqFiCSDBHceVkkg&oe=6B28533D)](https://www.threads.com/@rawstorymedia)
+[](https://www.threads.com/)
 
-FBI Director Kash Patel got a new nickname when Justice Department lawyers misspelled his name in a court filing, the latest in a flurry of DOJ misspellings in federal courts.
+[Home](https://www.threads.com/)
 
-[![Image 2: 'Holy hell': Embarrassing Kash Patel nickname born amid swarm of DOJ filing errors](https://scontent.cdninstagram.com/v/t51.82787-15/962775512_18006153207104648_4343363608513690511_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=NDA1MzA5MzU3MTk5MjkyODgzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=oGj8e-axMMUQ7kNvwGQn-z1&_nc_oc=AdrbYqNRbDo_-0sfjKjVdX1iDzCJ3VEDt0X7v8cSUYi6qS-fNWmXisA0CG12TN2FmHw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=jKtgR9cbJGNjNV-s4Wb1CQ&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXJQmrjHv0jCMb_Uus4lRol-HlobmGVt_OoPkMZiaXw2g&oe=6B283BBD)](https://www.threads.com/@rawstorymedia/post/Dg_eyEoDsJA/media)
+New thread
 
-39
+[Search](https://www.threads.com/search)
 
-2
+Messages
 
-3
+Activity
 
-2
+Profile
 
-[![Image 3: _melissamoon’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/902591820_18638202511020026_2087777909138552471_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GEx1zDX6z_uvWDdCAJd2HGTyRvkcbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=R-uzk2AoobAQ7kNvwFyzF4r&_nc_oc=AdqWsv6s2RDg1t3Cu-5Hwgb0WAqseE-3CcGjYVM5zIMLaVJFBiB1Mdo4n_7n-LjXIOE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=jKtgR9cbJGNjNV-s4Wb1CQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVKbNFNxU2YCVTYD95Nzv3wwsn2T3HySWVwAhSd9YYFWg&oe=6B28350A)](https://www.threads.com/@_melissamoon)
+Insights
 
-Is it acceptable to throw a book when you get to THAT chapter?
+[Log in](https://www.threads.com/login?show_choice_screen=false)
 
-I have beef with Pierce Brown actually.
+More
 
-How am I supposed to finish this book and read lightbringer? 😭💔
+[](https://www.threads.com/)
 
-My heart is currently in 1 million pieces.
+[](https://www.threads.com/)
 
-175
+[](https://www.threads.com/search)
 
-122
+# [Home](https://www.threads.com/?error=invalid_post)
 
-6
+[![Image 1: adamschefter’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/357832733_187865147331651_6878775976036134737_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GB0YVBVDVF-D3KoAAFHvHw1OUnZfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-nFbx77mtr0Q7kNvwFv0qEW&_nc_oc=AdogWYcyTEohxYVhqZn7OVCJGldltSeNSa9wx-eFDR0P-rqglbZeuIw9ydrYQGb-4K7PLN3iLz4oRxXtb3y73DAB&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVrtYbdcYsSvH-u3TMVcNb-NrioED-OJj6oO2SgqCMh9Q&oe=6B293BE2)](https://www.threads.com/@adamschefter)
 
-[![Image 4: brett_mercer_’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358025653_1478697986290683_6846533199257712960_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GLUJVxX78zM03kAFAEC5rJSrxQNfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=Kb_9a2Cdu7MQ7kNvwFQGxgU&_nc_oc=Adq7PD
+[adamschefter](https://www.threads.com/@adamschefter)
+
+[15h](https://www.threads.com/@adamschefter/post/DhA51Zknife)
+
+Carrie and Greg Penner— through their Penner Family Foundation—made a $15 million donation to Children’s Hospital Colorado to help advance pediatric mental health.
+
+Broncos owners continue to invest in Denver community.
+
+![Image 2](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/961618395_18454278766182617_6572249498446660445_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ig_cache_key=NDA1MzQ5NDAxMDc3ODM2NjMwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTE5NS5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=EXXSK5f4lRkQ7kNvwGFBUOG&_nc_oc=AdpTMxG0YC2TsH0guJeGM5cLJP5D5LrzNSETpYPADPSv5qw-aJFidF5wKvP9rMgkECkW4l5BrKB-M-tIaIG2mBn9&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-UyNwcuhu2Sapanm7CR0Bg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUMHJCE21JMEPottc2dtM1GFqecfBC6NUmBwlc2fck_aA&oe=6B2966A8)
+
+![Image 3](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/957936455_18454278775182617_1652949264637474661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ig_cache_key=NDA1MzQ5NDAwOTg4MDgwMDU5Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=fQdNl9uGCM4Q7kNvwEbtd0f&_nc_oc=AdpnwVeBNIw0aEEnkXLPibwvpyIsCKRyu60m-ssFN8OsiEJ2ex4xJcO7YqoxhImCKl2cVvvyv5tbfoQU2haZVSOi&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-UyNwcuhu2Sapanm7CR0Bg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWm1GiGdJYbPb6q6uTLYXv8k3sk8AMwINRORTHDLHGYdA&oe=6B294C00)
+
+545
+
+34
+
+13
+
+11
+
+[![Image 4: kenpopehat’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/362666661_299168849151195_1780028696463243582_n.jpg?stp=
 ```

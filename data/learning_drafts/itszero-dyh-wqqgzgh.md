@@ -14,7 +14,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0368
-generated_at: "2026-12-16T11:54:13+00:00"
+generated_at: "2026-12-17T06:25:50+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -67,18 +67,12 @@ reply_summary_status: `partial`
 
 - Title: 傑洛 Zero Cho (@itszero) on Threads
 
-URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
-
-Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
-- Title: 傑洛 Zero Cho (@itszero) on Threads
-
 URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.
+[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.
 - 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1.
 this fails, fix it 2. "
 " I need to run this, figure it out
@@ -126,9 +120,9 @@ More
 
 # [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
-648 views
+650 views
 
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NC2MftSJjuQQ7kNvwHhl2UD&_nc_oc=AdrLEoEDDFNnOm9l5VfervSlKeG_wT-wl0KNL_kwOCWizea2v9HHPmiZwcevNKL0I6M&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=iL94y7TXQE1WEVmGiMNRnA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWb66Pw1nvAqA5WwUtl626TfVeK3iQmZ2cvtXWLDsxyFw&oe=6B28364B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NC2MftSJjuQQ7kNvwElG70U&_nc_oc=AdqFf2Kf_VuiGSh0A82tUkyRQqCYQMFyvpWcO0mZGOsuLr3jxeJnv1OHfvc03zvHxJI&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=E90XA0vgHqw_0DrD__YTKw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXhFsKLmviMHyZwM3sd2EgW9CXnouj8q8qrKzJH7Bd7lw&oe=6B294F8B)](https://www.threads.com/@itszero)
 
 [itszero](https://www.threads.com/@itszero)
 
@@ -142,7 +136,7 @@ it just works™
 
 1
 
-[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Vz3KBrQpUzoQ7kNvwERfZE8&_nc_oc=Adozv5OyOEp0nar3DSH7sb9x66-770NBbqWs_cL26zhdbLt3UFWWhzZjxY7FkMEGCsg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=iL94y7TXQE1WEVmGiMNRnA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXhYdqjxyeBaR15RZxH-bqL4RrEgNtC6Lm2PFGnkp78SQ&oe=6B284D91)](https://www.threads.com/@ethanhuang13)
+[![Image 2: ethanhuang13’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mGF-QLTs_2oQ7kNvwFWXBgw&_nc_oc=AdruD5FQ9jfEEyVsO2sQh9BKYq30q7VlDu6qVgaAd6D9BEsc2CqUfZy0aQCjPrRjWLU&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=E90XA0vgHqw_0DrD__YTKw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVzADCFGfpgIg5gZoSrzwREr4y3RhyGLckooodF14rqQg&oe=6B2966D1)](https://www.threads.com/@ethanhuang13)
 
 [ethanhuang13](https://www.threads.com/@ethanhuang13)
 
@@ -152,7 +146,7 @@ it just works™
 
 Related threads
 
-[![Image 3: aiposthub’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/371158559_823109449283951_1962722963615106280_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GB9uHxZv_VUanewCAOjEx_4i-jwbbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=Cj1YQ_sp_FgQ7kNvwFy15Vx&_nc_oc=Adr0XOmWU1XxOv--uSESzUOQXCnRU_EtjTznySvk4lCMic8kSB8UKS-fBhTwfO4nXMg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWLJAEgLRQpNrvyE-BiPV-6ilM0TeWLLhnmrYy_ZjTrdQ&oe=6B28581F)](https://www.threads.com/@aiposthub)
+[![Image 3: aiposthub’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/371158559_823109449283951_1962722963615106280_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GB9uHxZv_VUanewCAOjEx_4i-jwbbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=mDbELE1XeR4Q7kNvwFnrBgB&_nc_oc=AdrgXKn7SHbRWtUF5tDBjsOmOy23mbAiJtNEakoj29rMlAQ6YRdETvKAkIXJzuVc5r4&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWPFE4KRd-ItRNpga1rUSUgGkqVGRqS9gw9Szfpyi5QdQ&oe=6B29391F)](https://www.threads.com/@aiposthub)
 
 [a
 ```
