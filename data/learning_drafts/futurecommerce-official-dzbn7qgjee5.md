@@ -8,11 +8,10 @@ category: "mcp"
 tools:
   - "Claude"
   - "MCP"
-  - "GAS"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0392
-generated_at: "2026-12-17T06:25:50+00:00"
+zh_ratio: 0.0335
+generated_at: "2026-12-18T05:47:58+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -29,7 +28,7 @@ generated_at: "2026-12-17T06:25:50+00:00"
 
 ## 使用工具
 
-Claude、MCP、GAS
+Claude、MCP
 
 ## 原始工作流拆解
 
@@ -63,28 +62,18 @@ reply_summary_status: `partial`
 
 - Title: 未來商務 (@futurecommerce_official) on Threads
 
-URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
+URL Source: http://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
+
+Final URL: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/sea
-- Title: 未來商務 (@futurecommerce_official) on Threads
-
-URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
-
-Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/6
+[![Image 1: futurecommerce_official
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、MCP、工具、整理
-- zh_ratio: `0.0392`
+- keyword_hits: AI、Claude、MCP、工具、整理、CLI
+- zh_ratio: `0.0335`
 - source_url: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 ## 原始抓取內容
@@ -92,9 +81,7 @@ Markdown Content:
 ```text
 Title: 未來商務 (@futurecommerce_official) on Threads
 
-URL Source: http://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
-
-Final URL: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
+URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -127,7 +114,7 @@ More
 
 139K views
 
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=3nT3pi4SvPEQ7kNvwG5gHPJ&_nc_oc=AdqkRZmaF4PXNzMQ8bdkWcZZvyosBGnULZejB1u0tlyzr-WuuHtAJBQNPJnzxjSynOs&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=O9ENkf9qRar8kYNuJzaHWQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVpUx2M106mUI3LVRzKbuH5dciDCW_p7wqC76QJcKkBPw&oe=6B294F68)](https://www.threads.com/@futurecommerce_official)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=q6hRgNHTNIsQ7kNvwE3C1pT&_nc_oc=AdollGuWCWXIFHl-LDI2jX7_-zumMzEQ5l2YX25GqqA5t1pGfwmYx-Amt3bwBe71POc&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=lRsxN9g44CMv7s9YwcasHg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXBeEIHQUpbnRSKet465-w4jJEizdjk7h0nOEVNO7MisA&oe=6B2AA0E8)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -151,7 +138,7 @@ Translate
 
 2.4K
 
-[![Image 2: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=3nT3pi4SvPEQ7kNvwG5gHPJ&_nc_oc=AdqkRZmaF4PXNzMQ8bdkWcZZvyosBGnULZejB1u0tlyzr-WuuHtAJBQNPJnzxjSynOs&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=O9ENkf9qRar8kYNuJzaHWQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVpUx2M106mUI3LVRzKbuH5dciDCW_p7wqC76QJcKkBPw&oe=6B294F68)](https://www.threads.com/@futurecommerce_official)
+[![Image 2: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=q6hRgNHTNIsQ7kNvwE3C1pT&_nc_oc=AdollGuWCWXIFHl-LDI2jX7_-zumMzEQ5l2YX25GqqA5t1pGfwmYx-Amt3bwBe71POc&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=lRsxN9g44CMv7s9YwcasHg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXBeEIHQUpbnRSKet465-w4jJEizdjk7h0nOEVNO7MisA&oe=6B2AA0E8)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -159,9 +146,9 @@ Translate
 
 ·Author
 
-三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUDEanJl9de8zolCOgVLhPwOSqhI1LMtmhXuVdtqDf3FDMK2ozqkwyK6Ya7nIhZONjkEbUdtyksxNbKYACI5Oa9OVYJGSST5Gb3h7Y6E-Owry1uY2b0)
+三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUAFfSPowJ98XsOn_bVYYt-Sfjs9sqLk2ymK9ujWYbtfBO94gtt-_JnlxwhiA3VzVltlO0f2K0YKa8pK3FvwKbjP6Oh7-qaqkE5pig_55WBMbveklDg)
 
 Translate
 
-[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkl
+[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkle Hub 實測，超過 5 萬筆政府資料直接問 AI｜未來商務](https://external-ord5-1.xx.fbcdn.net/emg1/v/
 ```

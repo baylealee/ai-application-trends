@@ -4,17 +4,13 @@ source_url: "https://www.threads.com/@itszero/post/DYH_wqQGzgH"
 source_author: "itszero"
 post_id: "DYH_wqQGzgH"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "Claude"
-  - "Claude Code"
-  - "RAG"
-  - "GAS"
   - "Codex"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0368
-generated_at: "2026-12-17T06:25:50+00:00"
+zh_ratio: 0.0027
+generated_at: "2026-12-18T05:47:58+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -31,15 +27,13 @@ generated_at: "2026-12-17T06:25:50+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、RAG、GAS、Codex
+Codex
 
 ## 原始工作流拆解
 
 1. 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1. <test name> this fails, fix it 2. "<command>" I need to run this, figure it out
-2. 查資料、更新表格、檢查來源、回報結果：這堂課從你已經會做的流程開始，帶你打造自己的 AI 工作助理。
-3. 這些步驟做久了，真的很想複製一個自己。
-4. 這堂課帶你用 Codex 把熟悉的操作整理成可重複執行的 AI 工作流程，從示範到檢查與回報一起實作👇
-5. 每天查資料、更新表格、整理紀錄，重複做到懷疑人生？
+2. What was missing for us was a platform that made all our devices more useful together. Now we have it. The agent is the platform of the future and it improves every device it touches.
+3. With Muse your first step is saying what you want to do, not finding the app or site that does it. That’s a very different kind of platform because it doesn’t need a new app store, just an agent that works with the tools people are already using.
 
 ## 可以直接複製的做法
 
@@ -67,21 +61,31 @@ reply_summary_status: `partial`
 
 - Title: 傑洛 Zero Cho (@itszero) on Threads
 
+URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
+
+Markdown Content:
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
+- Title: 傑洛 Zero Cho (@itszero) on Threads
+
 URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.
 - 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1.
 this fails, fix it 2. "
 " I need to run this, figure it out
+- Markdown Content:
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
+- Markdown Content:
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、RAG、Codex、工作流、流程、prompt、工具、整理、開源、CLI
-- zh_ratio: `0.0368`
+- keyword_hits: AI、Codex、Agent、agent、prompt
+- zh_ratio: `0.0027`
 - source_url: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 ## 原始抓取內容
@@ -120,9 +124,9 @@ More
 
 # [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
-650 views
+652 views
 
-[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NC2MftSJjuQQ7kNvwElG70U&_nc_oc=AdqFf2Kf_VuiGSh0A82tUkyRQqCYQMFyvpWcO0mZGOsuLr3jxeJnv1OHfvc03zvHxJI&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=E90XA0vgHqw_0DrD__YTKw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXhFsKLmviMHyZwM3sd2EgW9CXnouj8q8qrKzJH7Bd7lw&oe=6B294F8B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NC2MftSJjuQQ7kNvwFyRbzK&_nc_oc=Adrdl7-DYKaIcyo9TQmmxpX3Es0BIvAnyjbrbmK_Au4yQ3T4YqbXTxFewy_-V60nXXw&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ci5AarFCpptKX4H_yq2yaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUa5I9-28-jgx0sSk_Sk7sLzROFyjVV5VhCaB5FHmNcvQ&oe=6B2AA10B)](https://www.threads.com/@itszero)
 
 [itszero](https://www.threads.com/@itszero)
 
@@ -136,7 +140,7 @@ it just works™
 
 1
 
-[![Image 2: ethanhuang13’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mGF-QLTs_2oQ7kNvwFWXBgw&_nc_oc=AdruD5FQ9jfEEyVsO2sQh9BKYq30q7VlDu6qVgaAd6D9BEsc2CqUfZy0aQCjPrRjWLU&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=E90XA0vgHqw_0DrD__YTKw&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVzADCFGfpgIg5gZoSrzwREr4y3RhyGLckooodF14rqQg&oe=6B2966D1)](https://www.threads.com/@ethanhuang13)
+[![Image 2: ethanhuang13’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mGF-QLTs_2oQ7kNvwEutxLs&_nc_oc=AdrRHC5DUQ2fPLUZKtsl1qJPVMjeggs1Qy0dTjo_JA7ro2mNcO7J8IBr3vTh0n_PVr0&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ci5AarFCpptKX4H_yq2yaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU_tYs8FQRRd20Q82xfg0tWwfiUTEn1Khlo-pJOH6BuWA&oe=6B2A8011)](https://www.threads.com/@ethanhuang13)
 
 [ethanhuang13](https://www.threads.com/@ethanhuang13)
 
@@ -146,7 +150,5 @@ it just works™
 
 Related threads
 
-[![Image 3: aiposthub’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/371158559_823109449283951_1962722963615106280_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GB9uHxZv_VUanewCAOjEx_4i-jwbbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=mDbELE1XeR4Q7kNvwFnrBgB&_nc_oc=AdrgXKn7SHbRWtUF5tDBjsOmOy23mbAiJtNEakoj29rMlAQ6YRdETvKAkIXJzuVc5r4&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWPFE4KRd-ItRNpga1rUSUgGkqVGRqS9gw9Szfpyi5QdQ&oe=6B29391F)](https://www.threads.com/@aiposthub)
-
-[a
+[![Image 3: gwhitta’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/798688214_17983426110113438_1786298715556909097_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GNYDmy_eRiOt1OM-ACmQgbM3NcoYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=9xDaf8hG1c0Q7kNvwHj_92-&_nc_oc=AdrGkajTgaZ09TDpeouTCRuYqXXRVZFpn7lV02i3oOQXy_S17vZu6AVijF8c-jcS1Qs&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ci5AarFCpptKX4H_yq2yaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUjidd5cGSuvrdZ28-U4izmrJmxu3YG0Ke6hNddWe-L4A&oe=6B2AA35C)](https:/
 ```

@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0993
-generated_at: "2026-12-17T06:25:50+00:00"
+generated_at: "2026-12-18T05:47:58+00:00"
 ---
 
 # henry.wen 的 AI 工作流案例：Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競
@@ -64,7 +64,7 @@ URL Source: http://www.threads.com/@henry.wen/post/DYrzDyumRsq
 Final URL: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.c
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.c
 - URL Source: http://www.threads.com/@henry.wen/post/DYrzDyumRsq
 - Final URL: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
@@ -83,7 +83,7 @@ Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
 URL Source: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=Pmoj0XUPnD8Q7kNvwHO9ywf&_nc_oc=AdrKaRMVw3_bqB9rqYQSyhaIKZf3ARv9iIOAJGuLa-o0zaoyLUQ0N1v-rtrzG7hDdM0&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Wnx2v5BZ2FniI5cJSx2ctQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXtDV_JUQ60Gi-DGeXOackTSa9SH9zWfl3TYA-wiMRToA&oe=6B295405)](https://www.threads.com/@henry.wen)
+[![Image 1: henry.wen’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=TspI98pm7tIQ7kNvwEfkHqr&_nc_oc=AdokBZu_ce1aIGU84iOQk9fw4styluhD4Xs58OmgbAMFW82gZJQQaTBpNICubvXPG6M&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=4ikT3uJj5hpEILDM0-J0dg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU6ILFLwBSTyjt1lQMEeo8gKjQPFUJ-ppPlarPhKq1OQQ&oe=6B2AA585)](https://www.threads.com/@henry.wen)
 
 Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競爭對手分析，精準規劃漲粉攻略 2. 產出內容策略，一定搞定每月主題 3. 知識變現分析，盤點粉絲需求，給予變現建議
 

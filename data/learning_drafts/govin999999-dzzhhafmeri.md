@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：Title: Threads • Log in"
+title: "govin999999 的 AI 工作流案例：U.S. automakers: “Stop cheap Chinese cars."
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "RAG"
+  - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-17T06:25:50+00:00"
+generated_at: "2026-12-18T05:47:58+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Title: Threads • Log in
+# govin999999 的 AI 工作流案例：U.S. automakers: “Stop cheap Chinese cars.
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Title: Threads • Log in
+U.S. automakers: “Stop cheap Chinese cars. They’ll put us out of business.”
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Title: Threads • Log in
 
 ## 使用工具
 
-RAG
+Make
 
 ## 原始工作流拆解
 
@@ -65,22 +65,14 @@ URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Markdown Content:
-[![Image 1: demzdeliver’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/671
-- Title: Threads • Log in
-
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown C
+Markdown Co
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、RAG
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -122,27 +114,38 @@ More
 
 # [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: adamschefter’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/357832733_187865147331651_6878775976036134737_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GB0YVBVDVF-D3KoAAFHvHw1OUnZfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-nFbx77mtr0Q7kNvwFv0qEW&_nc_oc=AdogWYcyTEohxYVhqZn7OVCJGldltSeNSa9wx-eFDR0P-rqglbZeuIw9ydrYQGb-4K7PLN3iLz4oRxXtb3y73DAB&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVrtYbdcYsSvH-u3TMVcNb-NrioED-OJj6oO2SgqCMh9Q&oe=6B293BE2)](https://www.threads.com/@adamschefter)
+[![Image 1: ra1n1ng_stars’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/763740542_18133557106619821_3218024418043824257_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GH7BhS2ttdrFX2xAAIEICYwouKgsbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=aLfMuUriWXIQ7kNvwG2dOMT&_nc_oc=AdqZ7d9d0zivn3sNtbDeVKrRyZlUH4xnrAEapAXcZoLRQ2dh-X7cNri3erD0K5WLzBsDy7wyhNjxTyXLtIBLYMnK&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ExW5pmA3Gn-89xaxHg53bQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW2tIruPNsijYyY7qFk1OWyMQbGQZhHWSh53uy_o3oqew&oe=6B2AA514)](https://www.threads.com/@ra1n1ng_stars)
 
-[adamschefter](https://www.threads.com/@adamschefter)
+[ra1n1ng_stars](https://www.threads.com/@ra1n1ng_stars)
 
-[15h](https://www.threads.com/@adamschefter/post/DhA51Zknife)
+[![Image 2](https://scontent.xx.fbcdn.net/v/t1.6435-9/723790588_18394575646092688_7341028683432305344_n.png?_nc_cat=1&ccb=1-7&_nc_sid=b55947&_nc_ohc=NZ99vbpQRBoQ7kNvwEPqT0v&_nc_oc=Adpl-obdKXvfZFjT0YZoA0pNFAtye_EMJy5z0b3mXcyBQk8cbO8MmwfJGzKc1YQTiG6hODjZsBHG1NquEnISvUNl&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=ExW5pmA3Gn-89xaxHg53bQ&_nc_ss=7b389&oh=00_AQVn9_tzA5YsaEG2Ji4vmmZL2oOezy_7MrvGTvkeGGZ8Nw&oe=6B4C2DF2) Stray Kids STAY](https://www.threads.com/search?q=straykidsstay&serp_type=tags&tag_id=18424498144036000)
 
-Carrie and Greg Penner— through their Penner Family Foundation—made a $15 million donation to Children’s Hospital Colorado to help advance pediatric mental health.
+[16h](https://www.threads.com/@ra1n1ng_stars/post/DhDPZKLETDB)
 
-Broncos owners continue to invest in Denver community.
+Lee know sharing the dessert he made after irreplaceable came out feels again like when a cat can tell you are upset so starts bringing you random things hoping it will cheer you up 😭
 
-![Image 2](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/961618395_18454278766182617_6572249498446660445_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ig_cache_key=NDA1MzQ5NDAxMDc3ODM2NjMwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTE5NS5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=EXXSK5f4lRkQ7kNvwGFBUOG&_nc_oc=AdpTMxG0YC2TsH0guJeGM5cLJP5D5LrzNSETpYPADPSv5qw-aJFidF5wKvP9rMgkECkW4l5BrKB-M-tIaIG2mBn9&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-UyNwcuhu2Sapanm7CR0Bg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUMHJCE21JMEPottc2dtM1GFqecfBC6NUmBwlc2fck_aA&oe=6B2966A8)
+2K
 
-![Image 3](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/957936455_18454278775182617_1652949264637474661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ig_cache_key=NDA1MzQ5NDAwOTg4MDgwMDU5Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=fQdNl9uGCM4Q7kNvwEbtd0f&_nc_oc=AdpnwVeBNIw0aEEnkXLPibwvpyIsCKRyu60m-ssFN8OsiEJ2ex4xJcO7YqoxhImCKl2cVvvyv5tbfoQU2haZVSOi&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-UyNwcuhu2Sapanm7CR0Bg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWm1GiGdJYbPb6q6uTLYXv8k3sk8AMwINRORTHDLHGYdA&oe=6B294C00)
+17
 
-545
+93
 
-34
+47
 
-13
+[![Image 3: sera.beth’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/640136858_17943828150113572_4117264402146928191_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GJq2JyYkVcwO0b8-AD8mVNgodiM5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NzMuQzMifQ%3D%3D&_nc_ohc=tAFz8bbbUeIQ7kNvwEV9c_2&_nc_oc=AdrxAVo0oCt5gPvNKNJ5buSDMpLcvpnzd1x165A-C8NWxi06oZaPKvUPtkQuIcXYLQaCjLSVMuQOfQexk_Gj0W1o&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ExW5pmA3Gn-89xaxHg53bQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXT9QPln_UoQWXmr-UwGv7t-Qx2qanbNWC90fnQitwdfg&oe=6B2A8A84)](https://www.threads.com/@sera.beth)
 
-11
+[sera.beth](https://www.threads.com/@sera.beth)
 
-[![Image 4: kenpopehat’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/362666661_299168849151195_1780028696463243582_n.jpg?stp=
+[7h](https://www.threads.com/@sera.beth/post/DhEOl0rlloM)
+
+I just feel like pregnant women should not have to do anything but rest.
+
+4.4K
+
+77
+
+339
+
+43
+
 ```
