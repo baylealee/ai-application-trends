@@ -1,25 +1,25 @@
 ---
-title: "techtip_s 的 AI 工作流案例：We were imperfect people waging an honorab"
+title: "techtip_s 的 AI 工作流案例：If seeking justice for Nolan Wells annoys "
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "RAG"
+  - "Make"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-18T05:47:58+00:00"
+generated_at: "2026-12-19T05:38:14+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：We were imperfect people waging an honorab
+# techtip_s 的 AI 工作流案例：If seeking justice for Nolan Wells annoys 
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-We were imperfect people waging an honorable fight for this nation against autocracy and corruption with wit, skill, and courage, and I’ll always be proud of being a part of leadin
+If seeking justice for Nolan Wells annoys you, make no mistake:
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ We were imperfect people waging an honorable fight for this nation against autoc
 
 ## 使用工具
 
-RAG
+Make
 
 ## 原始工作流拆解
 
@@ -65,31 +65,27 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
-Markdown Content:
-[](https://www.threads.com/)
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www
-- [![Image 7](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958164586_17991084819105400_1652981464060610557_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDQzOTM1MDM5Mzc5NzA2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&ef
-- [![Image 8: ksubsara’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/358501283_312573814531645_974340109390578062_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GKNLXhU9Zi7DSBwBAI4BpM4qjYUNbkULAAAB15
+Markdown Con
 - Title: Threads • Log in
 
-URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown Con
-- [![Image 4: 5 charged in massive scheme to sell access to U.S. national security clearances](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/3489428384636646644?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_nbcnews-fp-1200-630%2Cf_auto%2Cq_
+Markdown Cont
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Markdown Content:
+Log in or sign up for Threads See what people are talking about and join the conversation.
+- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、RAG、CLI
+- content_quality: `medium`
+- keyword_hits: Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -98,58 +94,50 @@ Markdown Con
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: leonardfournette’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/378813503_2221725821349268_1704960827656834903_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GD88lBaUrV7apeQHAFcPcejWPKkXbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=YJnzWDEbCdEQ7kNvwFcDUPx&_nc_oc=AdqPQYZOXdhSvhWIW7PHxPBzbc4GouRiqDwm1A6LkT6FhjZKIJfl24s6MmIZym7tBlw&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUqTT4OFQg_98lkm-dK1LgysETS1bqRfktfVRcVbReBDA&oe=6B2A86D8)](https://www.threads.com/@leonardfournette)
+[![Image 1: ortinel_g’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/274503191_371778741084902_7706296735369935321_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBeWXBDmIsx7IVIBANk5ehUNRPJqbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=greWpKwviJ4Q7kNvwGuBfBT&_nc_oc=AdqDKnUdmwPjoy6PTG9EIFaQTJYeheClm8tcrJtDtDZUlGOYiSPc--ecF3Hgp6NtW3k&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUu6THYgUzeGY3AdaJaG3lY-zmBmUzIbE8DITVtoO3eLg&oe=6B2BEDB8)](https://www.threads.com/@ortinel_g)
 
-Tonight TNF game is a sleeper fam.
+Dear Americans,
 
-70
+If seeking justice for Nolan Wells annoys you, make no mistake:
 
-9
+You are racist.
 
-3
+Full stop.
 
-1
+3.9K
 
-[![Image 2: therickwilson’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/590427499_17932698039116860_4432233041783017432_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GGs1MSM8ZHygsbU-ANjPOfF3dII9bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MDAuQzMifQ%3D%3D&_nc_ohc=MA8_uBfyBQMQ7kNvwH672pw&_nc_oc=Ado0rXUG7F2X4lGpM00LdklGV2FOaqIDFgmmuxpggTNV8PMslQ2ABLgwbj0WE2-WD3o&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=SODlRQoybyRRSoUt8g9yAQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUSWMjMBAgBpHCTzGnWlgsX2CHst2wCY_fuekZWjgLq5w&oe=6B2A80F5)](https://www.threads.com/@therickwilson)
+260
 
-Today is the 7th anniversary of the founding of the Lincoln Project.
+366
 
-I’m proud of the work we’ve done, of the team we built, and proud of the fight we waged for something more than a party or a candidate.
+23
 
-We were imperfect people waging an honorable fight for this nation against autocracy and corruption with wit, skill, and courage, and I’ll always be proud of being a part of leading it.
+[![Image 2: proofofrandi’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/929765338_17970305757207780_5322255712957779990_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GNoXazfk3Cnb5dc-ABZQpFZfc9xJbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HHh4MPiSsHQQ7kNvwH9SwkG&_nc_oc=AdqOJ2ceNsgP6QejUIHKUdlYI13jWZPRuqhmLvLVxOJ15VOVUS0b3C0QCS8NRvmv5c4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=FJiK-FFz9BFOfD0wtxFCQg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUOcXwqLEs0mnE6mRgB49BwAc9ti0erh9G0djgXeeNIJA&oe=6B2BDD2E)](https://www.threads.com/@proofofrandi)
 
-Soon, the fight will be in the Aftermath of Trump.
-
-Once more unto the breach, dear friends, once more…
-
-3.1K
+That awkward moment when you think about applying to grad school, so you check your undergrad gpa to find a 4.0 major (history) GPA, 3.7 for the last 75 credit hours, but a 2.9 cumulative because you thought being a business major would be fun your first two years 😂
 
 124
 
-114
+31
 
-3
+[![Image 3: silvasoles’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/730153089_18120351832629993_8636450129227142108_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GIFAhSvpYjAuXWBAANzT9Xii1dp3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=VWmlWPQtyYcQ7kNvwFYwqfD&_nc_oc=AdoG74UkBq7Bq9QP8GRmitxbC0nbxZR3yf6j-hKQybO9m1dRt-sLpxjfigFKiBXCUds&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=FJiK-FFz9BFOfD0wtxFCQg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUN8eSdYtDxQV-2T_qDmclXQtdx3cwSA70va0UKx14FGA&oe=6B2BFB11)](https://www.threads.com/@silvasoles)
 
-[![Image 3: bulwarkonline’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/753647241_18214638313339709_3961450644189966615_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIm_6yw9_2D2HbZAABdxL0pf5vk2bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MDAuQzMifQ%3D%3D&_nc_ohc=iieErYUKW9YQ7kNvwGh37ls&_nc_oc=Adrrq3unIAytg5n6ZqmaeIzF3HMB5qMJQXBq4mOLBaJRfWZJBoMIxQ-CFYyx7OALGGA&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=SODlRQoybyRRSoUt8g9yAQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW_C9lCPmkOAeTve0F_S0OzG__OHyctLNnQl3PZyFJR5g&oe=6B2A9612)](https://www.threads.com/@bulwarkonline)
+My 15 year old self would be so proud man…. He wouldn’t even believe this if he could see it 🥹🥹🥹
 
-Gallego: "How long have you known that Alice Huang was compromised?"
+That’s who I do it for 😇
 
-Lutnick: "I don't know if Alice Huang was compromised. I think she's a diverter and she should be indicted."
+1K
 
-Gallego: "That's the same thing."
+77
 
-594
+46
 
-8
+5
 
-38
-
-6
-
-[![Image 4: jserwylo’s profile picture](https://scontent.cdninstagram.com
+[![Image 4: master_tesfatsion’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/555529319_17930525106100742_8534248722856152280_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GGe0HCEG2pWzt7M-ANgMrD7-vW92bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_
 ```

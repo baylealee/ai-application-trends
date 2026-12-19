@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：U.S. automakers: “Stop cheap Chinese cars."
+title: "govin999999 的 AI 工作流案例：Someone hacked my debit card in the Las Ve"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-18T05:47:58+00:00"
+generated_at: "2026-12-19T05:38:14+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：U.S. automakers: “Stop cheap Chinese cars.
+# govin999999 的 AI 工作流案例：Someone hacked my debit card in the Las Ve
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-U.S. automakers: “Stop cheap Chinese cars. They’ll put us out of business.”
+Someone hacked my debit card in the Las Vegas airport without me ever getting it out. How do criminals even do that?
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ U.S. automakers: “Stop cheap Chinese cars. They’ll put us out of business.�
 
 ## 使用工具
 
-Make
+GAS
 
 ## 原始工作流拆解
 
@@ -61,6 +61,15 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown C
+- Title: Threads • Log in
+
 URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -68,11 +77,15 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Co
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Markdown Content:
+Log in or sign up for Threads See what people are talking about and join the conversation.
+- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Make
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -86,66 +99,47 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
+[![Image 1: richeisen’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358003732_986300932788580_8248635256031246999_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBS0VhVkkb0UCYEDAJd6ge0PCnlybkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JIku7FxCsMwQ7kNvwEW0IL5&_nc_oc=Adp-1dg0bEiz9-0E4qtEstNVftZaQ7egpuWYp5beFEdj_HUofWRx0SKZBc3ujdyP390&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVj72AY5tgVjjElVBEsXqDdjCLVKchKxyxIuiAkVMPs6g&oe=6B2BF25B)](https://www.threads.com/@richeisen)
 
-[Home](https://www.threads.com/)
+[richeisen](https://www.threads.com/@richeisen)
 
-New thread
+[4h](https://www.threads.com/@richeisen/post/DhHI6sFFQt1)
 
-[Search](https://www.threads.com/search)
+Wild start to the CFP to say the very least.
 
-Messages
+217
 
-Activity
+8
 
-Profile
+1
 
-Insights
+1
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+[![Image 2: annasadventurouslife’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/506002123_18510170824038823_8921667901609677632_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GMv6KB6n2bL85sJBAEATc-_vIdB7bvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=pDvgk3GAyj4Q7kNvwGXBdZF&_nc_oc=AdqInP0wICVLwkzJNnlcEmF6zWGK7VHEFuidfAyRF6l1tRq9PgxkFFNip6ka34mN2N0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=552YYOmNmMl8YwX9QDXxjQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWPr10U71O431jiPGewtkEgEdA6KRnTHyNqen5OoTEFjw&oe=6B2BE251)](https://www.threads.com/@annasadventurouslife)
 
-More
+[annasadventurouslife](https://www.threads.com/@annasadventurouslife)
 
-[](https://www.threads.com/)
+[17h](https://www.threads.com/@annasadventurouslife/post/DhFrg72Jc07)
 
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Home](https://www.threads.com/?error=invalid_post)
-
-[![Image 1: ra1n1ng_stars’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/763740542_18133557106619821_3218024418043824257_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GH7BhS2ttdrFX2xAAIEICYwouKgsbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=aLfMuUriWXIQ7kNvwG2dOMT&_nc_oc=AdqZ7d9d0zivn3sNtbDeVKrRyZlUH4xnrAEapAXcZoLRQ2dh-X7cNri3erD0K5WLzBsDy7wyhNjxTyXLtIBLYMnK&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ExW5pmA3Gn-89xaxHg53bQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW2tIruPNsijYyY7qFk1OWyMQbGQZhHWSh53uy_o3oqew&oe=6B2AA514)](https://www.threads.com/@ra1n1ng_stars)
-
-[ra1n1ng_stars](https://www.threads.com/@ra1n1ng_stars)
-
-[![Image 2](https://scontent.xx.fbcdn.net/v/t1.6435-9/723790588_18394575646092688_7341028683432305344_n.png?_nc_cat=1&ccb=1-7&_nc_sid=b55947&_nc_ohc=NZ99vbpQRBoQ7kNvwEPqT0v&_nc_oc=Adpl-obdKXvfZFjT0YZoA0pNFAtye_EMJy5z0b3mXcyBQk8cbO8MmwfJGzKc1YQTiG6hODjZsBHG1NquEnISvUNl&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=ExW5pmA3Gn-89xaxHg53bQ&_nc_ss=7b389&oh=00_AQVn9_tzA5YsaEG2Ji4vmmZL2oOezy_7MrvGTvkeGGZ8Nw&oe=6B4C2DF2) Stray Kids STAY](https://www.threads.com/search?q=straykidsstay&serp_type=tags&tag_id=18424498144036000)
-
-[16h](https://www.threads.com/@ra1n1ng_stars/post/DhDPZKLETDB)
-
-Lee know sharing the dessert he made after irreplaceable came out feels again like when a cat can tell you are upset so starts bringing you random things hoping it will cheer you up 😭
-
-2K
+Someone hacked my debit card in the Las Vegas airport without me ever getting it out. How do criminals even do that?!
 
 17
 
-93
+7
 
-47
+[![Image 3: karenlee_______’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/475430543_3816246448690649_6399970144922365924_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GI9_VhzZFfMd244NAOTvMzXwQtFYbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=v7bFT29g6u8Q7kNvwG1ZqXQ&_nc_oc=AdrL9SKftsSx07GfWP8XCJGLTnpK1gTimH_CsIu8IcCOYYaEalzeQHibTcnqtPB2yuo&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVXOKZidSHG-kFvQcY1MYlFDoqLXEpuaTVHJDla8phcuQ&oe=6B2BE1C2)](https://www.threads.com/@karenlee_______)
 
-[![Image 3: sera.beth’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/640136858_17943828150113572_4117264402146928191_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GJq2JyYkVcwO0b8-AD8mVNgodiM5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NzMuQzMifQ%3D%3D&_nc_ohc=tAFz8bbbUeIQ7kNvwEV9c_2&_nc_oc=AdrxAVo0oCt5gPvNKNJ5buSDMpLcvpnzd1x165A-C8NWxi06oZaPKvUPtkQuIcXYLQaCjLSVMuQOfQexk_Gj0W1o&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ExW5pmA3Gn-89xaxHg53bQ&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXT9QPln_UoQWXmr-UwGv7t-Qx2qanbNWC90fnQitwdfg&oe=6B2A8A84)](https://www.threads.com/@sera.beth)
+[karenlee_______](https://www.threads.com/@karenlee_______)
 
-[sera.beth](https://www.threads.com/@sera.beth)
+[20h](https://www.threads.com/@karenlee_______/post/DhFY6Qxmxli)
 
-[7h](https://www.threads.com/@sera.beth/post/DhEOl0rlloM)
+After midnight, Uber should pick you up directly from arrivals at LAX.
 
-I just feel like pregnant women should not have to do anything but rest.
+311
 
-4.4K
+8
 
-77
+3
 
-339
-
-43
-
+[![Image 4: kandace_koated’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/470971337_1564963487464588_4556582442236060208_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GMlzEhyMvMF0U48FADAiQ_OWOzw-bkULAAAB1501500j-ccb7-
 ```

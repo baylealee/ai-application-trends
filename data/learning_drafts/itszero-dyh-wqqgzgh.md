@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0027
-generated_at: "2026-12-18T05:47:58+00:00"
+generated_at: "2026-12-19T05:38:14+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -32,8 +32,6 @@ Codex
 ## 原始工作流拆解
 
 1. 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1. <test name> this fails, fix it 2. "<command>" I need to run this, figure it out
-2. What was missing for us was a platform that made all our devices more useful together. Now we have it. The agent is the platform of the future and it improves every device it touches.
-3. With Muse your first step is saying what you want to do, not finding the app or site that does it. That’s a very different kind of platform because it doesn’t need a new app store, just an agent that works with the tools people are already using.
 
 ## 可以直接複製的做法
 
@@ -64,7 +62,7 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
 - Title: 傑洛 Zero Cho (@itszero) on Threads
 
 URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
@@ -72,19 +70,19 @@ URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.
 - 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1.
 this fails, fix it 2. "
 " I need to run this, figure it out
 - Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
 - Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Codex、Agent、agent、prompt
+- keyword_hits: AI、Codex、prompt、CLI
 - zh_ratio: `0.0027`
 - source_url: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
@@ -98,35 +96,13 @@ URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 Markdown Content:
 [](https://www.threads.com/)
 
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
 [](https://www.threads.com/)
 
 [](https://www.threads.com/search)
 
-# [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
+# [Thread 654 views](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
-652 views
-
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NC2MftSJjuQQ7kNvwFyRbzK&_nc_oc=Adrdl7-DYKaIcyo9TQmmxpX3Es0BIvAnyjbrbmK_Au4yQ3T4YqbXTxFewy_-V60nXXw&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ci5AarFCpptKX4H_yq2yaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUa5I9-28-jgx0sSk_Sk7sLzROFyjVV5VhCaB5FHmNcvQ&oe=6B2AA10B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=sBC70otv0TcQ7kNvwHotbfi&_nc_oc=AdotE7hZlwVXTpu-DXWhzDFe8tWP14y-7krUo693SH6DlsU8rYuxzlmmktW3-_467HI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5ah-MftBaDTFQsQnnNH95A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWLzk7fQBd5tIXuwaQuGN1ZQI1t5awF47jIXCd02WQVwA&oe=6B2BF28B)](https://www.threads.com/@itszero)
 
 [itszero](https://www.threads.com/@itszero)
 
@@ -140,7 +116,7 @@ it just works™
 
 1
 
-[![Image 2: ethanhuang13’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mGF-QLTs_2oQ7kNvwEutxLs&_nc_oc=AdrRHC5DUQ2fPLUZKtsl1qJPVMjeggs1Qy0dTjo_JA7ro2mNcO7J8IBr3vTh0n_PVr0&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ci5AarFCpptKX4H_yq2yaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU_tYs8FQRRd20Q82xfg0tWwfiUTEn1Khlo-pJOH6BuWA&oe=6B2A8011)](https://www.threads.com/@ethanhuang13)
+[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mGF-QLTs_2oQ7kNvwH_ZwFJ&_nc_oc=AdodUDP57leC2PPiRNAZBWZ3oVSR01a8xQqvb9-ZsyVywLaXhO4-cLuISsaba0b_7WM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5ah-MftBaDTFQsQnnNH95A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUTNPLDz_SxEtnsY_AR7d9KwTf9anWaH3KyYLgM6Z5sMg&oe=6B2BD191)](https://www.threads.com/@ethanhuang13)
 
 [ethanhuang13](https://www.threads.com/@ethanhuang13)
 
@@ -150,5 +126,11 @@ it just works™
 
 Related threads
 
-[![Image 3: gwhitta’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/798688214_17983426110113438_1786298715556909097_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GNYDmy_eRiOt1OM-ACmQgbM3NcoYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=9xDaf8hG1c0Q7kNvwHj_92-&_nc_oc=AdrGkajTgaZ09TDpeouTCRuYqXXRVZFpn7lV02i3oOQXy_S17vZu6AVijF8c-jcS1Qs&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ci5AarFCpptKX4H_yq2yaA&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUjidd5cGSuvrdZ28-U4izmrJmxu3YG0Ke6hNddWe-L4A&oe=6B2AA35C)](https:/
+[![Image 3: thejustinwelsh’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/891208777_18648767119025266_3115758591528847986_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GEnEHjVy5KBz9EBCAHLK8lXuZT0rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NTkuQzMifQ%3D%3D&_nc_ohc=NZMyAZ-E-5oQ7kNvwGpmMpS&_nc_oc=AdrstQx8fZbz1jHlS_TB_TwdIWhg_j5O9tLtrfxb3TPDzPK95BgGchmVHh4CBpIetC8&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5ah-MftBaDTFQsQnnNH95A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX5QiqxVVF1Pd3FO5gdHMzKdJaMwlQ27DX_GJUMu4C-HA&oe=6B2BE68F)](https://www.threads.com/@thejustinwelsh)
+
+[thejustinwelsh](https://www.threads.com/@thejustinwelsh)
+
+[14h](https://www.threads.com/@thejustinwelsh/post/DhGErSkkWdh)
+
+A very underrated way to spend money is to pay for the friend who can't afford to co
 ```
