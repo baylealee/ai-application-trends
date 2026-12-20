@@ -1,25 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：Someone hacked my debit card in the Las Ve"
+title: "govin999999 的 AI 工作流案例：But watching it now, I can’t help thinking"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
-  - "GAS"
+  - "Make"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-19T05:38:14+00:00"
+generated_at: "2026-12-20T05:32:32+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Someone hacked my debit card in the Las Ve
+# govin999999 的 AI 工作流案例：But watching it now, I can’t help thinking
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Someone hacked my debit card in the Las Vegas airport without me ever getting it out. How do criminals even do that?
+But watching it now, I can’t help thinking that somewhere out there, maybe even right here, there’s someone fangirling over Connor who might one day make a name for themselves in t
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Someone hacked my debit card in the Las Vegas airport without me ever getting it
 
 ## 使用工具
 
-GAS
+Make
 
 ## 原始工作流拆解
 
@@ -78,14 +78,11 @@ Warning: This page maybe requiring CAPTCHA, please make sure you are authorized 
 
 Markdown Co
 - Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-- Markdown Content:
-Log in or sign up for Threads See what people are talking about and join the conversation.
-- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: AI
+- content_quality: `strong`
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -99,47 +96,53 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: richeisen’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358003732_986300932788580_8248635256031246999_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBS0VhVkkb0UCYEDAJd6ge0PCnlybkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JIku7FxCsMwQ7kNvwEW0IL5&_nc_oc=Adp-1dg0bEiz9-0E4qtEstNVftZaQ7egpuWYp5beFEdj_HUofWRx0SKZBc3ujdyP390&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVj72AY5tgVjjElVBEsXqDdjCLVKchKxyxIuiAkVMPs6g&oe=6B2BF25B)](https://www.threads.com/@richeisen)
+[](https://www.threads.com/)
 
-[richeisen](https://www.threads.com/@richeisen)
+[Home](https://www.threads.com/)
 
-[4h](https://www.threads.com/@richeisen/post/DhHI6sFFQt1)
+New thread
 
-Wild start to the CFP to say the very least.
+[Search](https://www.threads.com/search)
 
-217
+Messages
 
-8
+Activity
 
-1
+Profile
 
-1
+Insights
 
-[![Image 2: annasadventurouslife’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/506002123_18510170824038823_8921667901609677632_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GMv6KB6n2bL85sJBAEATc-_vIdB7bvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=pDvgk3GAyj4Q7kNvwGXBdZF&_nc_oc=AdqInP0wICVLwkzJNnlcEmF6zWGK7VHEFuidfAyRF6l1tRq9PgxkFFNip6ka34mN2N0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=552YYOmNmMl8YwX9QDXxjQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWPr10U71O431jiPGewtkEgEdA6KRnTHyNqen5OoTEFjw&oe=6B2BE251)](https://www.threads.com/@annasadventurouslife)
+[Log in](https://www.threads.com/login?show_choice_screen=false)
 
-[annasadventurouslife](https://www.threads.com/@annasadventurouslife)
+More
 
-[17h](https://www.threads.com/@annasadventurouslife/post/DhFrg72Jc07)
+[](https://www.threads.com/)
 
-Someone hacked my debit card in the Las Vegas airport without me ever getting it out. How do criminals even do that?!
+[](https://www.threads.com/)
 
-17
+[](https://www.threads.com/search)
 
-7
+# [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 3: karenlee_______’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/475430543_3816246448690649_6399970144922365924_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GI9_VhzZFfMd244NAOTvMzXwQtFYbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=v7bFT29g6u8Q7kNvwG1ZqXQ&_nc_oc=AdrL9SKftsSx07GfWP8XCJGLTnpK1gTimH_CsIu8IcCOYYaEalzeQHibTcnqtPB2yuo&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVXOKZidSHG-kFvQcY1MYlFDoqLXEpuaTVHJDla8phcuQ&oe=6B2BE1C2)](https://www.threads.com/@karenlee_______)
+[![Image 1: chrisleephd’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/451436399_791531706133380_4124336652978639276_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GG9f6BqEKyzW5M8CAKxR6o5Vljw5bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=uDBXUX2HVI8Q7kNvwFnVhBp&_nc_oc=AdqSAWD_kkM7g288JSDYD8zcUf2vz1TMeIvjpRH90i3WJ7ztcAqMSgp2sq7RYE4hEezeFTTntAAXS3fWSLvGQ5Ga&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWoaCVIyhMOVVbNOXKYSJEdbRe19knDdU14HONL3qDvYQ&oe=6B2D4C2C)](https://www.threads.com/@chrisleephd)
 
-[karenlee_______](https://www.threads.com/@karenlee_______)
+[chrisleephd](https://www.threads.com/@chrisleephd)
 
-[20h](https://www.threads.com/@karenlee_______/post/DhFY6Qxmxli)
+[![Image 2](https://scontent.xx.fbcdn.net/v/t1.6435-9/721665976_18476736100098035_7866033814518762855_n.png?_nc_cat=1&ccb=1-7&_nc_sid=b55947&_nc_ohc=IC5mr86DE_QQ7kNvwF2uGRu&_nc_oc=AdpfFu3aq9dIyi__yZDmWYfCmCs-xA0L5fiqTYyR7u0tiOnJ8qbtJhN7AcH-jVu84b6nRGld-9TFIppdRUztPYvr&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=7IC2r1ClrmRR4K2JWr1ddw&_nc_ss=7b389&oh=00_AQVuLB9qwRBmnVV3xW32hMxewRmNx57T06ocTHgCI3CeTA&oe=6B4EE487) CFB Threads](https://www.threads.com/search?q=cfbthreads&serp_type=tags&tag_id=18401009929013813)
 
-After midnight, Uber should pick you up directly from arrivals at LAX.
+[10h](https://www.threads.com/@chrisleephd/post/DhJDNANm76v)
 
-311
+This is the first time *ever* that a Big 10 team has played *at* Tennessee? How is that even possible?
 
-8
+27
 
-3
+27
 
-[![Image 4: kandace_koated’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/470971337_1564963487464588_4556582442236060208_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GMlzEhyMvMF0U48FADAiQ_OWOzw-bkULAAAB1501500j-ccb7-
+[![Image 3: pendletondesigns2018’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/670871417_18087330566019022_8312277490116424380_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GHmv-CfOl1LRVEJAALxy3UBWJFtzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=MYcFaL3zVwAQ7kNvwEAqxxU&_nc_oc=Adp5F_iNygVNw73hQ2F6YkvylP4YH_c7U_gd3O8VBLY13r-CCiRIEmivJIVCIR6UKTdtSZJY2u0d6ysKcSZirYy4&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=7IC2r1ClrmRR4K2JWr1ddw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUT_JolD6hsRQ1BkOKmqJMsM76Psg1icR3o3fquDhxNEQ&oe=6B2D5153)](https://www.threads.com/@pendletondesigns2018)
+
+[pendletondesigns2018](https://www.threads.com/@pendletondesigns2018)
+
+[13h](https://www.threads.com/@pendletondesigns2018/post/DhIu1LknkLf)
+
+Watched Table for Five again today on CNN- and like Kara Swisher’s doing it a couple of weeks ago - it was really good! Who was the gal that was
 ```

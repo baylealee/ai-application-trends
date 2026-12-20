@@ -6,11 +6,12 @@ post_id: "DYH_wqQGzgH"
 language: "unknown"
 category: "coding"
 tools:
+  - "GPT"
   - "Codex"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0027
-generated_at: "2026-12-19T05:38:14+00:00"
+zh_ratio: 0.0018
+generated_at: "2026-12-20T05:32:32+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -27,7 +28,7 @@ generated_at: "2026-12-19T05:38:14+00:00"
 
 ## 使用工具
 
-Codex
+GPT、Codex
 
 ## 原始工作流拆解
 
@@ -62,28 +63,36 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_78682652871282
 - Title: 傑洛 Zero Cho (@itszero) on Threads
 
-URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
-
-Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
+URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.
+[](https://www.threads.com/)
+
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/search)
+
+Messages
+
+Activity
+
 - 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1.
 this fails, fix it 2. "
 " I need to run this, figure it out
 - Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
-- Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-A
+- [![Image 3: theroycemorgan’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/939514121_18665917456044118_1553227753401694799_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GAnZ-zdW0F_TjVBCAE86yZBpLI4V
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Codex、prompt、CLI
-- zh_ratio: `0.0027`
+- keyword_hits: AI、GPT、Codex、prompt
+- zh_ratio: `0.0018`
 - source_url: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 ## 原始抓取內容
@@ -91,18 +100,42 @@ this fails, fix it 2. "
 ```text
 Title: 傑洛 Zero Cho (@itszero) on Threads
 
-URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
+URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
+
+Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
+[](https://www.threads.com/)
+
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/search)
+
+Messages
+
+Activity
+
+Profile
+
+Insights
+
+[Log in](https://www.threads.com/login?show_choice_screen=false)
+
+More
+
 [](https://www.threads.com/)
 
 [](https://www.threads.com/)
 
 [](https://www.threads.com/search)
 
-# [Thread 654 views](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
+# [Thread](https://www.threads.com/@itszero/post/DYH_wqQGzgH)
 
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=sBC70otv0TcQ7kNvwHotbfi&_nc_oc=AdotE7hZlwVXTpu-DXWhzDFe8tWP14y-7krUo693SH6DlsU8rYuxzlmmktW3-_467HI&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5ah-MftBaDTFQsQnnNH95A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWLzk7fQBd5tIXuwaQuGN1ZQI1t5awF47jIXCd02WQVwA&oe=6B2BF28B)](https://www.threads.com/@itszero)
+655 views
+
+[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=sBC70otv0TcQ7kNvwFfkZAu&_nc_oc=Adr2Bk9H36oH9y8bM4hbMOFNOr1oRqY6kWQADQMWNxgjWK6FihhkwolTAS_F-j3V-FLWVFv38zjFChjNSUxvV0m3&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=y6M8CC-Rtr9qffYZnhMuGw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQU-lwXaebgTMI6mKwhzUWVJt6KkJIi4xplf2JCAs9SSQQ&oe=6B2D440B)](https://www.threads.com/@itszero)
 
 [itszero](https://www.threads.com/@itszero)
 
@@ -116,7 +149,7 @@ it just works™
 
 1
 
-[![Image 2: ethanhuang13’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mGF-QLTs_2oQ7kNvwH_ZwFJ&_nc_oc=AdodUDP57leC2PPiRNAZBWZ3oVSR01a8xQqvb9-ZsyVywLaXhO4-cLuISsaba0b_7WM&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5ah-MftBaDTFQsQnnNH95A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUTNPLDz_SxEtnsY_AR7d9KwTf9anWaH3KyYLgM6Z5sMg&oe=6B2BD191)](https://www.threads.com/@ethanhuang13)
+[![Image 2: ethanhuang13’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/735286913_17973562635112799_451343123367212440_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GIGW0ytf0TYo3No-AJg1HuwtfkMGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RmgXQwkdGLwQ7kNvwHwPsXQ&_nc_oc=AdpiNW_gxOZF8EXe7rOLhK2buVXjOIqqJtF_IPuxc8HdXSUjl4Zac181he0OGLBxcwP-PCwDJ_EUrEQmOqlZVkmv&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=y6M8CC-Rtr9qffYZnhMuGw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXCiDCnS0iBD66ZJCJLAwnbhv5M5TD_odPziWOHLajLJA&oe=6B2D2311)](https://www.threads.com/@ethanhuang13)
 
 [ethanhuang13](https://www.threads.com/@ethanhuang13)
 
@@ -126,11 +159,5 @@ it just works™
 
 Related threads
 
-[![Image 3: thejustinwelsh’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/891208777_18648767119025266_3115758591528847986_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GEnEHjVy5KBz9EBCAHLK8lXuZT0rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NTkuQzMifQ%3D%3D&_nc_ohc=NZMyAZ-E-5oQ7kNvwGpmMpS&_nc_oc=AdrstQx8fZbz1jHlS_TB_TwdIWhg_j5O9tLtrfxb3TPDzPK95BgGchmVHh4CBpIetC8&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5ah-MftBaDTFQsQnnNH95A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX5QiqxVVF1Pd3FO5gdHMzKdJaMwlQ27DX_GJUMu4C-HA&oe=6B2BE68F)](https://www.threads.com/@thejustinwelsh)
-
-[thejustinwelsh](https://www.threads.com/@thejustinwelsh)
-
-[14h](https://www.threads.com/@thejustinwelsh/post/DhGErSkkWdh)
-
-A very underrated way to spend money is to pay for the friend who can't afford to co
+[![Image 3: covie_93’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/358528981_1229914251044716_441780462984622923_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GNW3XhVspwm6mV4EAEvz54z9hCEGbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MDAuQzMifQ%3D%3D&_nc_ohc=5LIM3maTtxEQ7kNvwERdbwN&_nc_oc=AdptP6jRZ0OQ2KOR70t2VIcmXnbMdsRhEBxmVvZmVZ7thJKntzF-y_Ve-D6Nj7tKXSiDrAdboC3L8fZocJkxrQzw&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=
 ```

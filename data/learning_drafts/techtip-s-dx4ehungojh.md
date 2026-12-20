@@ -1,25 +1,27 @@
 ---
-title: "techtip_s 的 AI 工作流案例：If seeking justice for Nolan Wells annoys "
+title: "techtip_s 的 AI 工作流案例：q=lasvegas&serp_type=tags&tag_id=184018784"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
+  - "RAG"
   - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-19T05:38:14+00:00"
+generated_at: "2026-12-20T05:32:32+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：If seeking justice for Nolan Wells annoys 
+# techtip_s 的 AI 工作流案例：q=lasvegas&serp_type=tags&tag_id=184018784
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-If seeking justice for Nolan Wells annoys you, make no mistake:
+q=lasvegas&serp_type=tags&tag_id=18401878417047050)
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +29,7 @@ If seeking justice for Nolan Wells annoys you, make no mistake:
 
 ## 使用工具
 
-Make
+RAG、Make、GAS
 
 ## 原始工作流拆解
 
@@ -77,15 +79,11 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Cont
-- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-- Markdown Content:
-Log in or sign up for Threads See what people are talking about and join the conversation.
-- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: Make
+- content_quality: `strong`
+- keyword_hits: AI、RAG、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -99,45 +97,63 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: ortinel_g’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/274503191_371778741084902_7706296735369935321_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBeWXBDmIsx7IVIBANk5ehUNRPJqbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=greWpKwviJ4Q7kNvwGuBfBT&_nc_oc=AdqDKnUdmwPjoy6PTG9EIFaQTJYeheClm8tcrJtDtDZUlGOYiSPc--ecF3Hgp6NtW3k&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUu6THYgUzeGY3AdaJaG3lY-zmBmUzIbE8DITVtoO3eLg&oe=6B2BEDB8)](https://www.threads.com/@ortinel_g)
+[](https://www.threads.com/)
 
-Dear Americans,
+[Home](https://www.threads.com/)
 
-If seeking justice for Nolan Wells annoys you, make no mistake:
+New thread
 
-You are racist.
+[Search](https://www.threads.com/search)
 
-Full stop.
+Messages
 
-3.9K
+Activity
 
-260
+Profile
 
-366
+Insights
+
+[Log in](https://www.threads.com/login?show_choice_screen=false)
+
+More
+
+[](https://www.threads.com/)
+
+[](https://www.threads.com/)
+
+[](https://www.threads.com/search)
+
+# [Home](https://www.threads.com/?error=invalid_post)
+
+[![Image 1: grantmitt’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/779816341_18616734013058766_3018366253402009235_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GJUNey7O7rkp0iNCAJOuDZAdZOMpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zNTIuQzMifQ%3D%3D&_nc_ohc=TZoBKRdrjr8Q7kNvwFBgdLG&_nc_oc=Adr3beESira4_41va-kliWtX3t1wfoQ_oJAvZyRbX_Uj4eX7V-CqVzhnU9AwOLHZjUg&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HUCxnp6gvyu48DmV-iGIbQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVzJiNfPKdzLcnsmfY91yNp51MQ7sz3boRV9VpXnyhJEg&oe=6B2D234E)](https://www.threads.com/@grantmitt)
+
+[grantmitt](https://www.threads.com/@grantmitt)
+
+[5h](https://www.threads.com/@grantmitt/post/DhJjo--jogL)
+
+"The best way to get a butterfly to land on you is to stay still."
+
+2.1K
 
 23
 
-[![Image 2: proofofrandi’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/929765338_17970305757207780_5322255712957779990_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GNoXazfk3Cnb5dc-ABZQpFZfc9xJbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HHh4MPiSsHQQ7kNvwH9SwkG&_nc_oc=AdqOJ2ceNsgP6QejUIHKUdlYI13jWZPRuqhmLvLVxOJ15VOVUS0b3C0QCS8NRvmv5c4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=FJiK-FFz9BFOfD0wtxFCQg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUOcXwqLEs0mnE6mRgB49BwAc9ti0erh9G0djgXeeNIJA&oe=6B2BDD2E)](https://www.threads.com/@proofofrandi)
+103
 
-That awkward moment when you think about applying to grad school, so you check your undergrad gpa to find a 4.0 major (history) GPA, 3.7 for the last 75 credit hours, but a 2.9 cumulative because you thought being a business major would be fun your first two years 😂
+10
 
-124
+[![Image 2: msjess387’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/654020145_18039200792589657_279847496315179145_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GDGO_yZZNUa7jhZAAIkQJrHQN_IDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=trhS-q2x-4MQ7kNvwGyMcuH&_nc_oc=Adoujt8QbQXCi97Kg39K8fFjmQqaLobgtCBx689qm7J1Nh0Ascjs7z48XzQkOyGaVuY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HUCxnp6gvyu48DmV-iGIbQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVw5q68cMJAzDbAOOMA2XUWUtl9IQYvSRp6gRtyTKnjXA&oe=6B2D335C)](https://www.threads.com/@msjess387)
 
-31
+[msjess387](https://www.threads.com/@msjess387)
 
-[![Image 3: silvasoles’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/730153089_18120351832629993_8636450129227142108_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GIFAhSvpYjAuXWBAANzT9Xii1dp3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=VWmlWPQtyYcQ7kNvwFYwqfD&_nc_oc=AdoG74UkBq7Bq9QP8GRmitxbC0nbxZR3yf6j-hKQybO9m1dRt-sLpxjfigFKiBXCUds&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=FJiK-FFz9BFOfD0wtxFCQg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUN8eSdYtDxQV-2T_qDmclXQtdx3cwSA70va0UKx14FGA&oe=6B2BFB11)](https://www.threads.com/@silvasoles)
+[WCBB Threads](https://www.threads.com/search?q=WCBB%20Threads&serp_type=tags&tag_id=18318926560095576)
 
-My 15 year old self would be so proud man…. He wouldn’t even believe this if he could see it 🥹🥹🥹
+[16h](https://www.threads.com/@msjess387/post/DhIWNx7kh_a)
 
-That’s who I do it for 😇
+We have some great matchups this weekend!! I can’t wait to see my girls play 
 
-1K
+[@gamecockwbb](https://www.threads.com/@gamecockwbb)
 
-77
+ I plan to watch them all…the 11pm game maybe a stretch cause sis maybe 😴💤
 
-46
-
-5
-
-[![Image 4: master_tesfatsion’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/555529319_17930525106100742_8534248722856152280_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GGe0HCEG2pWzt7M-ANgMrD7-vW92bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_
+[![Image 3](https://scontent.cdninstagram.com/v/t51.82787-15/958220431_18080721647589657_5056529646286260384_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ig_cache_key=NDA1NTU4OTE2ODQzNjM1NTAzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTAzMS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=2BD4YMrvk-oQ7kNvwFym_wu&_nc_oc=Adqr9BUxiUsgQB6esFbrszCLqf5D26kktFez0Q1cY6TfyKsWL9Eg4ZtEqkywOcLcPUQ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=HUCxnp6gvyu48DmV-iGIbQ&_nc_ss=7b389&_
 ```

@@ -8,10 +8,11 @@ category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
+  - "n8n"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0089
-generated_at: "2026-12-19T05:38:14+00:00"
+zh_ratio: 0.0083
+generated_at: "2026-12-20T05:32:32+00:00"
 ---
 
 # kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads
@@ -28,7 +29,7 @@ Title: 高見龍.agent (@kaochenlong) on Threads
 
 ## 使用工具
 
-Claude、Claude Code
+Claude、Claude Code、n8n
 
 ## 原始工作流拆解
 
@@ -61,24 +62,26 @@ reply_summary_status: `partial`
 
 - Title: 高見龍.agent (@kaochenlong) on Threads
 
+URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+
+Markdown Content:
+[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
+- Title: 高見龍.agent (@kaochenlong) on Threads
+
 URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1
-- Title: 高見龍.agent (@kaochenlong) on Threads
-
-URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
-
-Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
+[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2
+- Markdown Content:
+[![Image 1: kaochenlong’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrw
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、Agent、agent、工具、CLI
-- zh_ratio: `0.0089`
+- keyword_hits: AI、Claude、n8n、Agent、agent、工具
+- zh_ratio: `0.0083`
 - source_url: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 原始抓取內容
@@ -105,7 +108,7 @@ Profile
 
 Insights
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+[Log in](https://www.threads.com/login?next=https%3A%2F%2Fwww.threads.com%2Fweb%2F%3Finjected_media_ids%3D[%25223697890587040417666%2522]&show_choice_screen=false)
 
 More
 
@@ -119,7 +122,7 @@ More
 
 12.3K views
 
-[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=OfxVF1Qo-LoQ7kNvwF1aXPy&_nc_oc=AdrFm2vPVNjvl_6V1ozjMLrdByKwMvT3biKyvhvFjAm9j14Shsipu3hJiJQZHiGY9fY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW8dOGNqYVr1V2-v8XHLmwEgWM5r6lUG3UVNEuWFUk4Pg&oe=6B2BED4B)](https://www.threads.com/@kaochenlong)
+[![Image 1: A Threads user’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=OfxVF1Qo-LoQ7kNvwH1zfAI&_nc_oc=AdpvbZnCQbqPyA1JeFvK2Y2BAXkWNAPhwUq5p8vFufInfCiYT-GCRry4CX4z4ngumCFJMLjLfcHV4PZxn8K4kRnH&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUd5Qch63Nlyrcq4MPLGqugsA_bYuZoFC216sd1vRKt8w&oe=6B2D3ECB)](https://www.threads.com/@kaochenlong)
 
 [kaochenlong](https://www.threads.com/@kaochenlong)
 
@@ -131,7 +134,7 @@ CC 有「叫 Opus 想，然後叫 Sonnet 做」的模式了，Good！就是台�
 
 Translate
 
-[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrclVDMEcifQ%3D%3D&_nc_ohc=xJaOQ9NbhDsQ7kNvwHoio16&_nc_oc=AdoazsUyRQuCCUItYlagKMscxdovV-o0LkUZaiZK7-Ox0mOQuwbX0VeeaMN0Wommhus&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=o3dopjlUwH-80590gXtnpg&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXqz_nquxpDQr0zjlR84YCjJmqlI_gOS1kpLoDCk0N76A&oe=6B2BE3E0)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
+[![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/532421995_17919684408111262_3890387825913535583_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzY5Nzg5MDU4NzA0MDQxNzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjg3Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrclVDMEcifQ%3D%3D&_nc_ohc=xJaOQ9NbhDsQ7kNvwE4KttZ&_nc_oc=AdrlJqZGSLn416Fb95Oo2LwPcgJB3k6xZ4-At3tHEwRVzRHiFtxdOg1whJgX3OMh5VevTbzBO6ezeAFixRpfLJlT&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=Pp0Kq8JqRqVtbRV5n4UtsA&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW_CPH-OJMEHft0r12YjbjQgPr2TOwhcACxDGdmnF20Ig&oe=6B2D3560)](https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC/media)
 
 218
 
@@ -141,9 +144,5 @@ Translate
 
 16
 
-[![Image 3: john.mc.1988’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/455832773_1955609024871646_353547486828154406_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GMV0KxvePD_1nfIGACbOn_uQDegEbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=tUf9kfjiBqIQ7kNvwE2gWgT&_nc_oc=AdpAtClQAs2QpA0RwlWW0D8M8iSffqCZ27xb2GKRWdcWJqZYaMeT9bJiNHWBcTD3UkU&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW9l3FRPSDNMlUfGuLfjqenszPeWKnP2iH8dpaAHuJRWA&oe=6B2BF9CD)](https://www.threads.com/@john.mc.1988)
-
-[john.mc.1988](https://www.threads.com/@john.mc.1988)
-
-[08/12/25](https://www.threads.com/@
+[![Image 3: elser.offical’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/688569152_17966745918099416_3682975672989257694_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GEC7CinYzzcEqdQ-AN4P7oDcjhwzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=6q5mwXZ2Ds8Q7kNvwEu2-gL&_nc_oc=Adpta0ixsWQ2nsd66wfS97QTZVCznrWTDgQvOVDzbGFbM82uNGfAsoNkcnvCd3Tjx4XSHTfN-uPhtQVAEv7f9Vnh&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=e_RLVAOeO3juetW75zHcBg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&
 ```

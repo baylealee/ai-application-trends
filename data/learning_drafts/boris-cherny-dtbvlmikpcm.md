@@ -4,21 +4,14 @@ source_url: "https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm"
 source_author: "boris_cherny"
 post_id: "DTBVlMIkpcm"
 language: "unknown"
-category: "mcp"
+category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
-  - "GPT"
-  - "MCP"
-  - "Make"
-  - "Slack"
-  - "GAS"
-  - "Cursor"
-  - "GitHub"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-19T05:38:14+00:00"
+generated_at: "2026-12-20T05:32:32+00:00"
 ---
 
 # boris_cherny 的 AI 工作流案例：I'm Boris and I created Claude Code. Lots 
@@ -35,12 +28,13 @@ I'm Boris and I created Claude Code. Lots of people have asked how I use Claude 
 
 ## 使用工具
 
-Claude、Claude Code、GPT、MCP、Make、Slack、GAS、Cursor、GitHub
+Claude、Claude Code
 
 ## 原始工作流拆解
 
-1. 7/ I use slash commands for every inner loop workflow that I do many times a day. This saves me from repeated prompting, and makes it so Claude can use these workflows, too. Commands are checked into git and live in .claude/commands/.
-2. u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fsub-agents&e=AUDI1YhHVHhlTaxQnypsEolVSUy96J7cXRJJmRKW82JInSSSBd7DPQykhniqxI6IOol0TLq8JWI9tgVe_O-LPx4bFvC0_yecmvlwMTH8bVLC97zsUDI)
+1. 閱讀原文後，先確認它實際解決的工作情境。
+2. 拆出輸入資料、AI 工具、處理步驟與輸出成果。
+3. 再判斷是否能轉成自己的工作流範本。
 
 ## 可以直接複製的做法
 
@@ -68,15 +62,19 @@ reply_summary_status: `partial`
 
 - Title: Boris Cherny (@boris_cherny) on Threads
 
-URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
+URL Source: http://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
+
+Final URL: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 Markdown Content:
-[![Image 1: boris_cherny’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_
+[![Image 1: boris_cherny’s profile picture](https://scontent
+- URL Source: http://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
+- Final URL: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Claude、GPT、MCP、Make、Cursor、Agent、agent、prompt、CRM、Slack、GitHub、CLI、workflow
+- content_quality: `medium`
+- keyword_hits: Claude
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
@@ -88,41 +86,7 @@ Title: Boris Cherny (@boris_cherny) on Threads
 URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread](https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm)
-
-488K views
-
-[![Image 1: A Threads user’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=-DEw1vJAHqIQ7kNvwFh2z8S&_nc_oc=Adr6uMAH3XGwPOIYhWS2NT1N8v40OUf-s8M5Ug5-3WT2oT4o3HSLIA98_83erZFPsA4&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUh0lfOv5iA_IvdG9vm1UUY0LEzg25X4cdb163h1rlGsg&oe=6B2C0562)](https://www.threads.com/@boris_cherny)
-
-[boris_cherny](https://www.threads.com/@boris_cherny)
-
-[01/02/26](https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm)
+[![Image 1: boris_cherny’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=-DEw1vJAHqIQ7kNvwGIOs9n&_nc_oc=Adr9qvFLDJb4AM1euHDur60ftvkCRAmH7tp459PBd42vTcxoXfQkNmadZoXwezzZfDl5Ak8S3VjFlB_hy1gUdJMW&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQV95rWTGzjKc2aDPHOcjBY0q2ilPnVNcrx1I_5RBHCswQ&oe=6B2D1EA2)](https://www.threads.com/@boris_cherny)
 
 I'm Boris and I created Claude Code. Lots of people have asked how I use Claude Code, so I wanted to show off my setup a bit.
 
@@ -137,16 +101,4 @@ So, here goes.
 757
 
 3K
-
-[![Image 2: A Threads user’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=-DEw1vJAHqIQ7kNvwFh2z8S&_nc_oc=Adr6uMAH3XGwPOIYhWS2NT1N8v40OUf-s8M5Ug5-3WT2oT4o3HSLIA98_83erZFPsA4&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUh0lfOv5iA_IvdG9vm1UUY0LEzg25X4cdb163h1rlGsg&oe=6B2C0562)](https://www.threads.com/@boris_cherny)
-
-[boris_cherny](https://www.threads.com/@boris_cherny)
-
-[01/02/26](https://www.threads.com/@boris_cherny/post/DTBVlq0kobo)
-
-·Author
-
-1/ I run 5 Claudes in parallel in my terminal. I number my tabs 1-5, and use system notifications to know when a Claude needs input [code.claude.com/docs…](https://l.threads.com/?u=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fterminal-config%23iterm-2-system-notifications&e=AUDI1YhHVHhlTaxQnypsEolVSUy96J7cXRJJmRKW82JInSSSBd7DPQykhniqxI6IOol0TLq8JWI9tgVe_O-LPx4bFvC0_yecmvlwMTH8bVLC97zsUDI)
-
-[![Image 3](https://sconten
 ```
