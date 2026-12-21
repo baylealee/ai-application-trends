@@ -1,27 +1,25 @@
 ---
-title: "techtip_s 的 AI 工作流案例：q=lasvegas&serp_type=tags&tag_id=184018784"
+title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "RAG"
   - "Make"
-  - "GAS"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-20T05:32:32+00:00"
+generated_at: "2026-12-21T06:04:30+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：q=lasvegas&serp_type=tags&tag_id=184018784
+# techtip_s 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-q=lasvegas&serp_type=tags&tag_id=18401878417047050)
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -29,7 +27,7 @@ q=lasvegas&serp_type=tags&tag_id=18401878417047050)
 
 ## 使用工具
 
-RAG、Make、GAS
+Make
 
 ## 原始工作流拆解
 
@@ -70,20 +68,15 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Con
-- Title: Threads • Log in
-
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Cont
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Markdown Content:
+Log in or sign up for Threads See what people are talking about and join the conversation.
+- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、RAG、Make
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -92,68 +85,36 @@ Markdown Cont
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
+[![Image 1: gingeronmainstreet’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/587797899_17928996315119348_6406691168733671537_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GIsVCSP0vorAU7I-AHGwAIKsI_lYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=3NBqg0aEP2MQ7kNvwHycLUP&_nc_oc=Ado1g0ce9UnlZygHSMwpHmwEpmkULJ5UT-ZxJe4HETwe9it3gJuDsMZZWkgY6mCnLAA&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kcAFkh7IhofMiKqCWwVu6g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWje9woVQWeVnNuChFx5P5C7SIkA1FzTJs-jpzgoOWcuQ&oe=6B2EADD5)](https://www.threads.com/@gingeronmainstreet)
 
-[Home](https://www.threads.com/)
+Yesterday was our first day of Christmas Break and we spent the afternoon making gingerbread houses. For the last 3 years each of my kids has gotten to make their own house and we do a fun little competition where I post the houses and people vote for their favorite. The winner gets $5 so my kids take this very seriously. 😄
 
-New thread
+This year they begged me to get an actual gingerbread house kit instead of making them with graham crackers and milk cartons like I do with my Kindergarten and PreK class.
 
-[Search](https://www.threads.com/search)
+28
 
-Messages
+93
 
-Activity
+[![Image 2: smashleyhamer’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/590746250_17929040148120141_4289759074186011582_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GIoSNiNNQjH1XbI-AL6j3VwmSYg7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=82BJSzx5TgUQ7kNvwElQbbe&_nc_oc=AdoCMLds71pDLwj_0RQkbF_pVvRs7HBcpv4mF1J4TkuCyUhHJxiSO7OXUZz1zycD5l0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kcAFkh7IhofMiKqCWwVu6g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQV0GTomczTEFBsPSAC8V0f13M-pb73nHxV3h2Q8N52R7w&oe=6B2E8D92)](https://www.threads.com/@smashleyhamer)
 
-Profile
+Scene: Me, my 2yo and 4yo, and my husband, all on the couch Sunday afternoon watching Frozen. Husband tap tapping away on his laptop, girls glued to the screen. Me: 💡 *grabs my own laptop* *opens laptop* 2yo: *clambers across everyone* MAMA SIT IN YOUR LAP
 
-Insights
+119
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+15
 
-More
+3
 
-[](https://www.threads.com/)
+[![Image 3: _anastasiouu__’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/656815708_18087994702986949_8623016021208193076_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GFw2JifFfvhy70JAADTYnXRiG6t3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=6xnyW8wVuHMQ7kNvwE8n5t-&_nc_oc=AdqZMvsm-U3KuTYZcIH3nxr1HMpL5RoaR1I9t6idThj31oarqZudAK6HcCrHJWyZ1CU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kcAFkh7IhofMiKqCWwVu6g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXMjGnpiR3LpmoVgOG5oy3_k4t4spWceqj1BWGus4B3Jw&oe=6B2EA84F)](https://www.threads.com/@_anastasiouu__)
 
-[](https://www.threads.com/)
+Not Flau'jae calling Paige on the phone😂
 
-[](https://www.threads.com/search)
+467
 
-# [Home](https://www.threads.com/?error=invalid_post)
 
-[![Image 1: grantmitt’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/779816341_18616734013058766_3018366253402009235_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GJUNey7O7rkp0iNCAJOuDZAdZOMpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zNTIuQzMifQ%3D%3D&_nc_ohc=TZoBKRdrjr8Q7kNvwFBgdLG&_nc_oc=Adr3beESira4_41va-kliWtX3t1wfoQ_oJAvZyRbX_Uj4eX7V-CqVzhnU9AwOLHZjUg&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HUCxnp6gvyu48DmV-iGIbQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVzJiNfPKdzLcnsmfY91yNp51MQ7sz3boRV9VpXnyhJEg&oe=6B2D234E)](https://www.threads.com/@grantmitt)
-
-[grantmitt](https://www.threads.com/@grantmitt)
-
-[5h](https://www.threads.com/@grantmitt/post/DhJjo--jogL)
-
-"The best way to get a butterfly to land on you is to stay still."
-
-2.1K
-
-23
-
-103
-
-10
-
-[![Image 2: msjess387’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/654020145_18039200792589657_279847496315179145_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GDGO_yZZNUa7jhZAAIkQJrHQN_IDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=trhS-q2x-4MQ7kNvwGyMcuH&_nc_oc=Adoujt8QbQXCi97Kg39K8fFjmQqaLobgtCBx689qm7J1Nh0Ascjs7z48XzQkOyGaVuY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HUCxnp6gvyu48DmV-iGIbQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVw5q68cMJAzDbAOOMA2XUWUtl9IQYvSRp6gRtyTKnjXA&oe=6B2D335C)](https://www.threads.com/@msjess387)
-
-[msjess387](https://www.threads.com/@msjess387)
-
-[WCBB Threads](https://www.threads.com/search?q=WCBB%20Threads&serp_type=tags&tag_id=18318926560095576)
-
-[16h](https://www.threads.com/@msjess387/post/DhIWNx7kh_a)
-
-We have some great matchups this weekend!! I can’t wait to see my girls play 
-
-[@gamecockwbb](https://www.threads.com/@gamecockwbb)
-
- I plan to watch them all…the 11pm game maybe a stretch cause sis maybe 😴💤
-
-[![Image 3](https://scontent.cdninstagram.com/v/t51.82787-15/958220431_18080721647589657_5056529646286260384_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ig_cache_key=NDA1NTU4OTE2ODQzNjM1NTAzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTAzMS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=2BD4YMrvk-oQ7kNvwFym_wu&_nc_oc=Adqr9BUxiUsgQB6esFbrszCLqf5D26kktFez0Q1cY6TfyKsWL9Eg4ZtEqkywOcLcPUQ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=HUCxnp6gvyu48DmV-iGIbQ&_nc_ss=7b389&_
 ```

@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0866
-generated_at: "2026-12-20T05:32:32+00:00"
+generated_at: "2026-12-21T06:04:30+00:00"
 ---
 
 # pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實
@@ -58,11 +58,16 @@ Notion、GitHub
 
 reply_summary_status: `partial`
 
-- [稍早有跟大家分享用 GitHub 管理專案，結果收到不少私訊問我：「那實際上要怎麼開始？」 所以我來分享我目前的做法 👇 第一步，先建立 Issue Template 我自己整理了一份範例放在這裡： [github.com/olivi…](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2Foliviaiii1224%2Fissue_tmp&e=AUDtx9rfcWXJ0SiAJq0ASy_StSLPM8ugHf9nN7ljS71satxZ3EI3nE3jsVe
-- pmenance.manager 以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實也能拿來做專案管理~ 需求進來先開 Issue，再用 Issue Form 把需求背景、範圍、驗收條件填完整，避免看到一句「幫我改一下」，就直接進入渡劫模式 😭 接著用 Project 管理進度，Status、Priority、Sprint、Target Date 都能自己定義! PM 看時程，工程師看看板，主管看 Roadmap，大家看的都是同一份資料! 最方便的是 PR 跟 Issue 可以綁在
-- [![Image 10: GitHub - Oliviaiii/issue_tmp: GitHub Issue Forms、Pull Request 模板與 Projects 繁體中文實作教學](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/12832438084137350568?url=https%3A%2F%2Fopengraph.githubassets.com%2Faa5d77d1c988f211c6697fc56b3e918d1487bffe17c522
-- [![Image 23: GitHub - oliviaiii1224/issue_tmp](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/8017211224499971911?url=https%3A%2F%2Fopengraph.githubassets.com%2Fada4f1658ae1ce73dd0c1abfd727456140f85c3a5913acba3fb64d8e0425d7a8%2Foliviaiii1224%2Fissue_tmp&utld=
-- [![Image 36: GitHub - Oliviaiii/issue_tmp: GitHub Issue Forms、Pull Request 模板與 Projects 繁體中文實作教學](https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/12832438084137350568?url=https%3A%2F%2Fopengraph.githubassets.com%2Faa5d77d1c988f211c6697fc56b3e918d1487bffe17c522
+- Title: Penance Manager 專案經理 (@pmenance.manager) on Threads
+
+URL Source: http://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+
+Final URL: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+
+Markdown Content:
+[](https://www.threads.com/)
+
+[Home](htt
 
 ## 抓取品質
 
@@ -109,7 +114,7 @@ More
 
 28.4K views
 
-[![Image 1: pmenance.manager’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=wX77jrOCMVkQ7kNvwGV8BQA&_nc_oc=Adp47-UWEQ7h1NH7PWGQg0VOToDBMWrMMQWfByDf6krQCtuLgoT-TO-6aWVLSc0VkbGuJxPMxTnfwJahlAefZDNI&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=IImxOaACB5v7uxcVN9XPfA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW9Nzo1Zf6SPCoITBV3w4csJ11DpsPrwKhUcjph0F7X5Q&oe=6B2D200E)](https://www.threads.com/@pmenance.manager)
+[![Image 1: pmenance.manager’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/932284621_18124978546897773_8090802175283778243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM2IkTdtc9lrkmRAAMNSvyW2TUhwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=wX77jrOCMVkQ7kNvwFxwowO&_nc_oc=Adprr3vkn__2aR6IuFtroHOdEM-PVXFRfAjmSujl8P4iKjGHUO3s4IYNpF2xB5TAB-Z-KzPANSX36eXo6cNw24oi&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=iWq65qaM_Uf6F2dyYr51oQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWWdSzAgQOpENYMHyoEDYi_Qrh6HZVan-hBwiX_BnMcIQ&oe=6B2EA9CE)](https://www.threads.com/@pmenance.manager)
 
 [pmenance.manager](https://www.threads.com/@pmenance.manager)
 
@@ -135,7 +140,7 @@ PM 也不用一直當人肉同步器，至少比每天在 Jira、Notion、Excel�
 
 Translate
 
-[![Image 2](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=xJ3a1d1FjxMQ7kNvwElzvq5&_nc_oc=Adq-TrfI-F0M9Lk8SsB1Q9ASDgIdf5u7gB8tqWkReCVuO8stWjX92gu6rCjn3m0IoIvyYCNvMlBVhqLsLpsHZYkQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=IImxOaACB5v7uxcVN9XPfA&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV17ptzrrtRrJZlyAqsVs5sKworideO1qL-Rl7GcQY3AA&oe=6B2D4308)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
+[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=Pz-Qy9xIqtgQ7kNvwFZwwMm&_nc_oc=Adpzsfug19u80v88A0pmVcexwoFhEKJHhRTctpKtl7nuokGo66c_wAmqAIuIBi_ZqS97kpgRWpR7MZPtJhKPMDor&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=iWq65qaM_Uf6F2dyYr51oQ&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUzYBOq4yGDVcdF7_outoZDtYxYSkRGn02WWHAGxKz-Bg&oe=6B2E9488)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
 
 505
 
