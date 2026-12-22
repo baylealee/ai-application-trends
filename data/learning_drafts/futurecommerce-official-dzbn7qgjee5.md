@@ -11,8 +11,8 @@ tools:
   - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0384
-generated_at: "2026-12-21T06:04:30+00:00"
+zh_ratio: 0.0382
+generated_at: "2026-12-22T06:58:25+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -79,8 +79,8 @@ Markdown Content:
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、MCP、工具、記憶、整理、GitHub、CLI
-- zh_ratio: `0.0384`
+- keyword_hits: AI、Claude、MCP、工具、記憶、整理、GitHub
+- zh_ratio: `0.0382`
 - source_url: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 ## 原始抓取內容
@@ -121,7 +121,7 @@ More
 
 139K views
 
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwF7MR50&_nc_oc=AdoVlpJoEp6UxUVpioFikumXlPfKvAfBUNQ1D8V4wjQzBbtcA-eDs25dTh7c6ZxK27uSl44GVFtEFHft2WQo0dWH&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=UmPJ3lB0aznZGdq9vUvM6w&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXdMxwyQ1-cz92MohPmhaeFpanOvDaJMA4X7YhbSsK9DQ&oe=6B2E9568)](https://www.threads.com/@futurecommerce_official)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwHOmMOp&_nc_oc=AdoIy4eSLb6X8yf3F4Hd7qD6RsRssdrqrFWyG7_YemW-VDuxmxnmTvOh2wyXHVLCJ1_DV654FFr4XzQD9vy_wnRJ&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=iPOZfuj4UxMWgIs6RHiZCg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWgE7digb3xfrWcsNvH7ilLYu7mKbXvme0Pp5dI777Z5Q&oe=6B2FE6E8)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -145,7 +145,7 @@ Translate
 
 2.4K
 
-[![Image 2: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwF7MR50&_nc_oc=AdoVlpJoEp6UxUVpioFikumXlPfKvAfBUNQ1D8V4wjQzBbtcA-eDs25dTh7c6ZxK27uSl44GVFtEFHft2WQo0dWH&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=UmPJ3lB0aznZGdq9vUvM6w&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXdMxwyQ1-cz92MohPmhaeFpanOvDaJMA4X7YhbSsK9DQ&oe=6B2E9568)](https://www.threads.com/@futurecommerce_official)
+[![Image 2: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwHOmMOp&_nc_oc=AdoIy4eSLb6X8yf3F4Hd7qD6RsRssdrqrFWyG7_YemW-VDuxmxnmTvOh2wyXHVLCJ1_DV654FFr4XzQD9vy_wnRJ&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=iPOZfuj4UxMWgIs6RHiZCg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWgE7digb3xfrWcsNvH7ilLYu7mKbXvme0Pp5dI777Z5Q&oe=6B2FE6E8)](https://www.threads.com/@futurecommerce_official)
 
 [futurecommerce_official](https://www.threads.com/@futurecommerce_official)
 
@@ -153,7 +153,7 @@ Translate
 
 ·Author
 
-三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUAchir91oN6hg6mn9tmR5tGz0EoGukHYXqBXc7DTXO7vhrONhlyvb4VROzxolYhyb974t4rjqDzhxLYK8e9tITefHXTZyf4zmqSxwsgcqjDUeAPAoRLw8Ld76JevNTfirs)
+三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUAb6gBwCXzfplLp_Z8Jf2reHVwLVml64wGEzgRPjVV5qM1GhsA2hszLaR0KI08lgHN4JqAISxNVF0Tw7W4AqIipCt_CPBOILpWToWmrxA9zbRchdS2ialJ3NnTNfxRRlGI)
 
 Translate
 

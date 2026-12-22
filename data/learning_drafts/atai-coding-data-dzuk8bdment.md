@@ -10,14 +10,16 @@ tools:
   - "ChatGPT"
   - "GPT"
   - "MCP"
+  - "n8n"
   - "Google Sheet"
   - "Google Sheets"
   - "GAS"
   - "Codex"
+  - "Qwen"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0265
-generated_at: "2026-12-21T06:04:30+00:00"
+zh_ratio: 0.0222
+generated_at: "2026-12-22T06:58:25+00:00"
 ---
 
 # atai_coding_data 的 AI 工作流案例：[數據分析](https://www.threads.com/search?
@@ -34,7 +36,7 @@ generated_at: "2026-12-21T06:04:30+00:00"
 
 ## 使用工具
 
-Claude、ChatGPT、GPT、MCP、Google Sheet、Google Sheets、GAS、Codex
+Claude、ChatGPT、GPT、MCP、n8n、Google Sheet、Google Sheets、GAS、Codex、Qwen
 
 ## 原始工作流拆解
 
@@ -73,25 +75,27 @@ reply_summary_status: `partial`
 URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/7584691
+[](https://www.threads.com/)
+
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/se
 - Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
 
-URL Source: http://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
-
-Final URL: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
-[![Image 1: atai_coding_data’s profile pi
-- Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2F
+[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/7584691
 - Markdown Content:
 [![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2F
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、ChatGPT、GPT、MCP、Google Sheet、Codex、Agent、agent、整理、生成
-- zh_ratio: `0.0265`
+- keyword_hits: AI、Claude、ChatGPT、GPT、MCP、n8n、Google Sheet、Qwen、Codex、Agent、agent、整理、生成
+- zh_ratio: `0.0222`
 - source_url: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 ## 原始抓取內容
@@ -99,7 +103,9 @@ Markdown Content:
 ```text
 Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
 
-URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+URL Source: http://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+
+Final URL: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -132,7 +138,7 @@ More
 
 11.9K views
 
-[![Image 1: A Threads user’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Bie8n9MNlesQ7kNvwFk0lYK&_nc_oc=AdqucZQWMKN6tSHAuAsphucWIkugpeulKbvBSx-nKm4sILSYalDedOvhVB9Zr4CVaf67IvFT2siwoPJQUUi8jgI0&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=SpXaz8X9ATe2yo_5LU-uNg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUnUX8tcMY_pGxu0F1XSZrgm1fvUcFUoZQm3BbDFOA8sQ&oe=6B2E7D55)](https://www.threads.com/@atai_coding_data)
+[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Bie8n9MNlesQ7kNvwEFBaFJ&_nc_oc=AdrfBkUTG8ovFaYurQD3RFjkPYCsUZoqDWLSAz5kdeWEE7GlKir5c7lsb7iCjFe5REIpPAOTTqoO0e5fQHlWLPME&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=TicPYbpLqCWVjlqV2RmhOg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX0BtXwffikPpTPP3uDb2wisXVd3-BALkZml50tc90ggw&oe=6B300715)](https://www.threads.com/@atai_coding_data)
 
 [atai_coding_data](https://www.threads.com/@atai_coding_data)
 
@@ -152,7 +158,7 @@ MCP x META 廣告數據串接教學
 
 ** 圖片皆為AI 生成的Demo 數據
 
-[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/720031476_17972772141105477_18957545394604620_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzkxNDgwMjEwOTIxMzE3NDIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnNSTC0ifQ%3D%3D&_nc_ohc=b7BSKiDPT_sQ7kNvwHqaJA7&_nc_oc=AdqoW4zG7-ftESBg8X82YmYTOWuAWdO1toqDWs7hDzOvNIQOIVgtF5FzjXagu0NZ-NOOvAJynM0tUStpss29Dd0g&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=mlWQ1IX_OmAeXnOeZkcMLw&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXVu1nk6KcYsbvOX0RjLHA3IyW6a6Bl2CGyAFAjOw3e9A&oe=6B2EAA26)](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT/media)
+[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/720031476_17972772141105477_18957545394604620_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzkxNDgwMjEwOTIxMzE3NDIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnNSTC0ifQ%3D%3D&_nc_ohc=b7BSKiDPT_sQ7kNvwEw_eK2&_nc_oc=AdrWjUDOII_mQtDpxgXxXieOcTGwYh_TR9Wis1JEVHVabmEzjKzAEkt5Q_HInvw7_SncGl5UsMtbs6wiq9k4Arb4&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=JyRss4lEqQOQO3VhxBDVmg&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUkSk_LFWE9zp7qZzPWWh6exvqqDkJnUQNfs9q2UPhhYQ&oe=6B2FFBA6)](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT/media)
 
 150
 
@@ -162,5 +168,5 @@ MCP x META 廣告數據串接教學
 
 98
 
-[![Image 3: A Threads user’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Bie8n9MNlesQ7kNvwFk0lYK&_nc_oc=AdqucZQWMKN6tSHAuAsphucWIkugpeulKbvBSx-nKm4sILSY
+[![Image 3: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Bie8n
 ```

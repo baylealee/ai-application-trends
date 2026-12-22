@@ -1,25 +1,26 @@
 ---
-title: "govin999999 的 AI 工作流案例：US Intelligence has found out that the bom"
+title: "govin999999 的 AI 工作流案例：Why is our power grid so fragile?"
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
-category: "coding"
+category: "knowledge_base"
 tools:
+  - "RAG"
   - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-21T06:04:30+00:00"
+generated_at: "2026-12-22T06:58:25+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：US Intelligence has found out that the bom
+# govin999999 的 AI 工作流案例：Why is our power grid so fragile?
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-US Intelligence has found out that the bombing attack on a Serbian factory that makes munitions components used by Ukraine in their war against Russia was, In fact, done by Russia.
+Why is our power grid so fragile?
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +28,7 @@ US Intelligence has found out that the bombing attack on a Serbian factory that 
 
 ## 使用工具
 
-Make
+RAG、Make
 
 ## 原始工作流拆解
 
@@ -70,18 +71,21 @@ Warning: This page maybe requiring CAPTCHA, please make sure you are authorized 
 Markdown C
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown Co
+Markdown C
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Markdown Content:
+Something went wrong, please try again later.
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Make
+- keyword_hits: AI、RAG、Make、CRM
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -90,58 +94,38 @@ Markdown Co
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[](https://www.threads.com/)
+[![Image 1: piningforthefjords’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/961616458_17999305566115133_6559596139010238599_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GEoaUTk91XjmRfI-AIeouifvXQhbbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45MDkuQzMifQ%3D%3D&_nc_ohc=bWiimfFecpoQ7kNvwFDWZT8&_nc_oc=AdrhhvNR_mkQxqLQ72lJuZBgLxG7PczsnNWhjIUfeGabNc7BCRmjg4ASnHPR3RWkRxs&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=tnxnId291EiFTmwXTbh4Lw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVOaqm1LRQzV5Ury1US6NgoKXL4NJcfmK2GagB-lcQuNg&oe=6B2FE22C)](https://www.threads.com/@piningforthefjords)
 
-[Home](https://www.threads.com/)
+Why is our power grid so fragile? 😑
 
-New thread
+45
 
-[Search](https://www.threads.com/search)
+42
 
-Messages
+[![Image 2: acynig’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/357836192_635856061912697_6494354334221068774_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GKAlVBV51rLGTkICAObpw8DblCBabkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zODQuQzMifQ%3D%3D&_nc_ohc=6Qzj0T32LpoQ7kNvwFnBqEe&_nc_oc=AdqNQyq4bGxE8swp3vuq3qbMQTZmCIOZoqcjSkJEjHjQb6mNziSfwqO2vANgwSLFYEs&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVOTtnOFZJbtFpE3VbvOuiOf4YT2bC08pnc7roqok3iSA&oe=6B2FDB94)](https://www.threads.com/@acynig)
 
-Activity
+Texas AG-elect Nathan Johnson on the Texas AG’s office: "It's got more than a billion-dollar budget with 800 attorneys and 4,000 employees, and it has been used to advance the political interests of a faction of a party—and that's gone now. We have taken away their private law firm."
 
-Profile
+1.5K
 
-Insights
+25
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+160
 
-More
+18
 
-[](https://www.threads.com/)
+[![Image 3: veritalala27’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/793352224_17937585330357074_6361537137534842234_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GCCYSS9Sg76JI7o-AHo1OFxSuEhYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=rsrZg7NAbHkQ7kNvwHyKCHq&_nc_oc=AdrKlhmuN4-EGwKIOGrAzyst31Wr4Ssyh4bdyb0uQ5DgJczWJSf-oSTcYqO2zptpKMY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=tnxnId291EiFTmwXTbh4Lw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWKz0my5ilLmL6r4fhaPxBvoap0yx5lZ7W6w44x4ILF6g&oe=6B3008D6)](https://www.threads.com/@veritalala27)
 
-[](https://www.threads.com/)
+I’m watching Greta Gerwig’s Little Women and I’m confused as to why she chose to mix up the timelines. Will this choice make more sense later?
 
-[](https://www.threads.com/search)
+12
 
-# [Home](https://www.threads.com/?error=invalid_post)
+10
 
-[![Image 1: kessler0614’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/620875988_17940202419109212_6075272570253927257_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GNTQASVcvWPghLw-AFnjqOc2tE9UbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NTkuQzMifQ%3D%3D&_nc_ohc=ijaznLgzuyAQ7kNvwGT7ZsF&_nc_oc=AdqSYQrQnyCXUDEPO-p8h03cO_VOAYuflorM6ZPIkkteDlSV2yNlr16G2g-xD2q-Cb1Ch2dx1RPcC6mwV78f2DzW&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=pwu1mQjQjnLUsNdzgZq9Bg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQU7axPWLsd-MRoqdSm57z3b93JssSA3an-Y8XbxOlNT1w&oe=6B2EAE5E)](https://www.threads.com/@kessler0614)
-
-[kessler0614](https://www.threads.com/@kessler0614)
-
-[8h](https://www.threads.com/@kessler0614/post/DhL3G9hmjhr)
-
-US Intelligence has found out that the bombing attack on a Serbian factory that makes munitions components used by Ukraine in their war against Russia was, In fact, done by Russia.
-
-A US ally was attacked by Russia. Wonder what Trump and Petey are going to do about it? I'm guessing absolutely nothing. Maybe our FBI Director can go give Putin another medal.
-
-133
-
-2
-
-13
-
-[![Image 2: joshuayetman1945’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/450089099_394729113614895_5071191418011151713_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GIvQ0xovepkIAWcBAGFtkPK5fWBGbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=B00m6rAt12sQ7kNvwFiCnT9&_nc_oc=AdpRVSjwQn2k0lOqsQ7K2Aa0xUeBxIOkDhPawf5uUHBlaQdTI-sRIYqD9Ww6VeZGB7Wfb1R8dVHI5KXs-Payhb2x&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXNIEFDIHoWb4V7L3EEgrNPj3Qy0VR3kRk5GdyW-LRVkg&oe=6B2E93C7)](https://www.threads.com/@joshuayetman1945)
-
-[joshuayetman1945](https://www.threads.com/@joshuayetman1945)
-
-[![Image 3](https://scontent.xx.fbcdn.net/v/t1.6435-9/788859807_18623170660033315_1242008338063830015_n.png?_nc_cat=1&ccb=1-7&_nc_sid=b55947&_nc_ohc=Cb44xNKF_7cQ7kNvwGRS4rz&_nc_oc=AdouQNP8Bt68QaAF1kAVjoXlUJoTC1-GH3M4MxYJf2YDV5DsIS6a0FJsghf9HqJ10xoaG98Ov9CStkSx72S8XWDp&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=pwu1mQjQjnLUsNdzgZq9Bg&_nc_ss=7b389&oh=00_AQUYkiWrrq77RAtmYVcuAnG_KnUC3wPIRsKNcHDNEzVl2A&oe=6B50262C) White Threads](https://www.threads.com/search?q=whitethreads&serp_type=
+[![Image 4: nathancjun’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/958165827_18666879490041642_6505016379549958843_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GENzHDkqpxGRbVFCALtCLKHudUZabmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=yoqKHgbKoOwQ7kNvwGxqRvt&_nc_oc
 ```

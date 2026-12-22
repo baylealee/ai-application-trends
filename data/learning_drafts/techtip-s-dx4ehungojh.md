@@ -1,25 +1,25 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
+title: "techtip_s 的 AI 工作流案例：I’m debating getting a hysterectomy next y"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-21T06:04:30+00:00"
+generated_at: "2026-12-22T06:58:25+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Title: Threads • Log in
+# techtip_s 的 AI 工作流案例：I’m debating getting a hysterectomy next y
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Title: Threads • Log in
+I’m debating getting a hysterectomy next year… the girls are saying the gas pains are similiar to child birth… this true?
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Title: Threads • Log in
 
 ## 使用工具
 
-Make
+GAS
 
 ## 原始工作流拆解
 
@@ -68,15 +68,20 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Con
-- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-- Markdown Content:
-Log in or sign up for Threads See what people are talking about and join the conversation.
-- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
+- Title: Threads • Log in
+
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown Cont
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Make
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -85,36 +90,38 @@ Log in or sign up for Threads See what people are talking about and join the con
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: gingeronmainstreet’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/587797899_17928996315119348_6406691168733671537_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GIsVCSP0vorAU7I-AHGwAIKsI_lYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=3NBqg0aEP2MQ7kNvwHycLUP&_nc_oc=Ado1g0ce9UnlZygHSMwpHmwEpmkULJ5UT-ZxJe4HETwe9it3gJuDsMZZWkgY6mCnLAA&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kcAFkh7IhofMiKqCWwVu6g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWje9woVQWeVnNuChFx5P5C7SIkA1FzTJs-jpzgoOWcuQ&oe=6B2EADD5)](https://www.threads.com/@gingeronmainstreet)
+[![Image 1: dannypdlc’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/733748663_17976735924112809_8842651358820442715_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GLcdvCupTfr_vt0-AFsiHnuPaLd6bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jlrnL2oVJJUQ7kNvwH7mwY_&_nc_oc=AdpQsS9gW4JlJmbBJ7t7RTAHcY_VbzWU59_IW0QmA3TPmXLQn6yLmJlfTZuOqXLi22c&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=iMfZ-Z8jQGeslTh1bpm8fA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVcOj0g-KqREvbrMbEQsOi2YRSvx2gX0AY-m4g082lMOg&oe=6B2FFD83)](https://www.threads.com/@dannypdlc)
 
-Yesterday was our first day of Christmas Break and we spent the afternoon making gingerbread houses. For the last 3 years each of my kids has gotten to make their own house and we do a fun little competition where I post the houses and people vote for their favorite. The winner gets $5 so my kids take this very seriously. 😄
+At the end of The Gilded Age season finale, weren’t the two couples both heading to Europe? So why were they at a train station? It looked like the same place Marian was at earlier when she was heading to Philly. 🤔
 
-This year they begged me to get an actual gingerbread house kit instead of making them with graham crackers and milk cartons like I do with my Kindergarten and PreK class.
+21
 
-28
+16
 
-93
+[![Image 2: e_wade89’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/379301307_2070408893296635_6465208884369522026_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GLutmxb775_iBlsHAGp9i_c5CblZbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=UO71jjcMKIwQ7kNvwHrS_n4&_nc_oc=Adr4rwqVzmDTFZuGY5J-DTyTod4FVaExBPcQY_McAsLvEHBuTM3JWV6rwplQHfvG4kY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVKqavh4-euefNoGWPlW3O2XDyOlcLsj76OUZE5FTT19g&oe=6B300414)](https://www.threads.com/@e_wade89)
 
-[![Image 2: smashleyhamer’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/590746250_17929040148120141_4289759074186011582_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GIoSNiNNQjH1XbI-AL6j3VwmSYg7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=82BJSzx5TgUQ7kNvwElQbbe&_nc_oc=AdoCMLds71pDLwj_0RQkbF_pVvRs7HBcpv4mF1J4TkuCyUhHJxiSO7OXUZz1zycD5l0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kcAFkh7IhofMiKqCWwVu6g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQV0GTomczTEFBsPSAC8V0f13M-pb73nHxV3h2Q8N52R7w&oe=6B2E8D92)](https://www.threads.com/@smashleyhamer)
+I’m debating getting a hysterectomy next year… the girls are saying the gas pains are similiar to child birth… this true?
 
-Scene: Me, my 2yo and 4yo, and my husband, all on the couch Sunday afternoon watching Frozen. Husband tap tapping away on his laptop, girls glued to the screen. Me: 💡 *grabs my own laptop* *opens laptop* 2yo: *clambers across everyone* MAMA SIT IN YOUR LAP
+21
 
-119
+91
 
-15
+[![Image 3: aaron.rupar’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/456465291_8343612382370345_8092768749465866765_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIsbNRsp2jGkeKQdAA2SS_FMSk9wbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yNjEuQzMifQ%3D%3D&_nc_ohc=rG-f0eNeVSEQ7kNvwEBMPd8&_nc_oc=AdqAq6aWraT_XT7cnQwhBNuyu36Zc40cP6mQLBDu8Q1vnszE6pKuYEv4ofSAM3k-Ag4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-d_LC4an9sF2rj2zTH4FI76geSwaSIv_4_c6LjP4X-w&oe=6B2FDCC0)](https://www.threads.com/@aaron.rupar)
 
-3
+Rep. Andrew Clyde blames voters for the GOP's defeat, saying "maybe they don't fully understand" how effective the 119th Congress was
 
-[![Image 3: _anastasiouu__’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/656815708_18087994702986949_8623016021208193076_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GFw2JifFfvhy70JAADTYnXRiG6t3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=6xnyW8wVuHMQ7kNvwE8n5t-&_nc_oc=AdqZMvsm-U3KuTYZcIH3nxr1HMpL5RoaR1I9t6idThj31oarqZudAK6HcCrHJWyZ1CU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kcAFkh7IhofMiKqCWwVu6g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXMjGnpiR3LpmoVgOG5oy3_k4t4spWceqj1BWGus4B3Jw&oe=6B2EA84F)](https://www.threads.com/@_anastasiouu__)
+461
 
-Not Flau'jae calling Paige on the phone😂
+179
 
-467
+34
 
+8
 
+[![Image 4: kimmieelrod’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/836277666_18094196381660985_2014181200094299463_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GKKV2DE5N9Njk0hAAEcF5EAhz-MbbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42MzkuQzMifQ%3D%3D&_nc_ohc=09DJJBtGd44Q7kNvwHAMerB&_nc_oc=AdoXITN35xC29SzzpOMKc_6-IUH798So6sfHrTYm5XwA
 ```
