@@ -8,15 +8,10 @@ category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
-  - "Gemini"
-  - "GAS"
-  - "Cursor"
-  - "Codex"
-  - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0484
-generated_at: "2026-12-22T06:58:25+00:00"
+zh_ratio: 0.0183
+generated_at: "2026-12-23T06:26:28+00:00"
 ---
 
 # kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
@@ -33,15 +28,12 @@ generated_at: "2026-12-22T06:58:25+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、Gemini、GAS、Cursor、Codex、GitHub
+Claude、Claude Code
 
 ## 原始工作流拆解
 
 1. 乍看大家都有超棒團隊可以用，但實際上⋯ 它是已存的 subagent / skill 上編排；所以當你的基本功夫越好，workflow的效果也越好￼
 2. 底層機制（Anthropic 官方）： • Workflow = Claude 即時寫的 JS 腳本 • 同一句「audit API」,根據你的 codebase 寫出不同編排 • subagent 一律 acceptEdits + 繼承 allowlist • 同時 16 隻 / 單次 1000 隻上限
-3. [Image 9: Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/11422783865225561921?
-4. 讓 Claude Code、Codex 像資深工程師一樣「先想清楚、再動手、最後驗證」的 AI Agent 技能包
-5. 它原本是 Lauren Tan（網路暱稱 poteto）發布在 Cursor 官方外掛庫（cursor/plugins）裡的一套「有主見的 Agent 技能堆疊」（opinionated skill stack）。
 
 ## 可以直接複製的做法
 
@@ -79,12 +71,14 @@ Markdown Content:
 [Home](https://www.threads.com/)
 
 New
+- 3 件你能做: 1️⃣ /workflows 按 s 存成 /
+重跑 2️⃣ 路徑 .claude/workflows/ 或 ~/ 3️⃣ 弱 stage 換小 model 控成本
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、Gemini、Cursor、Codex、Agent、agent、工具、記憶、整理、GitHub、開源、CLI、workflow
-- zh_ratio: `0.0484`
+- keyword_hits: AI、Claude、Agent、agent、workflow
+- zh_ratio: `0.0183`
 - source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 ## 原始抓取內容
@@ -97,13 +91,35 @@ URL Source: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 Markdown Content:
 [](https://www.threads.com/)
 
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/search)
+
+Messages
+
+Activity
+
+Profile
+
+Insights
+
+[Log in](https://www.threads.com/login?show_choice_screen=false)
+
+More
+
+[](https://www.threads.com/)
+
 [](https://www.threads.com/)
 
 [](https://www.threads.com/search)
 
-# [Thread 1.9K views](https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm)
+# [Thread](https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm)
 
-[![Image 1: kai_ch_chen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=O5Ng8c8flsgQ7kNvwF81GVT&_nc_oc=AdrivdWkef5WApxG2qsgE5jfLH_xZ4xNkcqa8T6CNZJAY-gYoWDX07w_6uj6nwDw-lcK-m6u8FTvb2V7q-Ta1nZh&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Ljhd11thxiJ2PMvg7U5wHw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUHcABZxIcnymC18qYiKv25I1UfU3TOhoxuUVczBGzDZA&oe=6B2FF536)](https://www.threads.com/@kai_ch_chen)
+1.9K views
+
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=O5Ng8c8flsgQ7kNvwFYzDBG&_nc_oc=AdqqT6tibrP2HMiGUtqfcWq1KOERXABadc1HW1BblMwYuLHP73NQr-qMjswr2quRZKb1tIZz8zvRRm3xerPG-QA7&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=2o6zliyyEbRPn2aao0LR2g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXYQaVbcFC_73TSQbQ5YG_luOeprn8JYtneEMt99lO7UA&oe=6B3146B6)](https://www.threads.com/@kai_ch_chen)
 
 [kai_ch_chen](https://www.threads.com/@kai_ch_chen)
 
@@ -121,9 +137,7 @@ Markdown Content:
 
 Translate
 
-![Image 2](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=sHtOY3qa3K0Q7kNvwGgWqMD&_nc_oc=AdpSTxv76-hbxqerNXSG3w1FxQ_QHCLEBmD57LaRdqe7RdBmU05aaVik3hw7mg3oZ8EtRrZc2piLOZpAiYObuXOu&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=fNkXd-zSpUHHfvWUXCQ2tg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQU_DYTOgNm1gl8mp-ondVdfdsAxh8tEZky2_XfgC8BbZA&oe=6B2FF95C)
+![Image 3](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=dKNLd5y35GMQ7kNvwHpONIh&_nc_oc=Ado9K1fbTq0AK5tcIR9oTl9QozFkz-euD5XCJq2fNBWVeepgn6LAqjPop_Yk2pizAzNNv0DI6rQ6SAaaBB0kuvid&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=2o6zliyyEbRPn2aao0LR2g&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXnEHEAkF0YfBMqBJsQzsL0DHhwUMsExlOZxiWvdg0gnQ&oe=6B314ADC)
 
-![Image 3](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=WZC5r85_TG8Q7kNvwFMpVeT&_nc_oc=Adq3-s_G9k_djdzI5ziVuG7J7hpbfR00hrUD3d-pHtQJ8YlB86zk9ugO3NybngBq_NOCIp-dKfesNLR6arVZKTZ0&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=fNkXd-zSpUHHfvWUXCQ2tg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQV6NhbIjHQZ6r0d3vMyhGj_TZtu3UoeW-u21z9tU6cOmQ&oe=6B2FEF7E)
-
-![Image 4](https://scontent-atl3-1.cdninstagram.
+![Image 4](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=WZC5r85_TG8Q7kNvwEkBCU9&_nc_oc=Ado300afAtoIS2Gfi2N1ntQO9bXxGqOMeWaJR9D0_wCgE9bKxi2V2n7R5LZY6IQ7XoN3pL6JXnkQL9dh8K9cgQtz&_nc_zt=23&
 ```

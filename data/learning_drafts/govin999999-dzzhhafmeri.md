@@ -1,26 +1,25 @@
 ---
-title: "govin999999 的 AI 工作流案例：Why is our power grid so fragile?"
+title: "govin999999 的 AI 工作流案例：Every time I attempt a full Smokey eye, I "
 source_url: "https://www.threads.com/@govin999999/post/DZzhHaFmErI"
 source_author: "govin999999"
 post_id: "DZzhHaFmErI"
 language: "unknown"
-category: "knowledge_base"
+category: "coding"
 tools:
-  - "RAG"
   - "Make"
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-22T06:58:25+00:00"
+generated_at: "2026-12-23T06:26:28+00:00"
 ---
 
-# govin999999 的 AI 工作流案例：Why is our power grid so fragile?
+# govin999999 的 AI 工作流案例：Every time I attempt a full Smokey eye, I 
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Why is our power grid so fragile?
+Every time I attempt a full Smokey eye, I look like I got punched in the face. Make up artists what’s the secret to a flawless black Smokey eye?
 
 ## 這篇在解決什麼問題
 
@@ -28,7 +27,7 @@ Why is our power grid so fragile?
 
 ## 使用工具
 
-RAG、Make
+Make
 
 ## 原始工作流拆解
 
@@ -62,30 +61,21 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown C
-- Title: Threads • Log in
-
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown C
+Markdown Co
 - Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 - Markdown Content:
-Something went wrong, please try again later.
+Log in or sign up for Threads See what people are talking about and join the conversation.
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、RAG、Make、CRM
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -94,38 +84,42 @@ Something went wrong, please try again later.
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: piningforthefjords’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/961616458_17999305566115133_6559596139010238599_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GEoaUTk91XjmRfI-AIeouifvXQhbbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45MDkuQzMifQ%3D%3D&_nc_ohc=bWiimfFecpoQ7kNvwFDWZT8&_nc_oc=AdrhhvNR_mkQxqLQ72lJuZBgLxG7PczsnNWhjIUfeGabNc7BCRmjg4ASnHPR3RWkRxs&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=tnxnId291EiFTmwXTbh4Lw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVOaqm1LRQzV5Ury1US6NgoKXL4NJcfmK2GagB-lcQuNg&oe=6B2FE22C)](https://www.threads.com/@piningforthefjords)
+[![Image 1: rubiiiroo__’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/869932301_17972884749173291_5553862726788276623_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GA0d2jMrQhBTPto-AI9hf3G5SBNNbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NTkuQzMifQ%3D%3D&_nc_ohc=vOd2Oj-XsP0Q7kNvwFWi1OR&_nc_oc=AdqxLH8GVrISWWrDUIfKygQl0jxdUO76X_JutLAO3_E9A6twvfwBvo6cexxX6Vk6gGw&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=oXb-nDFJCu8Q5D9ev5XSxQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWBJPKzx8ViJI-byhYruELQKwO3WFykAEPDpj7rIMaZJQ&oe=6B315143)](https://www.threads.com/@rubiiiroo__)
 
-Why is our power grid so fragile? 😑
+My 16 yr old son is watching Doomsday again next week with his friends, AND invited me 🫶🏻💁🏻‍♀️
 
-45
+I’m paying for all of em aren’t I. 😭
 
-42
+435
 
-[![Image 2: acynig’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/357836192_635856061912697_6494354334221068774_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GKAlVBV51rLGTkICAObpw8DblCBabkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zODQuQzMifQ%3D%3D&_nc_ohc=6Qzj0T32LpoQ7kNvwFnBqEe&_nc_oc=AdqNQyq4bGxE8swp3vuq3qbMQTZmCIOZoqcjSkJEjHjQb6mNziSfwqO2vANgwSLFYEs&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVOTtnOFZJbtFpE3VbvOuiOf4YT2bC08pnc7roqok3iSA&oe=6B2FDB94)](https://www.threads.com/@acynig)
+156
 
-Texas AG-elect Nathan Johnson on the Texas AG’s office: "It's got more than a billion-dollar budget with 800 attorneys and 4,000 employees, and it has been used to advance the political interests of a faction of a party—and that's gone now. We have taken away their private law firm."
+[![Image 2: holistickatie_’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/966320825_18123499195842053_6220275508087951416_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GLnimDkFvqf7OWNAADgQpUCe21JWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=VbVVubKZxvsQ7kNvwHu7N5m&_nc_oc=AdoAS3xhJhdwzg8I1mQrOILSvh6hQrWQUcB8KrbsROzzYg6ISvUtuL25De0CaAmogxk&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=oXb-nDFJCu8Q5D9ev5XSxQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX3RbpkAo6xWlWa70JtyLCG7HtgFZQaAWBCxA-XYU4m1w&oe=6B31370D)](https://www.threads.com/@holistickatie_)
 
-1.5K
+If you don’t think men expect women to carry the mental burden for them I experienced it in real time this morning
 
-25
+Let me preface by saying after a childhood of being parentified I’ve ACTIVELY been working on staying in my own lane. So here’s how it went…
 
-160
+116
 
-18
+11
 
-[![Image 3: veritalala27’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/793352224_17937585330357074_6361537137534842234_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GCCYSS9Sg76JI7o-AHo1OFxSuEhYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=rsrZg7NAbHkQ7kNvwHyKCHq&_nc_oc=AdrKlhmuN4-EGwKIOGrAzyst31Wr4Ssyh4bdyb0uQ5DgJczWJSf-oSTcYqO2zptpKMY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=tnxnId291EiFTmwXTbh4Lw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWKz0my5ilLmL6r4fhaPxBvoap0yx5lZ7W6w44x4ILF6g&oe=6B3008D6)](https://www.threads.com/@veritalala27)
+1
 
-I’m watching Greta Gerwig’s Little Women and I’m confused as to why she chose to mix up the timelines. Will this choice make more sense later?
+[![Image 3: lexi_lexi_lexi__’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/950674066_17959170723312591_4227547723412510052_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJIiqjjPc2xHxc0-AGSVA4VBRKs6bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=kgHNyAxkLkAQ7kNvwFJhxoz&_nc_oc=AdqocSMZdbCFdzb7URhxlnAuf3a6ocvZLaMdO86h8_uRqLaN5Vz5I_y3sWNBvbDkGR0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=oXb-nDFJCu8Q5D9ev5XSxQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWqqPupnSzwH_XWfR9irqCx96VryqV9GIJngC__-rf_XQ&oe=6B315844)](https://www.threads.com/@lexi_lexi_lexi__)
 
-12
+Ladies, what’s your go-to store when you need an outfit that looks expensive without actually spending designer money?
 
-10
+And please don’t gatekeep. Some of us have holiday events and birthday dinners to attend. 👀🥂
 
-[![Image 4: nathancjun’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/958165827_18666879490041642_6505016379549958843_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GENzHDkqpxGRbVFCALtCLKHudUZabmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=yoqKHgbKoOwQ7kNvwGxqRvt&_nc_oc
+17
+
+13
+
+[![Image 4: ahmad.diyar16’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/958291723_17999388636112447_940786578727571088_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_k
 ```

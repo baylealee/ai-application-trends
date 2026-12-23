@@ -8,11 +8,10 @@ category: "mcp"
 tools:
   - "Claude"
   - "MCP"
-  - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0382
-generated_at: "2026-12-22T06:58:25+00:00"
+zh_ratio: 0.1109
+generated_at: "2026-12-23T06:26:28+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -29,13 +28,11 @@ generated_at: "2026-12-22T06:58:25+00:00"
 
 ## 使用工具
 
-Claude、MCP、GitHub
+Claude、MCP
 
 ## 原始工作流拆解
 
 1. Twinkle Hub 把 6.4 萬份考卷、32 萬題的考選部資料整合進 MCP 端點，Claude 串接後可即時搜尋題目、篩選關鍵字、拿到 PDF 連結。
-2. 三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?
-3. 我把它整理成查得到、讀得懂、信得過的地方：137 個類科、八萬多題考古題，每題拆成考點，免費就能先看。
 
 ## 可以直接複製的做法
 
@@ -63,24 +60,20 @@ reply_summary_status: `partial`
 
 - Title: 未來商務 (@futurecommerce_official) on Threads
 
-URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
-
-Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/6
-- Title: 未來商務 (@futurecommerce_official) on Threads
-
 URL Source: http://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Final URL: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
 [![Image 1: futurecommerce_official
+- URL Source: http://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
+- Final URL: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、MCP、工具、記憶、整理、GitHub
-- zh_ratio: `0.0382`
+- keyword_hits: Claude、MCP
+- zh_ratio: `0.1109`
 - source_url: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 ## 原始抓取內容
@@ -91,41 +84,7 @@ Title: 未來商務 (@futurecommerce_official) on Threads
 URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread](https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5)
-
-139K views
-
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwHOmMOp&_nc_oc=AdoIy4eSLb6X8yf3F4Hd7qD6RsRssdrqrFWyG7_YemW-VDuxmxnmTvOh2wyXHVLCJ1_DV654FFr4XzQD9vy_wnRJ&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=iPOZfuj4UxMWgIs6RHiZCg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWgE7digb3xfrWcsNvH7ilLYu7mKbXvme0Pp5dI777Z5Q&oe=6B2FE6E8)](https://www.threads.com/@futurecommerce_official)
-
-[futurecommerce_official](https://www.threads.com/@futurecommerce_official)
-
-[05/31/26](https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwE-4Zvd&_nc_oc=AdpyPxGp2AW3fHAjZA7ZgckDalLCkFCwX6yqowOit7qj8ThjLsPine0BoGbGs1mHiFGM7FxejIgxiLg3dLbWi_WR&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=mMM6gWgOlK1PUcfDZ9StLg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWYsBidjxLxSE6xE-_9KCBVsQG_E_pGEJuRYDpxY6mifQ&oe=6B313868)](https://www.threads.com/@futurecommerce_official)
 
 台灣國考題庫現在可以直接問 Claude 了。
 
@@ -144,18 +103,4 @@ Translate
 430
 
 2.4K
-
-[![Image 2: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=8Sqv25dxn2sQ7kNvwHOmMOp&_nc_oc=AdoIy4eSLb6X8yf3F4Hd7qD6RsRssdrqrFWyG7_YemW-VDuxmxnmTvOh2wyXHVLCJ1_DV654FFr4XzQD9vy_wnRJ&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=iPOZfuj4UxMWgIs6RHiZCg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWgE7digb3xfrWcsNvH7ilLYu7mKbXvme0Pp5dI777Z5Q&oe=6B2FE6E8)](https://www.threads.com/@futurecommerce_official)
-
-[futurecommerce_official](https://www.threads.com/@futurecommerce_official)
-
-[05/31/26](https://www.threads.com/@futurecommerce_official/post/DZBN7uEDHgs)
-
-·Author
-
-三種串接方法（難度都不高），步驟教學看這裡： [fc.bnext.com.tw/artic…](https://l.threads.com/?u=https%3A%2F%2Ffc.bnext.com.tw%2Farticles%2Fview%2F4605%3Futm_source%3Dthreads%26utm_medium%3Dtext_post&e=AUAb6gBwCXzfplLp_Z8Jf2reHVwLVml64wGEzgRPjVV5qM1GhsA2hszLaR0KI08lgHN4JqAISxNVF0Tw7W4AqIipCt_CPBOILpWToWmrxA9zbRchdS2ialJ3NnTNfxRRlGI)
-
-Translate
-
-[![Image 3: Claude 就能查國考考古題、房價、政府採購案？Twinkle Hub 實測，超過 5 萬
 ```

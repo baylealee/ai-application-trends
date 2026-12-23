@@ -4,15 +4,13 @@ source_url: "https://www.threads.com/@henry.wen/post/DYrzDyumRsq"
 source_author: "henry.wen"
 post_id: "DYrzDyumRsq"
 language: "unknown"
-category: "mcp"
+category: "coding"
 tools:
   - "Manus"
-  - "MCP"
-  - "Make"
 status: "draft"
-content_quality: "strong"
-zh_ratio: 0.012
-generated_at: "2026-12-22T06:58:25+00:00"
+content_quality: "medium"
+zh_ratio: 0.0969
+generated_at: "2026-12-23T06:26:28+00:00"
 ---
 
 # henry.wen 的 AI 工作流案例：Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競
@@ -29,12 +27,11 @@ Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫
 
 ## 使用工具
 
-Manus、MCP、Make
+Manus
 
 ## 原始工作流拆解
 
 1. Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競爭對手分析，精準規劃漲粉攻略 2. 產出內容策略，一定搞定每月主題 3. 知識變現分析，盤點粉絲需求，給予變現建議
-2. Manus AI的知識變現分析，這不就是我現在在做的事嗎
 
 ## 可以直接複製的做法
 
@@ -62,28 +59,20 @@ reply_summary_status: `partial`
 
 - Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
 
-URL Source: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
-
-Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165
-- Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
-
 URL Source: http://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Final URL: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Markdown Content:
 [![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.c
-- Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA
-- Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA
+- URL Source: http://www.threads.com/@henry.wen/post/DYrzDyumRsq
+- Final URL: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、MCP、Make
-- zh_ratio: `0.012`
+- content_quality: `medium`
+- keyword_hits: AI
+- zh_ratio: `0.0969`
 - source_url: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 ## 原始抓取內容
@@ -94,55 +83,13 @@ Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
 URL Source: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread](https://www.threads.com/@henry.wen/post/DYrzDyumRsq)
-
-840 views
-
-[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=BmjXCKUvKuIQ7kNvwEmqaUi&_nc_oc=AdrtJs9vSGS9kQ3OJteWItvFN5dx9u3wCQF2Np4n6y2M3zjH5k4IWvlZReQU4u5tNW15OpJtt_7P5M1bW-KC9lIE&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=9vd0DrH8PGoQAk3dkjcLew&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVD5orKTnZcd3lQZTBRVgZX2NWKuWuPvOSxsQ1h1h-RoA&oe=6B2FEB85)](https://www.threads.com/@henry.wen)
-
-[henry.wen](https://www.threads.com/@henry.wen)
-
-[自媒體](https://www.threads.com/search?q=%E8%87%AA%E5%AA%92%E9%AB%94&serp_type=tags&tag_id=18406776172026488)
-
-[05/23/26](https://www.threads.com/@henry.wen/post/DYrzDyumRsq)
+[![Image 1: henry.wen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=BmjXCKUvKuIQ7kNvwGX0b1C&_nc_oc=AdpTRi-Eit3TG1DPCOnoQK7n9OTdC-Dkt05vhrvw1IKC2kDR2gu4w1V9Qoo_32Pzq0GH5gGnMXclEghXCwhan_YP&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=BvQcn32HRJhcQKjrmTfLYg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXGaBnPp9EYp50-Ew4R3rOztGGklsNM9egCL1SN9DrVpg&oe=6B313D05)](https://www.threads.com/@henry.wen)
 
 Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競爭對手分析，精準規劃漲粉攻略 2. 產出內容策略，一定搞定每月主題 3. 知識變現分析，盤點粉絲需求，給予變現建議
 
 👇🏻用1分鐘看我的使用方式&成果
 
 Translate
-
-![Image 2](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/705259302_18587927410029292_198851330198745150_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMzM4MTA0MjUzMjUzNjk0MjE4NTg3OTI3NDA0MDI5Mjky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=X7JiHgiUCdAQ7kNvwHTDCcy&_nc_oc=Adq6J8itpo61Gkw1jn5fCk2tOnX32QmQqlVUi8GCiY_Fh5KQb7GgbW3fJCBsrtpDTITmSdlCHIYJR2UorP_Gxnir&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=sxRCkhrF0KmmgHJTZq75wA&_nc_ss=7b389&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQWDIhp4RMvtsy4f51wBuhXl3_QYZx-AksHp-6wnugcxmg&oe=6B2FF53D)
-
-Sorry, we're having trouble playing this video.
-
-[Learn more](https://l.threads.com/?u=https%3A%2F%2Fwww.facebook.com%2Fhelp%2F396404120401278%2Flist&e=AUDPxqBxWJTzewsRrx3r1hoNzC6bWzWdM_KkDvwvMBdH3eTBDEWb1vtPZpO_9g7KxN19RUAkMYixFMKR9mcpzMVEwrIgO0HFFIORb6MDjkPYsZ7GIjzzoIDwkSGGu5FLLvc)
 
 henry.wen
 
@@ -151,6 +98,4 @@ henry.wen
 1
 
 9
-
-[![Image 3: nosugar_greentea’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/887160497_17941157991397006_4695248567028436286_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GLH_4DSOtu9cY70-AD5N5Pmx3yhBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_oh
 ```

@@ -1,5 +1,5 @@
 ---
-title: "atai_coding_data 的 AI 工作流案例：[數據分析](https://www.threads.com/search?"
+title: "atai_coding_data 的 AI 工作流案例：MCP x META 廣告數據串接教學"
 source_url: "https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT"
 source_author: "atai_coding_data"
 post_id: "DZUK8bdmenT"
@@ -7,28 +7,20 @@ language: "unknown"
 category: "mcp"
 tools:
   - "Claude"
-  - "ChatGPT"
-  - "GPT"
   - "MCP"
-  - "n8n"
-  - "Google Sheet"
-  - "Google Sheets"
-  - "GAS"
-  - "Codex"
-  - "Qwen"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0222
-generated_at: "2026-12-22T06:58:25+00:00"
+zh_ratio: 0.1377
+generated_at: "2026-12-23T06:26:28+00:00"
 ---
 
-# atai_coding_data 的 AI 工作流案例：[數據分析](https://www.threads.com/search?
+# atai_coding_data 的 AI 工作流案例：MCP x META 廣告數據串接教學
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-[數據分析](https://www.threads.com/search?
+MCP x META 廣告數據串接教學
 
 ## 這篇在解決什麼問題
 
@@ -36,15 +28,14 @@ generated_at: "2026-12-22T06:58:25+00:00"
 
 ## 使用工具
 
-Claude、ChatGPT、GPT、MCP、n8n、Google Sheet、Google Sheets、GAS、Codex、Qwen
+Claude、MCP
 
 ## 原始工作流拆解
 
-1. [數據分析](https://www.threads.com/search?
-2. MCP x META 廣告數據串接教學
-3. 近期要開一門課程包括： • Data Studio 串接操作 • MCP 串接教學
-4. 學會MCP 串接能夠： 1. 離線讀取廣告數據 2. 在手機端透過Agent 與數據互動 3. 讓頂尖 CLAUDE 提供成效提升策略 4. 輕鬆打造數據報表
-5. ** 圖片皆為AI 生成的Demo 數據
+1. MCP x META 廣告數據串接教學
+2. 近期要開一門課程包括： • Data Studio 串接操作 • MCP 串接教學
+3. 學會MCP 串接能夠： 1. 離線讀取廣告數據 2. 在手機端透過Agent 與數據互動 3. 讓頂尖 CLAUDE 提供成效提升策略 4. 輕鬆打造數據報表
+4. ** 圖片皆為AI 生成的Demo 數據
 
 ## 可以直接複製的做法
 
@@ -72,30 +63,20 @@ reply_summary_status: `partial`
 
 - Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
 
-URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+URL Source: http://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+
+Final URL: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/se
-- Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
-
-URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
-
-Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/7584691
-- Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2F
+[![Image 1: atai_coding_data’s profile pi
+- URL Source: http://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+- Final URL: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、ChatGPT、GPT、MCP、n8n、Google Sheet、Qwen、Codex、Agent、agent、整理、生成
-- zh_ratio: `0.0222`
+- keyword_hits: AI、Claude、MCP、Agent、agent、生成
+- zh_ratio: `0.1377`
 - source_url: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 ## 原始抓取內容
@@ -103,48 +84,10 @@ Markdown Content:
 ```text
 Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
 
-URL Source: http://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
-
-Final URL: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
+URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
-[](https://www.threads.com/)
-
-[Home](https://www.threads.com/)
-
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Activity
-
-Profile
-
-Insights
-
-[Log in](https://www.threads.com/login?show_choice_screen=false)
-
-More
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT)
-
-11.9K views
-
-[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Bie8n9MNlesQ7kNvwEFBaFJ&_nc_oc=AdrfBkUTG8ovFaYurQD3RFjkPYCsUZoqDWLSAz5kdeWEE7GlKir5c7lsb7iCjFe5REIpPAOTTqoO0e5fQHlWLPME&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=TicPYbpLqCWVjlqV2RmhOg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX0BtXwffikPpTPP3uDb2wisXVd3-BALkZml50tc90ggw&oe=6B300715)](https://www.threads.com/@atai_coding_data)
-
-[atai_coding_data](https://www.threads.com/@atai_coding_data)
-
-[數據分析](https://www.threads.com/search?q=%E6%95%B8%E6%93%9A%E5%88%86%E6%9E%90&serp_type=tags&tag_id=18423481333053834)
-
-[06/08/26](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT)
+[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=1Vk2XsnhxgMQ7kNvwFwsgMA&_nc_oc=Adq-KmdMAsXURdk6hCMd3xgyp3qaTRdNnSl2kOHzDFBfvUcpZAMVztGX5Nj94rqp0GkhzCPxOB6XeAD0n4PxFqmu&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=swrKwT084j1xuw-Am5Azhw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQU6BuDiW8lF4JtlYyyjJmTq4_BnXAowPcBbgVdKdDZfCQ&oe=6B312055)](https://www.threads.com/@atai_coding_data)
 
 MCP x META 廣告數據串接教學
 
@@ -158,8 +101,6 @@ MCP x META 廣告數據串接教學
 
 ** 圖片皆為AI 生成的Demo 數據
 
-[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/720031476_17972772141105477_18957545394604620_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzkxNDgwMjEwOTIxMzE3NDIyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnNSTC0ifQ%3D%3D&_nc_ohc=b7BSKiDPT_sQ7kNvwEw_eK2&_nc_oc=AdrWjUDOII_mQtDpxgXxXieOcTGwYh_TR9Wis1JEVHVabmEzjKzAEkt5Q_HInvw7_SncGl5UsMtbs6wiq9k4Arb4&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=JyRss4lEqQOQO3VhxBDVmg&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUkSk_LFWE9zp7qZzPWWh6exvqqDkJnUQNfs9q2UPhhYQ&oe=6B2FFBA6)](https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT/media)
-
 150
 
 331
@@ -167,6 +108,4 @@ MCP x META 廣告數據串接教學
 14
 
 98
-
-[![Image 3: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Bie8n
 ```

@@ -1,25 +1,24 @@
 ---
-title: "techtip_s 的 AI 工作流案例：I’m debating getting a hysterectomy next y"
+title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
 category: "coding"
 tools:
-  - "GAS"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-22T06:58:25+00:00"
+generated_at: "2026-12-23T06:26:28+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：I’m debating getting a hysterectomy next y
+# techtip_s 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-I’m debating getting a hysterectomy next year… the girls are saying the gas pains are similiar to child birth… this true?
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +26,7 @@ I’m debating getting a hysterectomy next year… the girls are saying the gas 
 
 ## 使用工具
 
-GAS
+待人工確認
 
 ## 原始工作流拆解
 
@@ -77,11 +76,15 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Cont
+- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Markdown Content:
+Log in or sign up for Threads See what people are talking about and join the conversation.
+- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: AI
+- content_quality: `strong`
+- keyword_hits: AI、CRM
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -95,33 +98,39 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: dannypdlc’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/733748663_17976735924112809_8842651358820442715_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GLcdvCupTfr_vt0-AFsiHnuPaLd6bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jlrnL2oVJJUQ7kNvwH7mwY_&_nc_oc=AdpQsS9gW4JlJmbBJ7t7RTAHcY_VbzWU59_IW0QmA3TPmXLQn6yLmJlfTZuOqXLi22c&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=iMfZ-Z8jQGeslTh1bpm8fA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVcOj0g-KqREvbrMbEQsOi2YRSvx2gX0AY-m4g082lMOg&oe=6B2FFD83)](https://www.threads.com/@dannypdlc)
+[![Image 1: simmsunbuttoned’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358001334_795357748904304_5765365420609877049_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GLaqVhVwwReoX9MCADm0xcdNsQJQbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMzAuQzMifQ%3D%3D&_nc_ohc=NfFhTDrmE-QQ7kNvwHZX0z6&_nc_oc=AdqDv0A1YrX74dJ7NO9ZzyjSpogEz5KH3DL3qwe4pOPdy1G8rOqdIauy7DvCpRfq_-8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWQMkGqC39FRs6-90g3qa8alfEZfRaU9P4XyNiSxlQsWQ&oe=6B315507)](https://www.threads.com/@simmsunbuttoned)
 
-At the end of The Gilded Age season finale, weren’t the two couples both heading to Europe? So why were they at a train station? It looked like the same place Marian was at earlier when she was heading to Philly. 🤔
+Patrick Mahomes is gonna be sick when he watches this play back
 
-21
+121
 
-16
+10
 
-[![Image 2: e_wade89’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/379301307_2070408893296635_6465208884369522026_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GLutmxb775_iBlsHAGp9i_c5CblZbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=UO71jjcMKIwQ7kNvwHrS_n4&_nc_oc=Adr4rwqVzmDTFZuGY5J-DTyTod4FVaExBPcQY_McAsLvEHBuTM3JWV6rwplQHfvG4kY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVKqavh4-euefNoGWPlW3O2XDyOlcLsj76OUZE5FTT19g&oe=6B300414)](https://www.threads.com/@e_wade89)
+3
 
-I’m debating getting a hysterectomy next year… the girls are saying the gas pains are similiar to child birth… this true?
+31
 
-21
+[![Image 2: tasirisoul’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/730951188_17917611705401017_832341645749017439_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GBRukSu5fuwQ_ac-AF9boh5REo0LbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=DJTu700CXa4Q7kNvwHCNzxO&_nc_oc=AdoraEfyySAFZ9m7G4sabISpCZMGwFW24MTvWt1IIJt0srVB6RVy0iv8j2MzhaZ5gkI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NprDUWX0UovWc1o7q3yGfw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX_FkE7HTSIj-k2zU_ImYQ2HnEK2hoIUREXkOwy0NFGSA&oe=6B3132DB)](https://www.threads.com/@tasirisoul)
 
-91
+The minute you say “DM me for a price” I’m no longer interested. Next.
 
-[![Image 3: aaron.rupar’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/456465291_8343612382370345_8092768749465866765_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIsbNRsp2jGkeKQdAA2SS_FMSk9wbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yNjEuQzMifQ%3D%3D&_nc_ohc=rG-f0eNeVSEQ7kNvwEBMPd8&_nc_oc=AdqAq6aWraT_XT7cnQwhBNuyu36Zc40cP6mQLBDu8Q1vnszE6pKuYEv4ofSAM3k-Ag4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-d_LC4an9sF2rj2zTH4FI76geSwaSIv_4_c6LjP4X-w&oe=6B2FDCC0)](https://www.threads.com/@aaron.rupar)
+2.3K
 
-Rep. Andrew Clyde blames voters for the GOP's defeat, saying "maybe they don't fully understand" how effective the 119th Congress was
+102
 
-461
+125
 
-179
+5
 
-34
+[![Image 3: winsome_witch’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/516276258_17917190736103561_5292129811253500948_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GCLAxR6JyDINl6c-ABQcBUEGbHFJbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lbpGCRmUGe8Q7kNvwH1aTM6&_nc_oc=AdpBx0WkKSmXvSPE9UccTCr5MgeMXEH5cv2JeNw6ARDeSXyMdmIZDvhrJBm1x_15EGE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NprDUWX0UovWc1o7q3yGfw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUkpL4rEW2ghQii4ScHrWY7RyoPvD5zTmBrTR_z67uaNA&oe=6B31333C)](https://www.threads.com/@winsome_witch)
 
-8
+Ok, Massachusetts, what is that terrible smell on 93 in Andover and why does it smell even when it’s cold outside?!
 
-[![Image 4: kimmieelrod’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/836277666_18094196381660985_2014181200094299463_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GKKV2DE5N9Njk0hAAEcF5EAhz-MbbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42MzkuQzMifQ%3D%3D&_nc_ohc=09DJJBtGd44Q7kNvwHAMerB&_nc_oc=AdoXITN35xC29SzzpOMKc_6-IUH798So6sfHrTYm5XwA
+20
+
+15
+
+3
+
+[![Image 4: abc7newsbayarea’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/625027187_17941473714112131_3308060842979569980_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GHMoQSWDBnrfrL0-ADwxLVHPl_gtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MDAuQzMifQ%3D%3D&_nc_ohc=fYihKTAXBYcQ7kNvwELUQ8x&_nc_oc=AdrPJ7_WG2YKhlRQqkj64aHkDjccy-Ilo61FJn__FqnBt0lpZaITr74gCSFwCvvG32c&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NprDUWX0UovWc1o7q3yGfw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXO8LW
 ```
