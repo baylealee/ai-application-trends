@@ -7,9 +7,9 @@ language: "unknown"
 category: "coding"
 tools:
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-23T06:26:28+00:00"
+generated_at: "2026-12-24T06:35:39+00:00"
 ---
 
 # techtip_s 的 AI 工作流案例：Title: Threads • Log in
@@ -67,15 +67,6 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Con
-- Title: Threads • Log in
-
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Cont
 - Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 - Markdown Content:
 Log in or sign up for Threads See what people are talking about and join the conversation.
@@ -83,8 +74,8 @@ Log in or sign up for Threads See what people are talking about and join the con
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、CRM
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -93,44 +84,46 @@ Log in or sign up for Threads See what people are talking about and join the con
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: simmsunbuttoned’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358001334_795357748904304_5765365420609877049_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GLaqVhVwwReoX9MCADm0xcdNsQJQbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMzAuQzMifQ%3D%3D&_nc_ohc=NfFhTDrmE-QQ7kNvwHZX0z6&_nc_oc=AdqDv0A1YrX74dJ7NO9ZzyjSpogEz5KH3DL3qwe4pOPdy1G8rOqdIauy7DvCpRfq_-8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWQMkGqC39FRs6-90g3qa8alfEZfRaU9P4XyNiSxlQsWQ&oe=6B315507)](https://www.threads.com/@simmsunbuttoned)
+[![Image 1: 7lalilalilali7’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/413885244_388605190301054_1147241118298794731_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GDxjqxh_ZVMyb2EBAOvq6-_30esPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NTAuQzMifQ%3D%3D&_nc_ohc=39Anw6rdsj8Q7kNvwEU75KX&_nc_oc=Adpx7nWUsbH71anOw4XTYY40RwlpWrXNyxwpb9o5cQmhMbQbgkdOdnx0RJo6gILnbGc&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUVgIxN3isIsT8tO9Z0DMOCY-5LGsXE_ez9vtTlC8stNA&oe=6B328E34)](https://www.threads.com/@7lalilalilali7)
 
-Patrick Mahomes is gonna be sick when he watches this play back
+Why do people expect you to just go about the holidays as normal when you have a newborn? It’s so invalidating.
 
-121
+356
 
-10
+19
 
-3
-
-31
-
-[![Image 2: tasirisoul’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/730951188_17917611705401017_832341645749017439_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GBRukSu5fuwQ_ac-AF9boh5REo0LbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=DJTu700CXa4Q7kNvwHCNzxO&_nc_oc=AdoraEfyySAFZ9m7G4sabISpCZMGwFW24MTvWt1IIJt0srVB6RVy0iv8j2MzhaZ5gkI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NprDUWX0UovWc1o7q3yGfw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX_FkE7HTSIj-k2zU_ImYQ2HnEK2hoIUREXkOwy0NFGSA&oe=6B3132DB)](https://www.threads.com/@tasirisoul)
-
-The minute you say “DM me for a price” I’m no longer interested. Next.
-
-2.3K
-
-102
-
-125
-
-5
-
-[![Image 3: winsome_witch’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/516276258_17917190736103561_5292129811253500948_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GCLAxR6JyDINl6c-ABQcBUEGbHFJbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lbpGCRmUGe8Q7kNvwH1aTM6&_nc_oc=AdpBx0WkKSmXvSPE9UccTCr5MgeMXEH5cv2JeNw6ARDeSXyMdmIZDvhrJBm1x_15EGE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NprDUWX0UovWc1o7q3yGfw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUkpL4rEW2ghQii4ScHrWY7RyoPvD5zTmBrTR_z67uaNA&oe=6B31333C)](https://www.threads.com/@winsome_witch)
-
-Ok, Massachusetts, what is that terrible smell on 93 in Andover and why does it smell even when it’s cold outside?!
-
-20
-
-15
+16
 
 3
 
-[![Image 4: abc7newsbayarea’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/625027187_17941473714112131_3308060842979569980_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GHMoQSWDBnrfrL0-ADwxLVHPl_gtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MDAuQzMifQ%3D%3D&_nc_ohc=fYihKTAXBYcQ7kNvwELUQ8x&_nc_oc=AdrPJ7_WG2YKhlRQqkj64aHkDjccy-Ilo61FJn__FqnBt0lpZaITr74gCSFwCvvG32c&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NprDUWX0UovWc1o7q3yGfw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXO8LW
+[![Image 2: zahara_tide’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/883299699_18079210895504436_5598512426111974673_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GHMVpjQ09D5P8jpAABG9A61j6bFNbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=TOX_z4Fk1DsQ7kNvwEt-d3j&_nc_oc=AdpcvW3CezmcbHchMgrWsMQln3LDoSS9hX6TyQQ_2o2oE4GWZRJuOWG20iGryBLwAI0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=RJIBfjgxzvD43oLiu2AN1Q&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWGAg-wJgQabYA_PBbgZ_nTsAFxxMGi_P54rM982eiCiA&oe=6B3273C3)](https://www.threads.com/@zahara_tide)
+
+Farah: guys I'm going to take few months of maternity leave but don't worry, my cousin is going to take care of you. She's very experienced. *Zahra from rw&rb stomps in the room. Judges them.* Zahra: my god, just by looking at them I already know they're idiots
+
+2.1K
+
+62
+
+30
+
+94
+
+[![Image 3: yamaris_x3’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/759697162_17940414720318126_7566503158568136563_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GAoPSC2uGodOtrw-AHMvU56IngFpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jiRM_utFPPkQ7kNvwFEW8pp&_nc_oc=Ado9pnyPhlhAAChvT1rP6QD57GQuTMHEpVVlDx5hVHApqC6Kc29_0qg9NO23a38lR5I&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=RJIBfjgxzvD43oLiu2AN1Q&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVs1ikYoDIh-h5PyG5Jt6YrIdcYxpw3K7xsbMeFM1Mhcg&oe=6B32AA54)](https://www.threads.com/@yamaris_x3)
+
+I’m starting to think that I should have gotten into collecting CD’s or cassettes, instead of vinyl records 😭😭😭
+
+219
+
+111
+
+1
+
+2
+
+[![Image 4: suitsby_ed’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/741614108_18135527392544750_3680902720042841383_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GBwiNCzuBwyEKm5AACc17IiFMRUzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc
 ```
