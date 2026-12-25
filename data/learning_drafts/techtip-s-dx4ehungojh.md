@@ -9,7 +9,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-24T06:35:39+00:00"
+generated_at: "2026-12-25T06:47:11+00:00"
 ---
 
 # techtip_s 的 AI 工作流案例：Title: Threads • Log in
@@ -67,6 +67,15 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Con
+- Title: Threads • Log in
+
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+
+Markdown Cont
 - Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 - Markdown Content:
 Log in or sign up for Threads See what people are talking about and join the conversation.
@@ -84,46 +93,50 @@ Log in or sign up for Threads See what people are talking about and join the con
 ```text
 Title: Threads • Log in
 
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: 7lalilalilali7’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/413885244_388605190301054_1147241118298794731_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GDxjqxh_ZVMyb2EBAOvq6-_30esPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NTAuQzMifQ%3D%3D&_nc_ohc=39Anw6rdsj8Q7kNvwEU75KX&_nc_oc=Adpx7nWUsbH71anOw4XTYY40RwlpWrXNyxwpb9o5cQmhMbQbgkdOdnx0RJo6gILnbGc&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUVgIxN3isIsT8tO9Z0DMOCY-5LGsXE_ez9vtTlC8stNA&oe=6B328E34)](https://www.threads.com/@7lalilalilali7)
+[![Image 1: mistormchasers’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/503583018_17881944024338581_5754550954108907653_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GCoRBB6V0HaJiIc-AIXwi5WaRdxPbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gJmhOzf0guUQ7kNvwFtab7U&_nc_oc=AdoSoFlK-9NKK0iiCm_SN7CIYAIePZ4qswNrSxrINKsYDMPmFXaLmQPy3YO60u-di9g&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=CQ3tqowMZK88RT9dtMu81g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVe4cnKEYjaaZEFuuKuIBq9N5yBZOQyFrvkoW0n3FyyoQ&oe=6B33EDE7)](https://www.threads.com/@mistormchasers)
 
-Why do people expect you to just go about the holidays as normal when you have a newborn? It’s so invalidating.
+Yes, there is a bridge that’s supposed to be there!
 
-356
+As of 3:01 PM this Christmas Eve, the Mackinac Bridge has disappeared in ongoing lake effect snow. This is the view looking south from Bridge View Park in St. Ignace.
 
-19
+262
+
+6
 
 16
 
-3
+18
 
-[![Image 2: zahara_tide’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/883299699_18079210895504436_5598512426111974673_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GHMVpjQ09D5P8jpAABG9A61j6bFNbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=TOX_z4Fk1DsQ7kNvwEt-d3j&_nc_oc=AdpcvW3CezmcbHchMgrWsMQln3LDoSS9hX6TyQQ_2o2oE4GWZRJuOWG20iGryBLwAI0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=RJIBfjgxzvD43oLiu2AN1Q&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWGAg-wJgQabYA_PBbgZ_nTsAFxxMGi_P54rM982eiCiA&oe=6B3273C3)](https://www.threads.com/@zahara_tide)
+[![Image 2: the_aperol_printz’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/488527287_498299463363003_6812847425919225801_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GLdVHh27aYFiM8UBAMmP2UqjGIxebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vEwz1Zd4jfYQ7kNvwFH05w1&_nc_oc=AdqYvAtm16KBtELGKLjyx4Ljwv2DlSwDWfkyI2G_5JECE6TM6vZInQS6fsARXnBGtVs&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVqnsvrUX19Yi6fi3svc0jpHPQo90m_CjSQeuI1MLON9g&oe=6B33DA1E)](https://www.threads.com/@the_aperol_printz)
 
-Farah: guys I'm going to take few months of maternity leave but don't worry, my cousin is going to take care of you. She's very experienced. *Zahra from rw&rb stomps in the room. Judges them.* Zahra: my god, just by looking at them I already know they're idiots
+While the metaphor and the implications of the Fremen discovering that the ocean water is not fit for consumption is stunning visually, surely the people who have technology to extract potable water from corpses can handle a little salt?!
 
-2.1K
+190
 
-62
+16
 
-30
+4
 
-94
+[![Image 3: redditcfb’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/357765952_1454364838435809_6575370672380662785_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GEATUxXhm5GzvCoFAAFUxenJaEBbbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=13GwpM_QX0IQ7kNvwHEqsCc&_nc_oc=AdoB72kjhNveg9tLCpcZ6QvazPUJHjyX6xxE0I1Q9ZSuEaKwHj_nDa__cJapQ8umqbQ&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQV6dgUawVbsaUrNzRWFgOjrPrYPVLPjejvD4c1VdERyBg&oe=6B33E566)](https://www.threads.com/@redditcfb)
 
-[![Image 3: yamaris_x3’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/759697162_17940414720318126_7566503158568136563_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GAoPSC2uGodOtrw-AHMvU56IngFpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jiRM_utFPPkQ7kNvwFEW8pp&_nc_oc=Ado9pnyPhlhAAChvT1rP6QD57GQuTMHEpVVlDx5hVHApqC6Kc29_0qg9NO23a38lR5I&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=RJIBfjgxzvD43oLiu2AN1Q&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVs1ikYoDIh-h5PyG5Jt6YrIdcYxpw3K7xsbMeFM1Mhcg&oe=6B32AA54)](https://www.threads.com/@yamaris_x3)
+Since 2021, there’s only been two 8-win P4 teams with a negative scoring margin:
 
-I’m starting to think that I should have gotten into collecting CD’s or cassettes, instead of vinyl records 😭😭😭
+• 2022 Purdue (8-6): -11 • 2023 Northwestern (8-5): -6
 
-219
+Stanford went 8-5 with a scoring margin of -103. 😅
 
-111
+67
+
+5
 
 1
 
-2
+11
 
-[![Image 4: suitsby_ed’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/741614108_18135527392544750_3680902720042841383_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GBwiNCzuBwyEKm5AACc17IiFMRUzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc
+[![Image 4: mss.jones’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/845681425_17985177540109394_7759042881050500962_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GBETaDJSJIB2bO
 ```

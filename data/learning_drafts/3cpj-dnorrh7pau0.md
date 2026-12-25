@@ -13,7 +13,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0909
-generated_at: "2026-12-24T06:35:39+00:00"
+generated_at: "2026-12-25T06:47:11+00:00"
 ---
 
 # _3cpj_ 的 AI 工作流案例：最近在網上看到一位大神 Chris Dzombak，用 Claude Code 在短
@@ -37,7 +37,7 @@ Claude、Claude Code、GPT、GitHub
 1. 我深挖了一下他的方法，發現終極秘訣不是什麼花哨的Prompt，而是給 Claude 植入一個“資深工程師”的靈魂。
 2. > 標準工作流：規劃 -> 寫測試 -> 實現 -> 重構 -> 提交。
 3. [Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/13927796602894214127?
-4. u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUCwtmZz1SUg41A4DN3ak_ZHFmFEuJnPNRBXxyQ5KKSjQYsIcDNDxQYu_7BFIREZ6NaMSv04Xwhserb_EjJiwlVrvx75lVz3t7piC0GbrUh8D-2jo9M6lfsE3QzOCdfSZXE)
+4. u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AUDaYyVlGTly9u_JU4YXP8frVigD3glJzV06M_q2U8COXVfcjiI8l4FrqaMOwdIARj22alCJhuijepWi0TlQvWX3GJTEoie_TAh8lAtlQrbRpEnpRuexzKPlLJvLVoKJSy4)
 
 ## 可以直接複製的做法
 
@@ -123,7 +123,7 @@ More
 
 115K views
 
-[![Image 1: _3cpj_’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/482687589_640258335646180_5026697820721851548_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GGU6xRzkIanCT0YCAJwsWw0Ja8JFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=HaMWuGL80yQQ7kNvwGRea3J&_nc_oc=Adr2XFfgmustIUSwxFwwV81r6oIixlezx6Dzs5ZN0mFvLVvLLu0brcmDuyJjwVY2bkBzHyT8s9m9ISQtEAD-Ma8d&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVDgTVOomxxbOMhX9n4kJ2DsESZG02ffiPy5LMBLRSQ7Q&oe=6B3278F4)](https://www.threads.com/@_3cpj_)
+[![Image 1: _3cpj_’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/482687589_640258335646180_5026697820721851548_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GGU6xRzkIanCT0YCAJwsWw0Ja8JFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=e4LOiAZEHlsQ7kNvwHvF-k0&_nc_oc=AdoLljLfHiH5weYIeyEReGQ5lHCEnD3pyQBHsvDmNoe324ojI1D1Peez0Mzta-dN-mdYnSGmIB6RvRjei3oiYLpt&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWq-T10CO5ihGpczWWuqVqJnd0w0oa67rA3cvYHC2ByLA&oe=6B33CA74)](https://www.threads.com/@_3cpj_)
 
 [_3cpj_](https://www.threads.com/@_3cpj_)
 
@@ -151,5 +151,5 @@ More
 
 Translate
 
-[![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/13927796602894214127?url=https%3A%2F%2Fopengraph.githubassets.com%2F39abcdd08d8e4190d83cb1a1b46f659da68093ecba0bd2f4cbe7b2806d5a5a75%2FLichAmnesia%2FGPT-Prompt-Hub&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=H8ACI-xWBHwpAKLjBq9JVw&_nc_zt=3&_nc_enc=U6agL8ExjT0yCAc1mNRnlGP8xm91k8YZbNFNuZfk4eXs40WK8J9EAOFkBQiKijoAVrNc906iXfknyR9_&oh=06_Q3_GAUVfGvU_AZqVb-o_lEOV24FhU4aklXfAScKohzp04r_C&oe=6B2E99F5) ![Image 3](https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/16987156186558036987?url=https%3A%2F%2Fgithub.githubassets.com%2Ffavicons%2Ffavicon.svg&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=H8ACI-xWBHwpAKLjBq9JVw&_nc_zt=3&_nc_enc=U1oUqyuV5v2VvjKa4Dknpj51iXsvpjwS8M50XM34MZ9jWF1fWfy-X0mC7amopxtVQbgvGXXFoThiTZe9&oh=06_Q3_GAftBaU5dMBi3ra9Bs36NvT7BevK8t66Oorcj1fOF9ykt&oe=6B2EB607) github.com GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AU
+[![Image 2: GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/13927796602894214127?url=https%3A%2F%2Fopengraph.githubassets.com%2F39abcdd08d8e4190d83cb1a1b46f659da68093ecba0bd2f4cbe7b2806d5a5a75%2FLichAmnesia%2FGPT-Prompt-Hub&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=j2VElWjXKFb2E9jrgZU9tA&_nc_zt=3&_nc_enc=U4BYBXlgVPoEyXycozsbhLaGS-b0rtw4_cz_6ep6MOb2Pfg-n6HuYue4TgRXBuna-SbpR9HcSM19nAYH&oh=06_Q3_GAU4ZRDGiuyz_eid6lpnBiRJxssgTuuzE4Rm5OQ9n6dII&oe=6B2FEB75) ![Image 3](https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/16987156186558036987?url=https%3A%2F%2Fgithub.githubassets.com%2Ffavicons%2Ffavicon.svg&utld=githubassets.com&_nc_sid=1d65fc&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=j2VElWjXKFb2E9jrgZU9tA&_nc_zt=3&_nc_enc=U2f4Xs1NWZPANTHrZcB7GWupkrv1LM0QxUQsrHs2HrpWp8U0pEqL7Q6tjn-WnpCEQ4k46B0AsW2gM4nj&oh=06_Q3_GAeyXagcRzjQW8VsYtDLtIUYXlPfYb9az2EfxJqnzV9kH&oe=6B300787) github.com GPT-Prompt-Hub/CLAUDE.md at main · LichAmnesia/GPT-Prompt-Hub](https://l.threads.com/?u=https%3A%2F%2Fgithub.com%2FLichAmnesia%2FGPT-Prompt-Hub%2Fblob%2Fmain%2FCLAUDE.md&e=AU
 ```
