@@ -8,8 +8,8 @@ category: "coding"
 tools:
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0343
-generated_at: "2026-12-25T06:47:11+00:00"
+zh_ratio: 0.0321
+generated_at: "2026-12-26T06:28:52+00:00"
 ---
 
 # kaochenlong 的 AI 工作流案例：Title: 高見龍.agent (@kaochenlong) on Threads
@@ -58,20 +58,17 @@ reply_summary_status: `partial`
 
 - Title: 高見龍.agent (@kaochenlong) on Threads
 
-URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
-
-Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-atl3-1
-- URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
-- Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_680233
+- URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: Agent、agent
-- zh_ratio: `0.0343`
+- keyword_hits: AI、Agent、agent
+- zh_ratio: `0.0321`
 - source_url: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 ## 原始抓取內容
@@ -79,16 +76,18 @@ Markdown Content:
 ```text
 Title: 高見龍.agent (@kaochenlong) on Threads
 
-URL Source: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+URL Source: http://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
+
+Final URL: https://www.threads.com/@kaochenlong/post/DNRi-WKzgeC
 
 Markdown Content:
-[![Image 1: kaochenlong’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=ZwkeGAVZaLoQ7kNvwFQAXED&_nc_oc=AdotWOfVP_RPURnqetA52Lfz6IvLrCttcdpa4M1M0KBQit5cZpwnPD9zplcichilQP4h_zKi5H0HJ_J7Hhi-JEGx&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXQKV_CK04mpCG_FxGhDqxC2pcgVVYwkxOlFqnkKWPvNg&oe=6B33D64B)](https://www.threads.com/@kaochenlong)
+[![Image 1: kaochenlong’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/461424812_1051987226118207_6802339846180376759_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKzIgBs-yOvcxrwDALcQEb0MxGZebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTcuQzMifQ%3D%3D&_nc_ohc=ZwkeGAVZaLoQ7kNvwEcW_NZ&_nc_oc=AdrlerMhpiyJ7dp8z3mElxXHZHbimcZxUB2hZFd3lmfr5ZeQPO3Nv4DXr2phd52JKmdmZxXaBd8fzr0PgaiP_xg3&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQU2UcIOEbWVzIdbz-8CZwp2A9uSFb20ZBXB_6NSJPY0zQ&oe=6B3527CB)](https://www.threads.com/@kaochenlong)
 
 CC 有「叫 Opus 想，然後叫 Sonnet 做」的模式了，Good！就是台話「精的出嘴，憨的出力」的意思啦 :)
 
 Translate
 
-218
+217
 
 15
 

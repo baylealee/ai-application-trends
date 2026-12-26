@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-25T06:47:11+00:00"
+generated_at: "2026-12-26T06:28:52+00:00"
 ---
 
 # notionhq 的 AI 工作流案例：Title: Notion (@notionhq) on Threads
@@ -64,7 +64,7 @@ URL Source: http://www.threads.com/@notionhq/post/DYXi9DaEicv
 Final URL: https://www.threads.com/@notionhq/post/DYXi9DaEicv
 
 Markdown Content:
-[![Image 1: notionhq’s profile picture](https://scontent-atl3-2.cdninstagram.c
+[![Image 1: notionhq’s profile picture](https://scontent-sea5-1.cdninstagram.c
 - URL Source: http://www.threads.com/@notionhq/post/DYXi9DaEicv
 - Final URL: https://www.threads.com/@notionhq/post/DYXi9DaEicv
 
@@ -83,7 +83,7 @@ Title: Notion (@notionhq) on Threads
 URL Source: https://www.threads.com/@notionhq/post/DYXi9DaEicv
 
 Markdown Content:
-[![Image 1: notionhq’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/462197617_1580485426175360_5845876855478274559_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GHGTjBuAXWZwcZ0FAP-JdfsGuiBRbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzIifQ%3D%3D&_nc_ohc=cwAw3yIPvdsQ7kNvwHXMTJ7&_nc_oc=AdqybY71KkYUN3MFO_q-_w-BMipQjUAn0CqzLI8v1TuFW4aTyE-dgGO2SZFWxB_Xri3hstie6RgCaphKQRjYsNYm&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQVsrvKsWQQySV3ijj1yDQk-6Nt9lBbyP6T47riIl1vomA&oe=6B33C9B0)](https://www.threads.com/@notionhq)
+[![Image 1: notionhq’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/462197617_1580485426175360_5845876855478274559_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GHGTjBuAXWZwcZ0FAP-JdfsGuiBRbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=0xWCqzwP-7cQ7kNvwGCMYrD&_nc_oc=AdovIgCyKH6C9fuGkaZ0nvuWZ_vtZrt6IrTaLDevClfGxfEbANWYmUh6552-wR_9Mkeb-wq6aM4m6V3hh2VYt-Dj&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWSsc3Wvgq8IYVM9PCuBSkM76gJ7E_KkRNH-i3uR1AD1w&oe=6B351B30)](https://www.threads.com/@notionhq)
 
 “There’s probably only 30% of your day where you do the work you’re meant to do… the other 70% is dealing with the side products of that work.”
 

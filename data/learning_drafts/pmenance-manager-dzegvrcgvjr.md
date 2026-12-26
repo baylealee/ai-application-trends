@@ -10,8 +10,8 @@ tools:
   - "GitHub"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0866
-generated_at: "2026-12-25T06:47:11+00:00"
+zh_ratio: 0.0848
+generated_at: "2026-12-26T06:28:52+00:00"
 ---
 
 # pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實
@@ -60,20 +60,22 @@ reply_summary_status: `partial`
 
 - Title: Penance Manager 專案經理 (@pmenance.manager) on Threads
 
-URL Source: http://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
-
-Final URL: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+URL Source: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 Markdown Content:
 [](https://www.threads.com/)
 
-[Home](htt
+[Home](https://www.threads.com/)
+
+New thread
+
+[Search](https://www.threads.com/s
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、流程、工具、Notion、GitHub
-- zh_ratio: `0.0866`
+- keyword_hits: AI、流程、工具、CRM、Notion、GitHub
+- zh_ratio: `0.0848`
 - source_url: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 ## 原始抓取內容
@@ -81,7 +83,9 @@ Markdown Content:
 ```text
 Title: Penance Manager 專案經理 (@pmenance.manager) on Threads
 
-URL Source: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+URL Source: http://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
+
+Final URL: https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -114,7 +118,7 @@ More
 
 28.4K views
 
-[![Image 1: pmenance.manager’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/958761215_18128371228897773_9087983794059331187_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP_IJTntcXRXqGdAAHPGaUkcAR9_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=6GmggF7t4BYQ7kNvwFUR673&_nc_oc=AdomytKEk-E7UiDF2cMkoD9DI3PNs9YoD3Atl10EX8XUisqzzVPhEJuQGInco-128n2RMfh1BKYx3hs0JqDOvNLs&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=vGgqJJOxCtO2h7Jxl7Rt7g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWjY4V_SppNuT02JRyVbx9h6smL6polym3CRDoIsOTEFw&oe=6B33D0F4)](https://www.threads.com/@pmenance.manager)
+[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/958761215_18128371228897773_9087983794059331187_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP_IJTntcXRXqGdAAHPGaUkcAR9_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=6GmggF7t4BYQ7kNvwFgSkg-&_nc_oc=AdrQeqIvVmShIUaQYQifeZ5N-7h79-cRMSyKleoQaOghvpEuKV_woy9Ngn8A73e1TjmktsFnaHs1TRtXRyU_PRvD&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=Jpfy_cpkLKotvQxJ_AxTcA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUlfFTFmL4mwRtLzBvmiYjvYMJ6XmQy67qd52yFfZc6bg&oe=6B352274)](https://www.threads.com/@pmenance.manager)
 
 [pmenance.manager](https://www.threads.com/@pmenance.manager)
 
@@ -140,7 +144,7 @@ PM 也不用一直當人肉同步器，至少比每天在 Jira、Notion、Excel�
 
 Translate
 
-[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=AodM1i3-s2sQ7kNvwHjuwTZ&_nc_oc=AdrH1MqXmadlGK90QhHn3WamRyni9AN3vylqw4vBagNNRGruHTEGlzcf4mUzg-68btcjvnET1HDIne31Jye72eiX&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=vGgqJJOxCtO2h7Jxl7Rt7g&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXZBvEzxXdjuQypGR1DgvLS3YOfLU7eFJFcr5ygxW4nrg&oe=6B33DA88)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
+[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=AodM1i3-s2sQ7kNvwG-GEjD&_nc_oc=Adoqo6GxnW4RM8kOZG9Ml5gv6m64dhZS0r2xRz5V41G_AAujFMO2S49rczD5A0jm0VvJ4Rur0gYCIbVYYiY8MHgY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=Jpfy_cpkLKotvQxJ_AxTcA&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW_g7ub9BDaux7RudeOkr6qaPzZimM0HOaWFwp0iXDYtw&oe=6B352C08)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
 
 505
 
@@ -150,8 +154,5 @@ Translate
 
 467
 
-Log in or sign up for Threads See what people are talking about and join the conversation.[Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
-
-* © 2026
-* [Threa
+Log in or sign up for Threads See what people are talking about and join the conversation.[Log in with username instead](http
 ```
