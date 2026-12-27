@@ -9,9 +9,9 @@ tools:
   - "Claude"
   - "Claude Code"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-26T06:28:52+00:00"
+generated_at: "2026-12-27T06:20:03+00:00"
 ---
 
 # boris_cherny 的 AI 工作流案例：I'm Boris and I created Claude Code. Lots 
@@ -73,8 +73,8 @@ Markdown Content:
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: Claude
+- content_quality: `strong`
+- keyword_hits: AI、Claude
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
@@ -86,7 +86,7 @@ Title: Boris Cherny (@boris_cherny) on Threads
 URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 Markdown Content:
-[![Image 1: boris_cherny’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=zdj7kFMatxcQ7kNvwGKuIUn&_nc_oc=AdqPap_r6mIBVmlZfWl1kgItij8cIEzOQr-9Wbdfcg2gKnPV1iT7FyVecNqqW0yXLaDGS6bD7weXVUx5eInzxBjx&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUo6JtctMbz4-cb9W1Vn5CrNIehwv7r7iCNaZB5h67VZg&oe=6B353FE2)](https://www.threads.com/@boris_cherny)
+[![Image 1: boris_cherny’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=zdj7kFMatxcQ7kNvwGGbBHt&_nc_oc=AdqkSU5tEeY2RxCfmQoHzeO6pwV94a4O9hNZvpUERXjKAEyZGHBdeBfSmL0DpHn1z5WLwvb_qKb3wLF1tTw36yCK&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYoQW9AmMdUEmJjWUZf076TaIffOrRlbKYVqdd4CXWr0w&oe=6B369162)](https://www.threads.com/@boris_cherny)
 
 I'm Boris and I created Claude Code. Lots of people have asked how I use Claude Code, so I wanted to show off my setup a bit.
 
@@ -96,7 +96,7 @@ So, here goes.
 
 5.4K
 
-284
+283
 
 757
 

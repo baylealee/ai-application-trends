@@ -9,7 +9,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-26T06:28:52+00:00"
+generated_at: "2026-12-27T06:20:03+00:00"
 ---
 
 # govin999999 的 AI 工作流案例：Title: Threads • Log in
@@ -60,13 +60,13 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown Co
+Markdown C
 - Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 - Markdown Content:
 Log in or sign up for Threads See what people are talking about and join the conversation.
@@ -75,7 +75,7 @@ Log in or sign up for Threads See what people are talking about and join the con
 ## 抓取品質
 
 - content_quality: `medium`
-- keyword_hits: AI
+- keyword_hits: CLI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -84,40 +84,44 @@ Log in or sign up for Threads See what people are talking about and join the con
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: darealbbjudy’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358017564_130135883416854_8524585008325503709_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBzqVhUWhRqfW3YAAN2q3F7maE12bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=3ooPSvT_RnoQ7kNvwHAozqs&_nc_oc=AdqgZ3hOcbYSwZhKgl8-tIaGUl0KbTE8CmrDV-oHQK2tDR7KLU63mVqxk3XUA771RLI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW6Mm5VohNJeMeQBeFEq9NL0Y0ArpLgMS1_ogF6GXQzyQ&oe=6B35443F)](https://www.threads.com/@darealbbjudy)
+[![Image 1: inthebookgardenn’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358175203_312514201255052_4318101837163938996_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GONRWRWM-PPhOhwBALREHhy__uw7bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=yzXK5xDXXWQQ7kNvwFUllHy&_nc_oc=AdqLIaJreiNJWc6IawFH7ySRilOYF7lR0-DGLRtRbR388y_Op4sVVC6RBYkRmGd4WCw&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYJLYdv91DIl1IubJbdyv6ek0UY8u43yVZ8S9EeIlmDkQ&oe=6B3689E4)](https://www.threads.com/@inthebookgardenn)
 
-Soooo we tried to do the pajamas pics today 😬😬 and true said 🏃🏾💨🕺🏽😴😎🙂‍↔️😇🫠🫩😵‍💫😈🖐🏽👋🏽👈🏽✌🏽✌🏽✌🏽✌🏽 photo tax included
+I just found out it would be around $140 to buy all the books in the Dungeon Crawler series from the B&N sale and now I’m trying to hold myself back.😭
 
-381
+112
 
-9
+17
+
+2
+
+6
+
+[![Image 2: thebigsartorialist’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/687583277_18591570532034092_4828431877991446963_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GC2w_ygs5mBV7wxCALM52v01CQJDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=sM2_h6ldmIYQ7kNvwFQK9E2&_nc_oc=AdrMLqmgyFHHQZMbJxSQD8rYhjmYP7VxUDHNpVxB-D6Y2m6ogqB0F8p8Ur9uCghnnWg&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GhFiEw74Lu_KBzuVBUsy0Q&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYUVWGaXusYx2zVqcDlxdCgCpgzA6ff32DOzrFTTVfAgA&oe=6B368656)](https://www.threads.com/@thebigsartorialist)
+
+After a long night, Santa ditches the reindeer to go see the tree!
+
+1.9K
+
+45
+
+17
+
+3
+
+[![Image 3: joycemckenney1231’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358514714_819536163121288_1308236627104014751_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GBqAXhWIKOIhXekCAJ_hsPBHyicSbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=c4K6IGb-mxAQ7kNvwEYhz69&_nc_oc=AdqnW3KJXaoICn_lVey7uiZJ-sxAELxsua1YEWORk9nH5OeYoYjyyweiLIo_glRQW-g&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLIyg7fjNcqfvS4dUsPFP96qn-LWf4qErsDpch_5qxHQ&oe=6B369621)](https://www.threads.com/@joycemckenney1231)
+
+Anyone see what’s happening offshore of Cuba? I’m feeling like there will be another war.
+
+23
+
+3
 
 1
 
-[![Image 2: juleebalko’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358341683_624837139415671_1220316186476030687_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GDPcWxV3wrw7STgCAN8qkCgbb_8QbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vTDTFuw1WpIQ7kNvwHuvmH3&_nc_oc=AdrGMZtQ23lHqZSu_K3PMUAXGz-qx8faNi0XWDMXcZAq2iiEcIvOdRR29yxXU4Lzpsg&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQXKtRsrV2KrtwyzhXg4fBQ625-Ec96AJS-2CweCExIm-A&oe=6B3531F6)](https://www.threads.com/@juleebalko)
-
-10 pizzas in the movie Home Alone cost a total of $122.50. Today that would cost…?wrong answers only please.
-
-48
-
-69
-
-1
-
-[![Image 3: shtowbelly’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/581761014_17934533001102637_7172478401506752929_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GPb3rCItRb7cXLc-AKG5_NAaw4ljbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=qR8JpR80jkwQ7kNvwFlRPuY&_nc_oc=Ado3aj74VtUsNhzF8YtcaIxm8O0XASQwUXuVL4TGKBBwJ5-qjFX4FJjej_Ahwnv4Po8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=MAwNfNicZueWGoWMcuUU0g&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUuA_hT0-yEKyfDyC_6m7zOKz0Jv87698AoRGAz170PNw&oe=6B352C44)](https://www.threads.com/@shtowbelly)
-
-dear santa, same man for the rest of my life, please.
-
-2.9K
-
-787
-
-157
-
-[![Image 4: scraps14’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358051478_808657720557889_518454556003605136_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJZuVxVBwS1MeN8CAJAax-qr6zEHbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HZY97wB8j7wQ7kNvwGPjT28&_nc_oc=AdqqiwAE6JReU88ttOBd2PBq1AE96EuKFtLRfbgEr0XljwMpEfBpAZtdRbtlcaopMPU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUyhJjZ4Ch_Q22jhCITmudPjVb39zvdOevKt-mGyMKuBw&oe=6B3547E7)](https://www.thre
+[![Image 4: l0v3j0n3s’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/706217887_17966959107100429_3105683251678687351_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GJ8HGCoNz0Wn2tQ-AHcwMHl2mhkrbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=uoJ4o-6sy-EQ7kNvwFe0OJw&_nc_oc=Adq_KeinXWRIzcLIoNoUh46ag5__xV3PyVxrJCQlhQVyvGEewPzu9kGIdNIfR7_YFxY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GhFiEw74Lu_KBzuVBUsy0Q&_nc_ss=7b389&_n
 ```

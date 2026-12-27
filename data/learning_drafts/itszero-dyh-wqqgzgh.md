@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0169
-generated_at: "2026-12-26T06:28:52+00:00"
+generated_at: "2026-12-27T06:20:03+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -86,7 +86,7 @@ Title: 傑洛 Zero Cho (@itszero) on Threads
 URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WnVWhTrolnoQ7kNvwFFwJQC&_nc_oc=AdpjgwMXVqvx-XnGiMDAlDI0Xkb-Qluzd5AzeorDu2BJBHicAS7kccuo0Pcrg1IOnNGs4jAkf57n6d_hOQOdkXua&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=yY3GsJHnMsHbSmy1nTustQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW1EakaFWJkVDWtWMGZMRbyMLt2pdhGF2B-a6nQ0w-3_A&oe=6B352D0B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WnVWhTrolnoQ7kNvwFdFAZB&_nc_oc=AdrCEUr72IWF5qcq8vS5DSCmfP9DpVfZktVTW0loklu8cqvRTfJ8XbO0xcRfttzuFtEBDg5xayWOISOvsd_G2kP-&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tQ55cld4iAjWVu5TSGKbnw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb0f09RkKRi6vC35eV6X5PTnlJneczYWSCBSSLxpRbW4Q&oe=6B367E8B)](https://www.threads.com/@itszero)
 
 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1. <test name> this fails, fix it 2. "<command>" I need to run this, figure it out
 

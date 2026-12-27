@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0969
-generated_at: "2026-12-26T06:28:52+00:00"
+generated_at: "2026-12-27T06:20:03+00:00"
 ---
 
 # henry.wen 的 AI 工作流案例：Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競
@@ -83,7 +83,7 @@ Title: 亨利溫｜AI應用 x 斜槓創業 (@henry.wen) on Threads
 URL Source: https://www.threads.com/@henry.wen/post/DYrzDyumRsq
 
 Markdown Content:
-[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=CIMAPtA7WAUQ7kNvwG8a15i&_nc_oc=AdotqF-p6HayEGxyepLleQ7gAHjWRxVP9u2mLsvxf2c0ek2h_Wz_6vsp7b1N5m-TcbS9XFjqgHVYKbjCqSSaDucm&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=hWCmo4ZtvWN_fmrqiJ3OXg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQV8qwFNc5q6cHsHjPaGd4VS67Hs6QfCPY02WWx2BR9HGg&oe=6B353185)](https://www.threads.com/@henry.wen)
+[![Image 1: henry.wen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/897045626_17996914248109679_3165695357007900665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHrUdzVvzs8gGfA-APkvj5Unz_4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODYuQzMifQ%3D%3D&_nc_ohc=14VeKUUgeMoQ7kNvwH-VLM4&_nc_oc=Ado1qQlB_gW7gxBeUqfl6I7I1IeDD4SkUOWog4JwPsDYwtlBp7IKZhabGOXAmkT4NlPfZ85tzD_h72VdSw6-hAj3&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=IRaQ5EWly0Cewnbt6NMW5A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbP495D5qUi1AsQviQyeizBjW_TiARERg1xC5MaHH29Kw&oe=6B368305)](https://www.threads.com/@henry.wen)
 
 Manus AI 的分析能力有夠強 我覺得這3大用途對自媒體經營者幫助很大 1. 競爭對手分析，精準規劃漲粉攻略 2. 產出內容策略，一定搞定每月主題 3. 知識變現分析，盤點粉絲需求，給予變現建議
 

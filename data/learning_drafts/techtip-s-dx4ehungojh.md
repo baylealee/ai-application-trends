@@ -1,25 +1,25 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Aubrey Plaza and Amy Poehler make an appea"
+title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
 category: "coding"
 tools:
-  - "Make"
+  - "GAS"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-26T06:28:52+00:00"
+generated_at: "2026-12-27T06:20:03+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Aubrey Plaza and Amy Poehler make an appea
+# techtip_s 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Aubrey Plaza and Amy Poehler make an appearance at the Knicks game 😂
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -27,7 +27,7 @@ Aubrey Plaza and Amy Poehler make an appearance at the Knicks game 😂
 
 ## 使用工具
 
-Make
+GAS
 
 ## 原始工作流拆解
 
@@ -78,11 +78,14 @@ Warning: This page maybe requiring CAPTCHA, please make sure you are authorized 
 
 Markdown Cont
 - Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+- Markdown Content:
+Log in or sign up for Threads See what people are talking about and join the conversation.
+- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Make
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -96,43 +99,39 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: omar’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358015402_294458229811637_3607698194253671807_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GKrhVhW1aTDmzgsBAH-tTq1kHhEybkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=u8hBB34EFQgQ7kNvwFCrIqB&_nc_oc=Adr2Epi4A16XZU11IwtuJVcD6ndtjqKBnRRpXd7SuSgRl0dp68ZIfAOTV7j_eWF9xCU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVq8v74wYo2E20sDWXGtVBlUW5iF056IRXvC6LcqU4Tqg&oe=6B352F8C)](https://www.threads.com/@omar)
+[![Image 1: lawhavemerci’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/843141918_17952376998260881_2960403270202616462_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GB5TQTKR8Np9l8c-AI7qVOAWdxUpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_V0EP1jIQT0Q7kNvwHCmTCc&_nc_oc=AdrHvh7PSqF2kmPZuyYmmjiAf0sBT-e36_di_HRPhPIo4tDDm2B9oGHax-6smG3A3gM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=W2StieaTQ9MqkvmahTVpoQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYBDpxNSsV6fNCTwf_aO8VJ6xQM-hEWPivvlxcUt_6Q8g&oe=6B369891)](https://www.threads.com/@lawhavemerci)
 
-Aubrey Plaza and Amy Poehler make an appearance at the Knicks game 😂
+North face in arundle mills is doing 60% off the entire store. Nautica is doing 70% off.
 
-1.6K
+206
 
-3
+13
 
-22
+11
 
-66
+21
 
-[![Image 2: readingwithvictoria’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/491510713_659827230139140_3964174440755703845_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GLnbSx0EY6r-G1gCACUw7ZimkwM3bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=rWDMNpDGEogQ7kNvwErcMe-&_nc_oc=Ado2E1p5TjB5j-u6Hhxl2vk9mjEMBgKliqbEbxp8rrY-uQzWDwUFtacKX-lPF_hm-kg&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUdpaGidq3-yn8ta4rI8A4CLjO_yDYsk3JhJUYB9cmYIw&oe=6B3525CC)](https://www.threads.com/@readingwithvictoria)
+[![Image 2: somethinglikeaclassic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/459064231_494571696763140_5937839619528512530_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GKfDXBsEMU1yz8EBABLUPIescWdSbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_RJTvEdziMcQ7kNvwF7MPaS&_nc_oc=AdpxLIL8NQ0WgEDgosS5nGGnbr4cr0pgAS9crPdMWplSUjzXF-FCGL6eTuBK--dHZ-g&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZJBA9jtpUJOPq5D_5_U_vIy4U0mWKBKlNZnv3nbPbS8w&oe=6B36787B)](https://www.threads.com/@somethinglikeaclassic)
 
-Why do you guys hate Feyre so much? This fandom is so weird.
+I’m looking for the post a girl posted about her mom’s perfume. If you see this , girl what was the name of that perfume ??? I’ve been trying to find the post for weeks….
 
-291
+144
 
-61
+29
 
 2
 
+4
+
+[![Image 3: mina_kimes’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358085467_324126256610710_5110096889019539940_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GFvzVxWWPWOGyiYBAOSh1s0LtupGbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=KbxWJG5nPRkQ7kNvwGRWaZI&_nc_oc=Adopyo_0n7sKYPYxYZEE-3yZhf0-2cV4Eab2m6-98J4Z-qfLcTpLDUyponG7QYXw2Qk&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYWKmEmJRNwDVEGnQ57Wdph41V3OmyjR5JSgE5j2Ut6iw&oe=6B366DAB)](https://www.threads.com/@mina_kimes)
+
+The Bengals were 32nd in yds/carry vs QBs headed into this game….
+
+82
+
 1
 
-[![Image 3: thedrfahad’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/657812886_17955134421112806_1060637669230559035_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJZtNSfmlxCBGco-ADu-4jVXJLgObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=EY8WcxxRrPoQ7kNvwGnTfgk&_nc_oc=Adq7_uaOXX7eisOmSHdsCZL98W4P4YfCwY3yVAQuv3CiHEAlRrcJg1PcZTUWLee4ZA4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=hb-GBv9xLpxzPsvPJmUtfA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWixtMevNFslJ7ctk4BG1x93k9UQdTmjXh9WURGDwGwnA&oe=6B352D23)](https://www.threads.com/@thedrfahad)
+2
 
-In finance, calling in sick is one text.
-
-In residency, you text the chief, you email the program director, you CC the assistant program director, and you send a messenger pigeon to all of the coordinators just to make sure everyone is aware, and then you feel guilty all day and owe somebody a shift.
-
-774
-
-19
-
-61
-
-30
-
-[![Image 4: classic_retrovision_milestones’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/755870196_18061498154522397_461419529431852656_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GPSpDS0dl5w91ipAAHCmNgieSmcGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=VMlJ8PVtbDsQ7kNvwGSPLTy&_nc_oc=Ado33stw-OHOiFhI0G17YBmJDMGk1jY9M_1AN5B
+[![Image 4: chantalelauren’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/378947605_1013489049842783_388384645514044443_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GBVIlhZftMxOw5kDABukFADH0WMFbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45MjIuQzMifQ%3D%3D&_nc_ohc=-k-PZYSeaKoQ7kNvwHkH8dq&_nc_oc=AdoSS16EJZ-kw40MUdGzuL6J4-gVuIMGYh7qKa7sahCY-gdqcj-BwYSpsj5EE-6Lc2k&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&
 ```
