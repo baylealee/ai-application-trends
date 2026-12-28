@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0866
-generated_at: "2026-12-27T06:20:03+00:00"
+generated_at: "2026-12-28T07:14:43+00:00"
 ---
 
 # pmenance.manager 的 AI 工作流案例：以前一直覺得 GitHub 就是工程師放 code 的地方，但後來越用越發現，它其實
@@ -114,7 +114,7 @@ More
 
 28.4K views
 
-[![Image 1: pmenance.manager’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/958761215_18128371228897773_9087983794059331187_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP_IJTntcXRXqGdAAHPGaUkcAR9_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=1Lw4UxIEpuEQ7kNvwHHD608&_nc_oc=AdoW3FP4NPZyTWxAA696wN0lPl-47kNVWon-k1a8wGTDzehdt-7yujZkOmLONUGu_Zhg8s5tlXFHfVOPka27GDNg&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5KmuBHcAeBSxI6t6c_u-NA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbHk8d7C9v_aqj52GF3Qb8iVGVwEqBoe2rOVgZjFJtphQ&oe=6B3673F4)](https://www.threads.com/@pmenance.manager)
+[![Image 1: pmenance.manager’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/958761215_18128371228897773_9087983794059331187_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP_IJTntcXRXqGdAAHPGaUkcAR9_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=1Lw4UxIEpuEQ7kNvwFNF6J6&_nc_oc=Ado975ovl1-2Y07ZwtMX-EuqK11FO1YMjRaETxzvBHn6F3vldRp6g_8z4a4NnexJKMvB969yZWHu4_pocmKKoTyD&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=04iuVXN5yyxwSoPK7HKdvA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZvTb4MwMfuT7q6bnvz18dObJlDx7V_1bisakn8TcoUOA&oe=6B37C574)](https://www.threads.com/@pmenance.manager)
 
 [pmenance.manager](https://www.threads.com/@pmenance.manager)
 
@@ -140,7 +140,7 @@ PM 也不用一直當人肉同步器，至少比每天在 Jira、Notion、Excel�
 
 Translate
 
-[![Image 2](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=ydRckkSLJmAQ7kNvwEMAZNH&_nc_oc=AdqJ46QWnjHD6nIZ3f1y-akprTKDs59RdQxTHd65mfGh4fZurxotn_pr3tqw-06cRUe-5dWG0A7i_OKK_d-z2DFE&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=5KmuBHcAeBSxI6t6c_u-NA&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbP3_HxXM64CTwjy8NBRo6IUszvEr6Wp6RK2JkOKKN8ow&oe=6B367D88)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
+[![Image 2](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/711801860_18096851026897773_1407406576277235763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMDM5MjU3NTc4NjgzMjQ2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1NS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=ydRckkSLJmAQ7kNvwEYmpqI&_nc_oc=AdoBbKX1rS74WM5V5pi9HzVcwzqL4uBp70XhlcVEocGrSBc5rL8Q8VyHcPJRlLpOT3r-Z8a9n6lM9TH-GTxdeAVJ&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=04iuVXN5yyxwSoPK7HKdvA&_nc_ss=7b389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZo_-sbmSftthEJPO6t1Nfm4iWcfCcyQm-RW3hyv5Ul9w&oe=6B37CF08)](https://www.threads.com/@pmenance.manager/post/DZEgVRcGVJR/media)
 
 505
 

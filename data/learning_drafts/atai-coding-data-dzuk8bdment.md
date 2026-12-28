@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.1377
-generated_at: "2026-12-27T06:20:03+00:00"
+generated_at: "2026-12-28T07:14:43+00:00"
 ---
 
 # atai_coding_data 的 AI 工作流案例：MCP x META 廣告數據串接教學
@@ -87,7 +87,7 @@ Title: 數據自動流 | 數位行銷 | 阿泰 | (@atai_coding_data) on Threads
 URL Source: https://www.threads.com/@atai_coding_data/post/DZUK8bdmenT
 
 Markdown Content:
-[![Image 1: atai_coding_data’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NoCUASOpqncQ7kNvwF9hlTb&_nc_oc=Adq1dLSp6VnJiBPpmEg_FFrRLOOquxrpoZqp4HZd8hhhSQov_SrYpV5_1QyBuYv_40WiooSprskXYwaHINfZdLkQ&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=eUKvgYwFoAN77Axu_RD_VQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaXhtW6P8DOLcTffQHHGxqiNjds8UL8Fgj1LaMTzeqwNA&oe=6B366655)](https://www.threads.com/@atai_coding_data)
+[![Image 1: atai_coding_data’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/758469174_17981658618105477_7637633018042329082_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GDZSNS2FjmcmOeI-APonNZXDUv5pbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NoCUASOpqncQ7kNvwHN_fJb&_nc_oc=Adqk3GUfEgpxO96LkfUSNuqMkU177cyFDIofvq010pMHbYgnDvjlTvWYsyy-Aied1HXj3kaFaLqN8Br0p7Fhm2eq&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=UXfqPGMYiSLCC04rJ2Lclw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ5LKBRtJ-DjcDzCqOvZbgBBagL_7BRIQK-11ImOUAHlQ&oe=6B37F015)](https://www.threads.com/@atai_coding_data)
 
 MCP x META 廣告數據串接教學
 
