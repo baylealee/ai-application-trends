@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.1109
-generated_at: "2026-12-29T07:35:03+00:00"
+generated_at: "2026-12-30T07:00:58+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -72,7 +72,7 @@ Markdown Content:
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、MCP
+- keyword_hits: Claude、MCP
 - zh_ratio: `0.1109`
 - source_url: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
@@ -84,7 +84,7 @@ Title: 未來商務 (@futurecommerce_official) on Threads
 URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=Oh_aId3LrfAQ7kNvwGOF138&_nc_oc=AdqWPaqYxRfqDkuyW3ji-3C46jhGl99ht1JODy7Ja69I5c148v73biPT-EzcQZiqfoOwWtE4cX9ksqD0d_lUMLEZ&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=OXoM9BFydpjSp24xH8WS1w&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbG3THFoqlNI6vrfSRgPSEAqSAt61H0YNBk877ZY22yfQ&oe=6B392168)](https://www.threads.com/@futurecommerce_official)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=Y6wdSAJNrvEQ7kNvwEOwmGL&_nc_oc=Adrla1gmkUZeIJJygF55c2WWhGazU-rVWRRLSZxVKESg8_7SXVReTOnyDo5_QR4dFESfuLSMyDlMxUrOxJE6Hs0p&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=cd9EtFSxw3N_vl8Vxwy8_w&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYdjBognq2b0s_mxu7gLM7qoExa0wr8dzgKgbtCdnZ_aA&oe=6B3A72E8)](https://www.threads.com/@futurecommerce_official)
 
 台灣國考題庫現在可以直接問 Claude 了。
 

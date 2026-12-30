@@ -8,11 +8,10 @@ category: "coding"
 tools:
   - "Claude"
   - "Claude Code"
-  - "n8n"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0182
-generated_at: "2026-12-29T07:35:03+00:00"
+zh_ratio: 0.0183
+generated_at: "2026-12-30T07:00:58+00:00"
 ---
 
 # kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
@@ -29,7 +28,7 @@ generated_at: "2026-12-29T07:35:03+00:00"
 
 ## 使用工具
 
-Claude、Claude Code、n8n
+Claude、Claude Code
 
 ## 原始工作流拆解
 
@@ -62,40 +61,22 @@ reply_summary_status: `partial`
 
 - Title: Kai Chen (@kai_ch_chen) on Threads
 
-URL Source: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+URL Source: http://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+
+Final URL: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 Markdown Content:
 [](https://www.threads.com/)
 
 [Home](https://www.threads.com/)
 
-New thread
-
-[Search](https://www.threads.com/search)
-
-Messages
-
-Acti
-- Title: Kai Chen (@kai_ch_chen) on Threads
-
-URL Source: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
-
-Markdown Content:
-[](https://www.threads.com/)
-
-[](https://www.threads.com/)
-
-[](https://www.threads.com/search)
-
-# [Thread 1.9K views](https://www.th
-- 3 件你能做: 1️⃣ /workflows 按 s 存成 /
-重跑 2️⃣ 路徑 .claude/workflows/ 或 ~/ 3️⃣ 弱 stage 換小 model 控成本
+New
 
 ## 抓取品質
 
 - content_quality: `strong`
-- keyword_hits: AI、Claude、n8n、Agent、agent、workflow
-- zh_ratio: `0.0182`
+- keyword_hits: AI、Claude、Agent、agent、workflow
+- zh_ratio: `0.0183`
 - source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 ## 原始抓取內容
@@ -103,9 +84,7 @@ Markdown Content:
 ```text
 Title: Kai Chen (@kai_ch_chen) on Threads
 
-URL Source: http://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
-
-Final URL: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
+URL Source: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 Markdown Content:
 [](https://www.threads.com/)
@@ -138,7 +117,7 @@ More
 
 1.9K views
 
-[![Image 2: kai_ch_chen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=z_WCtaljhDMQ7kNvwFLwCKn&_nc_oc=AdqV61HKULOzdkDTwjB6a4FkkttgYXAfG2193OOkMxP1Z9vKTCq_NNPzXkP9j6oKw_l-Y7Hs753RUh_huTSGqsrU&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=l0LLydlnWq9BVsV-19dcrg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaLnUkYaAXBZ6Bsw3YSmLZlLRf5gXgflxEvVKPUmNSPLg&oe=6B392FB6)](https://www.threads.com/@kai_ch_chen)
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=z_WCtaljhDMQ7kNvwHR_2eg&_nc_oc=AdrvWazlPPm43wyULTS6H1-0bb9uUdo9qqqvcn2LPRERfRoicUO_scYKVjWc90kVi3p5EHR3c6wjRYjBnWxhPpxI&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=YEEp2W7hyKD8yBMoWQjYWw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYVSEpBWl40yeYT0r5gyOHnHkhKvDpQC5BBwPO0niRrXg&oe=6B3A8136)](https://www.threads.com/@kai_ch_chen)
 
 [kai_ch_chen](https://www.threads.com/@kai_ch_chen)
 
@@ -152,11 +131,11 @@ More
 
 3 件你能做: 1️⃣ /workflows 按 s 存成 /<name> 重跑 2️⃣ 路徑 .claude/workflows/ 或 ~/ 3️⃣ 弱 stage 換小 model 控成本
 
-#ClaudeCode #AIWorkflow #VibeCoding
+\#ClaudeCode #AIWorkflow #VibeCoding
 
 Translate
 
-![Image 3](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=rOPlZpgUBuQQ7kNvwHVEzXi&_nc_oc=AdqBetAmp3K9lwDDM3_sfxWPVJjvpt8T_aoul4dhBY6j_MNbRsEET2XksML8ysXazZQU1qwOqw_N5lH9BR5rpAuK&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=l0LLydlnWq9BVsV-19dcrg&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbaQx6aqp_cRdvOEtD8nkjlMHWYRRpowbJgX6ubqRTRsg&oe=6B3933DC)
+![Image 3](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=rOPlZpgUBuQQ7kNvwHEUwhH&_nc_oc=AdpSI8r7zz9vO0Ip9t1wkEwlLG3ciRLCrnZ8b25ppPYPhbBNB4874AR43cywZVKn_TJ37B1Vx0wtpTaa4YYFRkpA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=YEEp2W7hyKD8yBMoWQjYWw&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYQBYGYuTSgnmc5KOoJID5zcl3GQgeKef2N6kJmQTmetg&oe=6B3A855C)
 
-![Image 4](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=_KOOYKWC584Q7kNvwG-2INo&_nc_oc=Adrpz338QI_8b3BiaYHlwOKaFrm033sT_x
+![Image 4](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=lxJpv9802LIQ7kNvwH9I_4R&_nc_oc=AdqHr3sHYSAQ5XeIlc3HxWdkGKE2XCa7d21JD0IkS4MAIvE9LQntoJ2PJVf4oqFf5PZsIDrOWbk5BHcW2nWjSdy4&_nc_zt=23
 ```
