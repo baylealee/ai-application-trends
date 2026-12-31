@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-30T07:00:58+00:00"
+generated_at: "2026-12-31T07:05:53+00:00"
 ---
 
 # boris_cherny 的 AI 工作流案例：I'm Boris and I created Claude Code. Lots 
@@ -86,7 +86,7 @@ Title: Boris Cherny (@boris_cherny) on Threads
 URL Source: https://www.threads.com/@boris_cherny/post/DTBVlMIkpcm
 
 Markdown Content:
-[![Image 1: boris_cherny’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=y-7bc34CGucQ7kNvwFTcPQl&_nc_oc=AdqAXSCzXBsUQ8lqxwzhfCSKS7NAYnF2k3Dkpk4JH_ysLWEaeVmi34qK3_hepSASZ3QhCRfseJNhyQOPqOo8SKx6&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb8CgjjDMaSJ8iny_MTfg4z3XNmvIRCS8NlM0mYcP7B2A&oe=6B3A85E2)](https://www.threads.com/@boris_cherny)
+[![Image 1: boris_cherny’s profile picture](https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/426210628_1187457038892941_684016530427691984_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GER1ZxmNP-1i-DcEANBDowxpHX4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%3D%3D&_nc_ohc=3pkL7sfWHmEQ7kNvwG0y-LH&_nc_oc=AdrGQOaDJ3xPGARNZieovMY_fUc0Uv79EiUdVfgcPWzJ3-Ov9TExCJ-nbXR4M1vEwf7uXiCTdZsid0uJDFOGOO-D&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYTeUeIgPKU7RyoQ1iDSBX3TgelXQ912KTNWrsoVzAAJg&oe=6B3BD762)](https://www.threads.com/@boris_cherny)
 
 I'm Boris and I created Claude Code. Lots of people have asked how I use Claude Code, so I wanted to show off my setup a bit.
 

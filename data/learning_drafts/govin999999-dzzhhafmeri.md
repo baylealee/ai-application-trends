@@ -6,10 +6,11 @@ post_id: "DZzhHaFmErI"
 language: "unknown"
 category: "coding"
 tools:
+  - "Make"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2026-12-30T07:00:58+00:00"
+generated_at: "2026-12-31T07:05:53+00:00"
 ---
 
 # govin999999 的 AI 工作流案例：Title: Threads • Log in
@@ -26,7 +27,7 @@ Title: Threads • Log in
 
 ## 使用工具
 
-待人工確認
+Make
 
 ## 原始工作流拆解
 
@@ -60,6 +61,15 @@ reply_summary_status: `partial`
 
 - Title: Threads • Log in
 
+URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Markdown Content:
+[![Image 1: khamraps’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/514136
+- My dad is 81. Air Force. Vietnam. Dementia. He had his home built from the ground up in Paulding County, GA. After a stroke, he refinanced to get proper care in an assisted living/ memory care facility. It was a commercial loan, not residential — paperwork a m
+- Title: Threads • Log in
+
 URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
 Final URL: https://www.threads.com/?error=invalid_post
@@ -67,24 +77,14 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown C
-- Title: Threads • Log in
-
-URL Source: http://www.threads.com/@govin999999/post/DZzhHaFmErI
-
-Final URL: https://www.threads.com/?error=invalid_post
-
-Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
-
-Markdown Co
-- Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 - Markdown Content:
-Log in or sign up for Threads See what people are talking about and join the conversation.
-- [Log in with username instead](https://www.threads.com/login?show_choice_screen=false)
+[![Image 1: khamraps’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/514136369_17913579993113514_6485814695404372293_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GDEZpR6qIyVcTqQ-AEUBliYaPgJabvEnAQAB1501500j-ccb7
+- [![Image 5: unevolvingbrat’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/553204989_17916836430189173_20688253144255472_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GP08_SB1kuuORKc-APDLr0vbf0kAbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: AI
+- content_quality: `strong`
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 
@@ -98,43 +98,43 @@ URL Source: https://www.threads.com/@govin999999/post/DZzhHaFmErI
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: dannykpolitics’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/722703866_17941847244232315_3814625630809748801_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GPqVEyt7VpvXA74-AEH1g_vMRfA0bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MTIuQzMifQ%3D%3D&_nc_ohc=aU3KEPuGOhcQ7kNvwEKkSYK&_nc_oc=Ado2-2gtD_HhuxG_2Kj1q-L_sobvVT6BoxEOEe638DfvpbKZcZhIzVsCWxy6SfQBV30&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=XJG2gwTzu95zjCBadKlwZw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbYtrftH5GFL2PIWlTIj8xGtygxF9_5vgLR6O0hv5bFHw&oe=6B3A9340)](https://www.threads.com/@dannykpolitics)
+[![Image 1: frontofficesports’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358090627_261670916589414_2187137853976646539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIMHWBVmBwgC-e0AAIuTFk1KRloebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=5yzTNUH5MM4Q7kNvwGTKIWQ&_nc_oc=AdqFbgYxrnrwI5wReL2y7kkoJbIMKvKq0MEScGt99m6U5EddBBjveqS71dCBW7BHEcM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ5ucbuU_Br6uSYU1xEJ-8VLeO-Sgrqn5djCg7lht1-tQ&oe=6B3BCC51)](https://www.threads.com/@frontofficesports)
 
-NEW: Rubio briefs bipartisan congressional leaders on Cuba strikes amid war powers dispute
+Your broadcast crews for the 2026 College Football Playoff quarterfinals 🎙️
 
-11
+34
 
-3
+5
 
-[![Image 2: aliakhanm.d’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/732493936_18036687323631985_379888343052940060_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GHD4qCtxkdmERRRAABxz_21vokUFbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=fUbrksbPxj0Q7kNvwF3_vW-&_nc_oc=AdrA1wdirW9M2oGDvUpbtZAB5lzjPdiAOiFIJWeKA3aYdnsuxoOdJ96uCS869HGI_K0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=XJG2gwTzu95zjCBadKlwZw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbL2Eo6A-J5YHjHEYOVFH-4UpHdI4F2jzo7tLUiQxZlcA&oe=6B3A632D)](https://www.threads.com/@aliakhanm.d)
-
-Measles is about to hit 10,000 cases in America.
-
-CDC says 9,934 confirmed cases and 23 deaths in 2026, up from 9,210 and 22 in its last update.
-
-97 percent were unvaccinated or unknown.
-
-How did we let a preventable disease come back like this?
-
-358
-
-32
-
-39
+1
 
 3
 
-[![Image 3: bogdecar’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/934142618_17932352247430812_9183367360934586518_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GJrirTec-rEdYbU-AJYobI7133F-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=fEP9x8luh3YQ7kNvwFbYRbB&_nc_oc=Adp_VQ3Aka4niEKEnPyQNUR4iRWyau6OAEQfOHI-Xd9TbzrDXLM6iPPtj1VaqfzgBkg&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=XJG2gwTzu95zjCBadKlwZw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbpUJS20bzbZYAPLvKbuP_CmOF5nxAxO_geqHF_iPrK_w&oe=6B3A6609)](https://www.threads.com/@bogdecar)
+[![Image 2: robertbalgac’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/958165809_18165464515507298_1309751027149151614_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GDFzHDlidKDLZIlAAH6dba2eKy0SbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-sh__v6hKX4Q7kNvwF4mz9m&_nc_oc=Adp5PqY3mpz-FxdVFWmt6oZuU7bJuIUxdsPcEd3fIQoVlQDHmAwUu3Nc4KLp_qCRvs8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=lTjypz378C5binwVzxfWNA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaLn_fzx10fEs9d2jmETmIbOyS-8Y82LWTCY8P02KgHzw&oe=6B3BB81E)](https://www.threads.com/@robertbalgac)
 
-Why Does This School Bus Throw Chains Under Its Own Tires? 🤯 #bogdecar
+A couple wants $10,000 a month in retirement. Say they expect $50,000 a year from Social Security.
 
-292
+That leaves $70,000 a year for their savings to cover. Easy math.
 
-9
+Then I ask, “Did you want to withdraw $70,000 or spend $70,000?”
 
-10
+If those savings are in a pretax 401(k), we still have to account for income tax. I’d settle that question before picking a retirement date.
 
-22
+20
 
-[![Image 4: lawsonsmagic’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/453154146_397845456178115_8509560272072044646_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GGKVAhvDSxed1mkBAGZwoVv7Bxh2bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=8t384s6EL7sQ7kNvwG-yL5_&_nc_oc=AdohDXpMn0ZMneAa5-3szcf_h8pX7Z
+3
+
+1
+
+[![Image 3: kjsellsrealestate’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/517122985_18511245718023824_2032216930846710338_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GKmr0h6Qbl9B4cNBAEIapw2I4jMcbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=IWOOpx70RaQQ7kNvwESxIaS&_nc_oc=Adrd0Rgb3xDwtb_ugu9b1xwEtRsOZ-RHu0w2st-i6sKnetYqpXBTIKVAjaEV13AklSU&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=lTjypz378C5binwVzxfWNA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaFAlN3tgga3mtTiYuduGMOomgSllzXzuv8H3QogPOWOg&oe=6B3BDF56)](https://www.threads.com/@kjsellsrealestate)
+
+We need a class action lawsuit against GA Power. It’s a damn monopoly and the rate hikes are predatory.
+
+469
+
+25
+
+40
+
+[![Image 4: howdypolitics’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/466422440_456802403677254_4719226921359990665_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GKgKzRtG9ACZdZ8BAIlfH6bhD35BbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43
 ```
