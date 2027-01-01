@@ -1,26 +1,24 @@
 ---
-title: "techtip_s 的 AI 工作流案例：[Image 1: claudeyoudaily’s profile picture"
+title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
 category: "coding"
 tools:
-  - "Claude"
-  - "Make"
 status: "draft"
-content_quality: "strong"
+content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2026-12-31T07:05:53+00:00"
+generated_at: "2027-01-01T07:29:21+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：[Image 1: claudeyoudaily’s profile picture
+# techtip_s 的 AI 工作流案例：Title: Threads • Log in
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-[Image 1: claudeyoudaily’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/851843632_18092189960280998_2561015866590248379_n.jpg?
+Title: Threads • Log in
 
 ## 這篇在解決什麼問題
 
@@ -28,11 +26,13 @@ generated_at: "2026-12-31T07:05:53+00:00"
 
 ## 使用工具
 
-Claude、Make
+待人工確認
 
 ## 原始工作流拆解
 
-1. Here are the 5 prompts he used:
+1. 閱讀原文後，先確認它實際解決的工作情境。
+2. 拆出輸入資料、AI 工具、處理步驟與輸出成果。
+3. 再判斷是否能轉成自己的工作流範本。
 
 ## 可以直接複製的做法
 
@@ -59,7 +59,7 @@ Claude、Make
 reply_summary_status: `partial`
 
 - Markdown Content:
-[![Image 1: bulwarkonline’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/753647241_18214638313339709_3961450644189966615_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIm_6yw9_2D2HbZAABdxL0pf5vk2bmNDAQAB1501500j-c
+[![Image 1: justananglophilegeek’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/360066188_1014276919582549_2936872375893748515_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GIwsdhVV336-epoDACPrzZvd3cEobkULAAAB150
 - Title: Threads • Log in
 
 URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
@@ -69,14 +69,13 @@ Final URL: https://www.threads.com/?error=invalid_post
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Cont
-- This whole Kenny Minchey ordeal is a mess that the NCAA helped create. I’m all for student-athletes getting paid, but the transfer portal is out of control. How can a player start at quarterback all season and inform his team less than 48 hours before their bo
-- [![Image 5: jessmoorestudio’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/732875429_17934261465336346_1798126114288281899_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GKXKrisaSvOjHbc-ACupgY8sOvQYbmNDAQAB1501500j-ccb7-5&ccb=7-5&
-- [![Image 4: zen_diva_noire’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/534320278_17919319956113088_1098186798969484183_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GJYU2R-AxpnMhqk-AJdzmUETiz0PbmNDAQAB1501500j-ccb7-5&ccb=7-5&_
+- [![Image 2: thecinemanerd.ig’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/182599108_304617944461063_3789307124211893083_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GMQ94goHL19kDBUBAFvDgbvAUpY0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_
+- [![Image 3: ymolodtsov’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/449147359_1175713376960174_2949722438757457254_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GN9xxRqu-jAaTi0EAGYdIwTuhO8obkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid
 
 ## 抓取品質
 
-- content_quality: `strong`
-- keyword_hits: AI、Claude、Make、prompt
+- content_quality: `medium`
+- keyword_hits: AI
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -90,45 +89,39 @@ URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: claudeyoudaily’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/851843632_18092189960280998_2561015866590248379_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GDAaxjKmm8o7wEZAALs9QKBcjoojbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8E7lqvxwYmoQ7kNvwETf75Q&_nc_oc=AdpsDHS9LNXb25OAjsjU_QfFLtROxZsnjFPY-EZk5JIeptXjIsT3Y5mMr-H8hJAKWwA&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GM0b_YWCj4bnIhxxsd_Iaw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYSF8KuekXnKrmQhtSe8sHIMTFI_s9f6y2Qocpu_eGjRg&oe=6B3BE948)](https://www.threads.com/@claudeyoudaily)
+[![Image 1: brandonstone’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/941270815_18000957162106509_7770119456012682159_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GB_nGjiNrkNxxvM-AK-D-DV6AtVrbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=AMLEMu15OsQQ7kNvwGXJ6SE&_nc_oc=Adrx5bnps2QXhFdNhPtI85VNwN21bgNEKbnvCTuN03nwHMFEvOKRqX_gDeulHBKQ2us&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K37uqOXSr8OuyA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYzvyEEDGcpDULWaF0OcX6opGTVBjvjLueFT6tAx1pV3w&oe=6B3D26F6)](https://www.threads.com/@brandonstone)
 
-🚨 BREAKING: He froze every time he had to present to leadership.
+wait i’ve officially been influenced… those medicube pink collagen masks are NO JOKE
 
-Claude rehearsed with him for a week. His next pitch got a $40K budget approved.
+177
 
-Here are the 5 prompts he used:
+15
 
-27
+3
 
-7
+4
 
-2
+[![Image 2: kevonstage’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/508388784_18516696961040466_1327383453674141691_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GLBlTR5SwMZ41shBAPt3_uQ30GsSbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WSHz7i5srsYQ7kNvwFf4uKL&_nc_oc=AdqesgIDCxPRbwFl0Dbel8OpqtlCtv94YcKC1BRp7sTkyyf6qIoylvZzZpPN7z7vzt8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K37uqOXSr8OuyA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYvbsoZ7mWtJCD-1xCo2NfjE-MC_c39j3Tz-unuOnn9ig&oe=6B3D1CBA)](https://www.threads.com/@kevonstage)
 
-18
+I ain’t even gone hold you. This is the first NYE in my life where I could go to bed well before midnight and not even be tripping.
 
-[![Image 2: randaquraan’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/958335271_18665044891034359_7549201141538731215_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GCcJHzn3YnJqwk9CAM_0Y9twJsRobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=DN3OdwB1QmEQ7kNvwGRg9Z5&_nc_oc=AdoACBjlHe-SdN8k86eCSEv-Pfsk7fZw18GGsR0caiF2FEI9GMsRWxw-FTAhJa-j7Hc&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GM0b_YWCj4bnIhxxsd_Iaw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYf4emAEX3_sPTljCgjM4ZioyIu485ZuNwCUzEzU5JbsA&oe=6B3BC7A3)](https://www.threads.com/@randaquraan)
+3.8K
 
-Apologize like a Virgo 👀
+110
 
-143
+142
 
-122
+15
 
-8
+[![Image 3: derrick_love’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/902584495_18647090692022232_8238478261918973298_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GK9YzDXY38ogbj9CAHI9dXNU9FRybmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=yBFkMjYomAMQ7kNvwFeyI8w&_nc_oc=AdqBFaVLU-tG1Ri27HBsq44EYZmRY0cPBlC7iCJFP3i8PIN_dupfInGhNKbiR3-ki_s&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K37uqOXSr8OuyA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbfYpGndmsy0yGxMX-vU7NRyEeMyG2tYptURncv9e-8OA&oe=6B3D0C6D)](https://www.threads.com/@derrick_love)
 
-9
+Kendrick Lamar really named an album DAMN ...and I completely understand 🤣
 
-[![Image 3: teewatterss’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/764339823_17980446591073813_7157071518989362299_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GG-mji0VvvbzHuE-AHskbXGgBlNjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NDguQzMifQ%3D%3D&_nc_ohc=GpF-3BTIc-kQ7kNvwFBWIQI&_nc_oc=AdrqbSyGd0KoEdNGyvYirnn3ORhU-UOzLmFUYW6v81ys-wQZPWHy5RxkgHIJ1grMCnI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GM0b_YWCj4bnIhxxsd_Iaw&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQY0BWfUCXMlDZ9fHWRbD86XbytkhZ4_XqoT-8H65kYLXg&oe=6B3BCD6B)](https://www.threads.com/@teewatterss)
+762
 
-when asked about my New Year's Eve plans this year
+19
 
-2K
+40
 
-5
-
-173
-
-145
-
-[![Image 4: muva.mars’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/919696454_17917487175517792_4270502546590662730_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GEZ00TZgRl0S3Kc-AEoA8KVw30M7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=17f7hd3dO60Q7kNvwGv1pdl&_nc_oc=AdoXEWta3dJBx9geyI6CaOJKT_OEqMuKpwkLUPy5D8Xs0cheDOIVKIhs1U1rU67tPrY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GM0b_YWCj4bnIhxxsd_Iaw&_nc_ss=7b389&_nc_ct=FQQ
+[![Image 4: cristinacapasso’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/959001748_17918102478668192_2563952034177977818_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GJQ0KTmgQUpVa6g-ANqNUWrK-JQjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8ITo5TJrfGUQ7kNvwFsOdCE&_nc_oc=AdpI0m3wR1hhctj4hNUIYmxH1A8-p0JeNRBwNcgxgCGwvTB5gqmf01EDbHlhlSjlzLI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K
 ```

@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.1109
-generated_at: "2026-12-31T07:05:53+00:00"
+generated_at: "2027-01-01T07:29:21+00:00"
 ---
 
 # futurecommerce_official 的 AI 工作流案例：台灣國考題庫現在可以直接問 Claude 了。
@@ -84,7 +84,7 @@ Title: 未來商務 (@futurecommerce_official) on Threads
 URL Source: https://www.threads.com/@futurecommerce_official/post/DZBN7QgjEe5
 
 Markdown Content:
-[![Image 1: futurecommerce_official’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=Y6wdSAJNrvEQ7kNvwHr58Wp&_nc_oc=AdoW35195k-zjFIfqGb36eeU1301lDGfiefzfEqeB1D5CpVAx0uH5BTvs5NRkFyXVTdAQXJMhuuij8HQvIi8LQmC&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=lBhYw6jv-yvY2Tz6I8HWwg&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQapQtDLW13Re1W2HtbiofxzkBy66BAeOmYkHae0KyfAsw&oe=6B3BC468)](https://www.threads.com/@futurecommerce_official)
+[![Image 1: futurecommerce_official’s profile picture](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609072457_17938530288108209_3695138565425826547_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEm1TSSxgp2N-7o-APOKDZTyxEczbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQwLkMzIn0%3D&_nc_ohc=Y6wdSAJNrvEQ7kNvwFrzhZH&_nc_oc=Adogyv0kSnvDZ0nkaED64YRvzf0vejK9IKX09C4Y2DCJIV6oVhMpT7Rz4GA3PNeH9_ZEOuifv_qxUJgcJ5QB0IAf&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lyVQIx9NL62cvbJIQl0vwQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQam6g69TIB3ku7CoYU-1_v4JipVIXchulp6sc0zWqPpbw&oe=6B3D15E8)](https://www.threads.com/@futurecommerce_official)
 
 台灣國考題庫現在可以直接問 Claude 了。
 

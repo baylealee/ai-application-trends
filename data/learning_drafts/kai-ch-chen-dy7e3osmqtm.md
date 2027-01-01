@@ -11,7 +11,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0183
-generated_at: "2026-12-31T07:05:53+00:00"
+generated_at: "2027-01-01T07:29:21+00:00"
 ---
 
 # kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
@@ -117,7 +117,7 @@ More
 
 1.9K views
 
-[![Image 2: kai_ch_chen’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=z_WCtaljhDMQ7kNvwHQEf0I&_nc_oc=AdrYXtTCM0aYPZHk2PsgQk57aUw55N2sT82ovg6w2fLc_TUc0dpEe043gQ9M8FkZq5jM26tvWl1DXICNmwUxDKZW&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=eVmfbvqaDY8umTXpor2qMA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQa96-nRr6082vN_bgWPIXkP8tqGT56OGCOkNrKEvVds1Q&oe=6B3BD2B6)](https://www.threads.com/@kai_ch_chen)
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=odOWJV18OQ4Q7kNvwFaFno3&_nc_oc=AdpVZO4NmYrnnauaPYrAjdQRClsi9q-TFYjV3G_ihb556AuqrwQvfyVxf8EGevDjLpTqfA7GvfH6oH_h8QBR3MOt&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=5BVXVhQeu_wiIRaQBJXZ1A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ466tcSpEjKPn1LO9kKCuF-c9D50V0VR6E-p5Cl8yaFg&oe=6B3D2436)](https://www.threads.com/@kai_ch_chen)
 
 [kai_ch_chen](https://www.threads.com/@kai_ch_chen)
 
@@ -135,7 +135,7 @@ More
 
 Translate
 
-![Image 3](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=rOPlZpgUBuQQ7kNvwGvC_SR&_nc_oc=AdqgAcudzBalC1hlM9YluTbxSmKEUg3Ab-wTHajLhO_pal_FXbWljusV3RGviGOOAUPDoGP6ZBbhFEzDpcxAkPMB&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=eVmfbvqaDY8umTXpor2qMA&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZeYcKpMqDiez9g8awUkhQ5br7UnLz0PxSemEXVpIrpFA&oe=6B3BD6DC)
+![Image 3](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=u4T4KPBTdhgQ7kNvwGIfES7&_nc_oc=Ador_jW-hcPA-_dw9YCHcoM7Zb6lz6nRybRLzu6TFOQ_ssY33FCKAqdKz4Mredm6sE5Anl_rRXw0PmpcgsKVmiJW&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=5BVXVhQeu_wiIRaQBJXZ1A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbdNaYynjmlQpliuAdA-arPofyfoerw3soeiN2bFLaGeA&oe=6B3D285C)
 
-![Image 4](https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=lxJpv9802LIQ7kNvwGYykxY&_nc_oc=AdrddhNkOKZ38QcpwtJZi6yHFdNfIGqw0fSOgwKrBXtvKuq9qbZJS5gIqx98IjKmcd1P00Qg92yMd5xKrKvnjLeh&_nc_zt=23
+![Image 4](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=lxJpv9802LIQ7kNvwH8hYgO&_nc_oc=AdpuTC3gxidGGi99VFj8AiklF1D64lRHYbpvmpB6BJKctiuNdtHRObpyyYpsUcH5lIcDPt2mx3w81JGx73_zKd6o&_nc_zt=23
 ```

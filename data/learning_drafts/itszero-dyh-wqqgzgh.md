@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "strong"
 zh_ratio: 0.0169
-generated_at: "2026-12-31T07:05:53+00:00"
+generated_at: "2027-01-01T07:29:21+00:00"
 ---
 
 # itszero 的 AI 工作流案例：我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我
@@ -64,7 +64,7 @@ URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.
+[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.
 - URL Source: http://www.threads.com/@itszero/post/DYH_wqQGzgH
 - Final URL: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
@@ -83,7 +83,7 @@ Title: 傑洛 Zero Cho (@itszero) on Threads
 URL Source: https://www.threads.com/@itszero/post/DYH_wqQGzgH
 
 Markdown Content:
-[![Image 1: itszero’s profile picture](https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RHjIblcqiwYQ7kNvwHWF9UC&_nc_oc=AdqEuurMHlxso8upZDtb2mAo_YGTcGdIUfVLbIRyXn5gKpbRitgO3Qntt0mFTBMzUYrsS31KwbmBQsL0e6JLoGZ5&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=gyyORyqOt2pEOHSCwFibqQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbsl3oF3l0NMrZV2357IPn0eDQlnnQGw5Kcy9RhRSTmAg&oe=6B3BC48B)](https://www.threads.com/@itszero)
+[![Image 1: itszero’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/706064815_17966663367113941_7868265287128240054_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GK_xFSrVvMvLldQ-ALbP0D2XsTFtbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RHjIblcqiwYQ7kNvwEa3MkI&_nc_oc=AdpVLlNXMh1uvr7DK07awJt3iP4AEzS-CqXUNNqAVjfBRI5NrANLktukUH63Q5GYydcJ_CLarQ8gL2EpvvjCBGV-&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=hOlll7buu0_fUvUVV935_Q&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbMz3HMPFgplAe1ulc8LTZE7g5e_b0q5iPEtebuqtIyJg&oe=6B3D160B)](https://www.threads.com/@itszero)
 
 我的 Feed：各種新的 AI Skills 跟 prompting 技巧 實際上我的 Codex chat log： 1. <test name> this fails, fix it 2. "<command>" I need to run this, figure it out
 
