@@ -1,24 +1,25 @@
 ---
-title: "techtip_s 的 AI 工作流案例：Title: Threads • Log in"
+title: "techtip_s 的 AI 工作流案例：but something that would make your dungeon"
 source_url: "https://www.threads.com/@techtip_s/post/DX4ehuNGOJh"
 source_author: "techtip_s"
 post_id: "DX4ehuNGOJh"
 language: "unknown"
 category: "coding"
 tools:
+  - "Make"
 status: "draft"
-content_quality: "medium"
+content_quality: "strong"
 zh_ratio: 0.0
-generated_at: "2027-01-01T07:29:21+00:00"
+generated_at: "2027-01-02T06:58:20+00:00"
 ---
 
-# techtip_s 的 AI 工作流案例：Title: Threads • Log in
+# techtip_s 的 AI 工作流案例：but something that would make your dungeon
 
 > 狀態：自動草稿。本文由公開 Threads 抓取結果產生，尚未人工校稿。
 
 ## 一句話結論
 
-Title: Threads • Log in
+but something that would make your dungeon master cry
 
 ## 這篇在解決什麼問題
 
@@ -26,7 +27,7 @@ Title: Threads • Log in
 
 ## 使用工具
 
-待人工確認
+Make
 
 ## 原始工作流拆解
 
@@ -58,24 +59,31 @@ Title: Threads • Log in
 
 reply_summary_status: `partial`
 
-- Markdown Content:
-[![Image 1: justananglophilegeek’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/360066188_1014276919582549_2936872375893748515_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GIwsdhVV336-epoDACPrzZvd3cEobkULAAAB150
 - Title: Threads • Log in
 
-URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+
+Final URL: https://www.threads.com/?error=invalid_post
+
+Markdown Content:
+[![Image 1: em.inthe.city’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/486
+- Coffee shop owners, quick question. Imagine someone calls you and honestly says they want to become a barista, have zero experience, studied all the theory (including espresso machine maintenance), and just need hands-on practice. They ask if they can intern w
+- Title: Threads • Log in
+
+URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
-Markdown Cont
-- [![Image 2: thecinemanerd.ig’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/182599108_304617944461063_3789307124211893083_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GMQ94goHL19kDBUBAFvDgbvAUpY0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_
-- [![Image 3: ymolodtsov’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/449147359_1175713376960174_2949722438757457254_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GN9xxRqu-jAaTi0EAGYdIwTuhO8obkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid
+Markdown Con
+- [![Image 4: shaniglow’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/662531678_18073548332316329_917404775272953800_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GF5ufSepti3kyzVAAMg3ZFHIRrsMbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid
+- [![Image 5: amahni___’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/755693836_17972200251120700_7946952662193650240_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GAz5Ci083Mzzntk-AEC65WxXP0lubmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_si
 
 ## 抓取品質
 
-- content_quality: `medium`
-- keyword_hits: AI
+- content_quality: `strong`
+- keyword_hits: AI、Make
 - zh_ratio: `0.0`
 - source_url: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
@@ -84,44 +92,44 @@ Markdown Cont
 ```text
 Title: Threads • Log in
 
-URL Source: https://www.threads.com/@techtip_s/post/DX4ehuNGOJh
+URL Source: http://www.threads.com/@techtip_s/post/DX4ehuNGOJh
 
 Final URL: https://www.threads.com/?error=invalid_post
 
 Markdown Content:
-[![Image 1: brandonstone’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/941270815_18000957162106509_7770119456012682159_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GB_nGjiNrkNxxvM-AK-D-DV6AtVrbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=AMLEMu15OsQQ7kNvwGXJ6SE&_nc_oc=Adrx5bnps2QXhFdNhPtI85VNwN21bgNEKbnvCTuN03nwHMFEvOKRqX_gDeulHBKQ2us&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K37uqOXSr8OuyA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYzvyEEDGcpDULWaF0OcX6opGTVBjvjLueFT6tAx1pV3w&oe=6B3D26F6)](https://www.threads.com/@brandonstone)
+[![Image 1: newyorkredhead’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/591167929_18552117562055133_2399211070789937447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GLmBPCPdGR55DelBACdpnt-BtUshbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=fDwuXl5EWBAQ7kNvwHgW6af&_nc_oc=AdopTl88e9XqOJkLUVlvOm6ijndWeFpcvyrzO9zf9AavoW73PIojWEd__F7zlpth9Vk&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=2S1wMb5-RRSveBEKMIDyoQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb8Z2j59z-bE1nVH2y2BSItgTNc1i2hB814tS_A4Hl5bw&oe=6B3E78B8)](https://www.threads.com/@newyorkredhead)
 
-wait i’ve officially been influenced… those medicube pink collagen masks are NO JOKE
+I’m old enough to remember when a bunch of Democrats missed the vote to impeach Hegseth b/c they were at an AIPAC event and then a bunch of centrists dog piled on everyone and said Dems were playing 3D chess and it was better to wait till after Jan 3rd. 😐
 
-177
+2.8K
 
-15
+43
 
-3
+308
+
+49
+
+[![Image 2: eileen_the_puppy’s profile picture](https://scontent.cdninstagram.com/v/t51.2885-19/358516939_287161897302730_4956011910191463263_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GMuIXhXKuuEWLAUBAF87kQGTSsdEbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vneMpJ27V7YQ7kNvwFpk6nH&_nc_oc=AdpF0PGHQb4dugANNgoEg399ZMp6knSpxENDCpn1vraLu_jMdFLxaRRryxKHTpSnpDY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaed9afJp68T6NlkxbNMbHZZ0WQLesEdm7F0OqK0nZENg&oe=6B3E67D6)](https://www.threads.com/@eileen_the_puppy)
+
+Am I the only one who put my toddler to bed at her normal bedtime last night? 😭 most of my friends posted pics of themselves with their babies/toddlers at midnight and now I feel bad?? 😅
+
+492
+
+217
+
+1
+
+1
+
+[![Image 3: mike_garafolo’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/846927464_17988310875118580_4298698361059571865_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGgWezL0G9L-Reg-AJl4gkdiC6g7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=g_fwcvuLb40Q7kNvwFd4MrX&_nc_oc=AdoTiN-B8t53bPdeEPMt3O4NWygwJ82mwG_L91f59hrh16luf22g5QGVfZ6291RMaPE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=2S1wMb5-RRSveBEKMIDyoQ&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbwWi31ND_oQSlxaEUZrajkAHYUKiWuzKrultETKT39_g&oe=6B3E7AC3)](https://www.threads.com/@mike_garafolo)
+
+49ers HC Kyle Shanahan says Christian McCaffrey experienced discomfort on Wednesday and had imaging done that revealed his kidney injury. It’s not a laceration. Out this week and they’ll reevaluate next week.
+
+100
+
+1
 
 4
 
-[![Image 2: kevonstage’s profile picture](https://scontent.cdninstagram.com/v/t51.75761-19/508388784_18516696961040466_1327383453674141691_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GLBlTR5SwMZ41shBAPt3_uQ30GsSbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WSHz7i5srsYQ7kNvwFf4uKL&_nc_oc=AdqesgIDCxPRbwFl0Dbel8OpqtlCtv94YcKC1BRp7sTkyyf6qIoylvZzZpPN7z7vzt8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K37uqOXSr8OuyA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYvbsoZ7mWtJCD-1xCo2NfjE-MC_c39j3Tz-unuOnn9ig&oe=6B3D1CBA)](https://www.threads.com/@kevonstage)
-
-I ain’t even gone hold you. This is the first NYE in my life where I could go to bed well before midnight and not even be tripping.
-
-3.8K
-
-110
-
-142
-
-15
-
-[![Image 3: derrick_love’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/902584495_18647090692022232_8238478261918973298_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GK9YzDXY38ogbj9CAHI9dXNU9FRybmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=yBFkMjYomAMQ7kNvwFeyI8w&_nc_oc=AdqBFaVLU-tG1Ri27HBsq44EYZmRY0cPBlC7iCJFP3i8PIN_dupfInGhNKbiR3-ki_s&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K37uqOXSr8OuyA&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbfYpGndmsy0yGxMX-vU7NRyEeMyG2tYptURncv9e-8OA&oe=6B3D0C6D)](https://www.threads.com/@derrick_love)
-
-Kendrick Lamar really named an album DAMN ...and I completely understand 🤣
-
-762
-
-19
-
-40
-
-[![Image 4: cristinacapasso’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/959001748_17918102478668192_2563952034177977818_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GJQ0KTmgQUpVa6g-ANqNUWrK-JQjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8ITo5TJrfGUQ7kNvwFsOdCE&_nc_oc=AdpI0m3wR1hhctj4hNUIYmxH1A8-p0JeNRBwNcgxgCGwvTB5gqmf01EDbHlhlSjlzLI&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=47LSkSt2K
+[![Image 4: craigofinspiration’s profile picture](https://scontent.cdninstagram.com/v/t51.82787-19/569888461_17927464632113595_4698144532800963823_n.jpg?stp=dst-jpg
 ```

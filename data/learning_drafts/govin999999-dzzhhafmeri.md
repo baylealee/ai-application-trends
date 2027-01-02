@@ -10,7 +10,7 @@ tools:
 status: "draft"
 content_quality: "medium"
 zh_ratio: 0.0
-generated_at: "2027-01-01T07:29:21+00:00"
+generated_at: "2027-01-02T06:58:20+00:00"
 ---
 
 # govin999999 的 AI 工作流案例：Warning: This page maybe requiring CAPTCHA

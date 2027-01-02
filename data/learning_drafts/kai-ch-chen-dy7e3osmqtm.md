@@ -10,8 +10,8 @@ tools:
   - "Claude Code"
 status: "draft"
 content_quality: "strong"
-zh_ratio: 0.0183
-generated_at: "2027-01-01T07:29:21+00:00"
+zh_ratio: 0.0178
+generated_at: "2027-01-02T06:58:20+00:00"
 ---
 
 # kai_ch_chen 的 AI 工作流案例：今天opus 4.8推出新功能 Claude Code Workflow 但你的跟我
@@ -76,7 +76,7 @@ New
 
 - content_quality: `strong`
 - keyword_hits: AI、Claude、Agent、agent、workflow
-- zh_ratio: `0.0183`
+- zh_ratio: `0.0178`
 - source_url: https://www.threads.com/@kai_ch_chen/post/DY7E3oSmqtm
 
 ## 原始抓取內容
@@ -103,7 +103,7 @@ Profile
 
 Insights
 
-[Log in](https://www.threads.com/login?show_choice_screen=false)
+[Log in](https://www.threads.com/login?next=https%3A%2F%2Fwww.threads.com%2Fweb%2F%3Finjected_media_ids%3D[%25223907738516693101414%2522]&show_choice_screen=false)
 
 More
 
@@ -117,7 +117,7 @@ More
 
 1.9K views
 
-[![Image 2: kai_ch_chen’s profile picture](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=odOWJV18OQ4Q7kNvwFaFno3&_nc_oc=AdpVZO4NmYrnnauaPYrAjdQRClsi9q-TFYjV3G_ihb556AuqrwQvfyVxf8EGevDjLpTqfA7GvfH6oH_h8QBR3MOt&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=5BVXVhQeu_wiIRaQBJXZ1A&_nc_ss=7b389&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZ466tcSpEjKPn1LO9kKCuF-c9D50V0VR6E-p5Cl8yaFg&oe=6B3D2436)](https://www.threads.com/@kai_ch_chen)
+[![Image 2: kai_ch_chen’s profile picture](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/842421879_17989821741115625_4127758461532433539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHdWNjLpqHPGpek-AIPsQHJzvkg5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzIifQ%3D%3D&_nc_ohc=odOWJV18OQ4Q7kNvwEunOcI&_nc_oc=AdrAcm7dspHEHKncLsx1VtCANAoWz7iStBgHzdL-b5EKPv-mIlfxfE9dSsKHlu_f3I-YgTlQ9ZJMce6W2hba5Cb8&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=C9eZecqAl4tNjyzGTCHZeg&_nc_ss=7b389&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQbY33YTKyxU7AILDOlprt7ERq1l2veHQbXoHgJMPjAKzA&oe=6B3E75B6)](https://www.threads.com/@kai_ch_chen)
 
 [kai_ch_chen](https://www.threads.com/@kai_ch_chen)
 
@@ -135,7 +135,7 @@ More
 
 Translate
 
-![Image 3](https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=u4T4KPBTdhgQ7kNvwGIfES7&_nc_oc=Ador_jW-hcPA-_dw9YCHcoM7Zb6lz6nRybRLzu6TFOQ_ssY33FCKAqdKz4Mredm6sE5Anl_rRXw0PmpcgsKVmiJW&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=5BVXVhQeu_wiIRaQBJXZ1A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbdNaYynjmlQpliuAdA-arPofyfoerw3soeiN2bFLaGeA&oe=6B3D285C)
+![Image 3](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/708436994_17967927015115625_4354799560386143001_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTI3MDkwNTUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=u4T4KPBTdhgQ7kNvwFrXXTv&_nc_oc=AdpQbxeGUVMGChi9e7JvQHHomsFbmd49hHzQijETlB5w7z3_5KgR02Si86JA5lOfzgaUuI__wiwgleg2if95XLUL&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=C9eZecqAl4tNjyzGTCHZeg&_nc_ss=7b389&_nc_ct=FQQlFBUILDwVCBUCJQQAAAA&oh=00_AQbCPbcjvIrm72h1IPCzhGT5QpTD8CqJKC3cWP77Qgvrkw&oe=6B3E79DC)
 
-![Image 4](https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=lxJpv9802LIQ7kNvwH8hYgO&_nc_oc=AdpuTC3gxidGGi99VFj8AiklF1D64lRHYbpvmpB6BJKctiuNdtHRObpyyYpsUcH5lIcDPt2mx3w81JGx73_zKd6o&_nc_zt=23
+![Image 4](https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/710423704_17967927042115625_806239602093737943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MzkwNzczNzUwOTkyNTYwOTk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=OEuS-yfYrXAQ7kNvwEUG207&_nc_oc
 ```
